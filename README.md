@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="docs/manual/CuraLoop-Solo-Product-v1-Guide-EN.pdf"><strong>Solo Product v1 owner guide (PDF)</strong></a> &nbsp;·&nbsp;
+  <a href="docs/08_agent_rd/SOLO_PRODUCT_QUICKSTART_EN_TH.md">Start here · EN/TH</a> &nbsp;·&nbsp;
   <a href="docs/manual/CuraLoop-Local-Molecular-Workflow-Guide-EN-v3.pdf"><strong>Local molecular workflow guide (PDF)</strong></a> &nbsp;·&nbsp;
   <a href="docs/07_publication/CuraLoop-Local-Workflow-Feasibility-EN-v2.pdf"><strong>Local workflow feasibility report (PDF)</strong></a> &nbsp;·&nbsp;
   <a href="docs/manual/CuraLoop-RL-Dashboard-Guide-EN-v3.pdf"><strong>English user manual (PDF)</strong></a> &nbsp;·&nbsp;
@@ -25,7 +27,39 @@
 
 ---
 
-**Latest research checkpoint, LR-SC1:** stopped at native evaluator admission.
+**Current product, 15 November 2026: Solo Product v1.** Double-click
+**Start-Solo-Product.cmd** to open the no-code molecular workflow on localhost.
+Choose real MoleculeNet HIV structures, set filters or ask the optional AI
+assistant, review readable limits, then compute with RDKit. Save and reopen
+analyses, download verified reports, and restore a backup as a separate copy.
+The model starts only by explicit action and uses the existing authorized
+dr-train profile; numerical mode works without it.
+
+**Observed evidence:** 24/24 fixed EN/TH software cases, 58 product/archive
+checks, 32 frontend checks, actual interruption/recovery and same-host
+fresh-folder/restart checks. These are developer-run checks, not independent
+user validation or evidence of agent superiority. The workflow uses real
+structures and actual calculations, without assay labels or synthetic
+scientific results. [Full delivery report](docs/08_agent_rd/SOLO_PRODUCT_V1_FINAL_OWNER_REPORT_20261115.md)
+· [No-code journey review](docs/08_agent_rd/SOLO_PRODUCT_NO_CODE_JOURNEY_REVIEW_20261115.md)
+· [Actual evidence](docs/evidence/solo-product-20261115-v1/README.md).
+
+```mermaid
+flowchart LR
+  A[Real compound structures] --> B[Choose numeric limits or ask AI]
+  B --> C[Explicit plan review]
+  C --> D[Local RDKit calculation]
+  D --> E[Verified report and structures]
+  E --> F[Saved work and backup]
+```
+
+**Research status:** ENV-STABLE-LR closed as
+`RUNTIME_ARTIFACT_PASS_NATIVE_ACCEPTANCE_FAILED`. No new agent comparison or
+manuscript ran in this product goal. Old final16, private CF1 rows, hidden
+outcomes, ledgers and negative results remain protected.
+[Research engineering closeout](docs/08_agent_rd/ENV_STABLE_LR_FINAL_OWNER_REPORT_20261114.md).
+
+**Historical research checkpoint, LR-SC1:** stopped at native evaluator admission.
 After one permitted adapter repair, official validation references passed
 **28/29 subproblem checks (5/6 entire main problems)**; reference 70.8 still
 failed an unchanged native assertion. **No agent comparison or GPU inference ran.**
@@ -35,7 +69,7 @@ agent-performance result. [Owner report](docs/08_agent_rd/LR_SC1_OWNER_REPORT_20
 · [English technical manuscript (PDF)](docs/07_publication/LR_SC1_SCICODE_ADMISSION_MANUSCRIPT_EN_20261113.pdf)
 · [Editable manuscript](docs/07_publication/LR_SC1_SCICODE_ADMISSION_MANUSCRIPT_EN_20261113.md).
 
-**Latest delivery, 13 November 2026:** open **`/workflow`** for an actual
+**Historical delivery, 13 November 2026:** open **`/workflow`** for an actual
 CSV → RDKit → verified report/ZIP workflow in English or Thai. It includes a
 searchable descriptor table, real 2D structures, saved jobs, cancellation and
 explicit recovery. Component/API checks passed **58 tests**. The fixed local

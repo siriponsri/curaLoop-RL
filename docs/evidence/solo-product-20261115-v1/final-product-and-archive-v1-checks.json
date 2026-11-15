@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "command": [
+    "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/test_local_workflow_api_v1.py",
+    "tests/test_local_agent_workflow_v1.py",
+    "tests/test_local_agent_evidence_v1.py",
+    "tests/test_local_agent_chemistry_v1.py",
+    "tests/test_solo_product_v1.py",
+    "tests/test_web_api.py",
+    "--junitxml=C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\docs\\evidence\\solo-product-20261115-v1\\final-product-and-archive-v1-tests.xml"
+  ],
+  "exit_code": 0,
+  "wall_seconds": 55.98499999998603,
+  "stdout": "..........................................................               [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\fastapi\\testclient.py:1\n  C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n58 passed, 1 warning in 54.62s\n",
+  "stderr": "",
+  "scope": "Engineering checks. Unit provider doubles and legacy simulator outputs are not real agent efficacy evidence."
+}

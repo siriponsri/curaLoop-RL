@@ -1,0 +1,78 @@
+{
+  "status": "PASS_FINAL_SOURCE_UI_SAME_HOST_RUNTIME_AND_RESTART",
+  "release": "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1",
+  "installed_files_verified": 8313,
+  "source_inventory_sha256": "bac0552c7c20642a000e466b511454d9decd3f5c9182e7c465f0bd2538f8568e",
+  "receipts": [
+    {
+      "args": [
+        "start",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1\\.local\\solo-owner",
+        "--port",
+        "8767"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"RUNNING_LOCALHOST\", \"url\": \"http://127.0.0.1:8767/workflow\", \"model_started\": false, \"data\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\release-v1\\\\.local\\\\solo-owner\"}\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "status",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1\\.local\\solo-owner"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"health\": {\"status\": \"ok\", \"service\": \"curaloop-local\", \"version\": \"0.3.0\", \"sessions_persistent\": true, \"storage_status\": \"ok\", \"storage_error\": null}, \"runtime\": {\"sessions\": [], \"total_attempts\": 0, \"lifetime_limit\": null, \"automatic_start\": false}}\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "stop",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1\\.local\\solo-owner"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"STOPPING_OWNER_APP\", \"model_started\": false}\nOwner localhost server stopped\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "start",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1\\.local\\solo-owner",
+        "--port",
+        "8767"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"RUNNING_LOCALHOST\", \"url\": \"http://127.0.0.1:8767/workflow\", \"model_started\": false, \"data\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\release-v1\\\\.local\\\\solo-owner\"}\n",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "stop",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1\\.local\\solo-owner"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"STOPPING_OWNER_APP\", \"model_started\": false}\nOwner localhost server stopped\n",
+      "stderr": ""
+    }
+  ],
+  "all_ten_routes_and_c_workspace_http200": true,
+  "authenticated_cf1_aggregates_http200": true,
+  "actual_rdkit_counts": {
+    "input_rows": 1200,
+    "valid": 1200,
+    "rejected": 0,
+    "selected": 873
+  },
+  "model_calls": 0,
+  "unsupported_claims": [
+    "fresh online resolution",
+    "fresh OS",
+    "cross-platform",
+    "live external connectors",
+    "independent user validation"
+  ]
+}

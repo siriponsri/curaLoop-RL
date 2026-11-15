@@ -73,11 +73,12 @@ class JobStore:
             "error": None,
             "process": None,
         }
-        self.folder(identity).mkdir(exist_ok=False)
         with self.connect() as db:
+            db.execute('BEGIN IMMEDIATE')
             if db.execute("SELECT count(*) FROM jobs").fetchone()[0] >= 32:
                 raise JobConflict("Local workflow storage reached its 32-job limit")
             payload = json.dumps(row, ensure_ascii=False, allow_nan=False)
+            self.folder(identity).mkdir(exist_ok=False)
             db.execute("INSERT INTO jobs VALUES (?,?,?)", (identity, 0, payload))
             db.execute(
                 "INSERT INTO events VALUES (?,?,?)",
@@ -162,7 +163,7 @@ class JobStore:
 
     def recover_interrupted(self):
         for item in self.list():
-            if item["state"] not in TERMINAL:
+            if item["state"] not in TERMINAL | {"AWAITING_REVIEW", "NEEDS_CLARIFICATION"}:
                 self.update(
                     item["job_id"],
                     item["revision"],

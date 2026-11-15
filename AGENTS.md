@@ -1,3 +1,38 @@
+# Current closeout: Solo Product v1
+
+SOLO_V1_READY for the bounded preconfigured single-owner Windows workflow.
+Read docs/08_agent_rd/SOLO_PRODUCT_V1_FINAL_OWNER_REPORT_20261115.md and
+docs/evidence/solo-product-20261115-v1/delivery-audit-v1.json.
+Real structures, 24/24 fixed EN/TH cases, 58 product/archive checks, 32 frontend
+checks, genuine browser/no-code restore, live interruption/resume and same-host
+fresh-folder/new-venv checks passed. These are developer software checks only.
+All 343 protected identities remain; no final16/private CF1/hidden access or new
+research/manuscript was performed. All test-owned model/localhost services were
+stopped; complete return/reread/exact remote cleanup and fresh absence passed.
+The product allowance closes and cannot be reused for background work. Future
+interactive model use requires explicit owner start of a new bounded session.
+Scoped main delivery is authorized; its actual SHA is verified separately.
+Lower releases are preserved history and do not reopen prior accounts.
+
+# Active owner release: Solo Product v1
+
+Owner approved full solo delivery: fresh24 CPU-hours/six allocated GPU-hours/
+120 elapsed hours, maxfour CPU equivalents/one GPU. Read
+research/manifests/solo_product_release_20261115_v1.json and
+.local/solo-product-20261115-v1/ledger.json. Start 2026-11-15T08:03:28+07:00;
+deadline 2026-11-20T08:03:28+07:00. Do not reset clocks/old ledgers.
+Follow docs/08_agent_rd/SOLO_PRODUCT_V1_LONG_GOAL_PROPOSAL_20261115.md.
+Advance all milestones; correct in-scope bugs without per-error approval,
+maxthree recorded fix/verify cycles and96 model attempts. New owner steering:
+use real-source molecular structures and labelled technical fault copies; no
+synthetic scientific values/demo populations. Preserve old outcomes/ledgers/pins.
+Parent sole writer; no subagents. No new models/base/scientific data, paid API,
+public deploy, host permission/config changes, external writes or manuscript.
+Deliver new bounded product model lifecycle, actual EN/TH workflow, restart,
+backup/restore, fresh-folder rehearsal, evidence/manual and project memory.
+Full return/reread before exact owned remote cleanup; scoped main push approved.
+Lower releases/closeouts are preserved history.
+
 # Current closeout: ENV-STABLE-LR
 
 The authorized engineering work order completed as RUNTIME_ARTIFACT_PASS_NATIVE_ACCEPTANCE_FAILED. Read

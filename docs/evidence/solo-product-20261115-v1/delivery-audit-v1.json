@@ -1,0 +1,76 @@
+{
+  "status": "SOLO_V1_READY",
+  "milestones": {
+    "baseline": {
+      "status": "PASS",
+      "evidence": [
+        "runtime-calibration-v1.json",
+        "runtime-guard-probes-v1.json",
+        "candidate-components-v2-checks.json",
+        "ui-build-v1-checks.json"
+      ]
+    },
+    "completion": {
+      "status": "PASS",
+      "evidence": [
+        "real-acceptance-v1-summary.json",
+        "candidate-components-v3-checks.json",
+        "ui-build-v2-checks.json",
+        "fresh-folder-rehearsal-v1.json"
+      ],
+      "remaining_verification": "Actual running interruption/restart, final browser and final-folder synchronization"
+    },
+    "verification": {
+      "status": "PASS",
+      "evidence": [
+        "real-acceptance-v1-summary.json",
+        "live-interruption-v2.json",
+        "final-product-and-archive-v1-checks.json",
+        "final-compiled-ui-v1-checks.json",
+        "browser-host-v2.json",
+        "browser-final-host-v1.json",
+        "screens/final-no-code-mobile-dom.json"
+      ],
+      "limits": "Developer checks only; no external-user or independent expert validation"
+    },
+    "delivery": {
+      "status": "PASS",
+      "evidence": [
+        "final-release-rehearsal-v1.json",
+        "package-audit-v1.json",
+        "remote-closeout-v1.json",
+        "manual-visual-review-v1.json"
+      ],
+      "git_delivery": "AUTHORIZED_PENDING_SEPARATE_RECEIPT"
+    }
+  },
+  "protected_pins_passed": 343,
+  "old_project_memory_prefix_unchanged": true,
+  "all_test_services_stopped": true,
+  "all_model_sessions_closed": 9,
+  "actual_model_attempts": 25,
+  "real_responses": 24,
+  "interrupted_unknown": 1,
+  "fixed_acceptance_passed": 24,
+  "fixed_acceptance_total": 24,
+  "python_checks_passed": 58,
+  "frontend_checks_passed": 32,
+  "independent_expert_or_external_user_validation": false,
+  "source_zip": "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\CuraLoop-Solo-Product-v1-Source.zip",
+  "source_zip_sha256": "0153aea1cc3e6f01cc79345aea7cbf9258bfadcc27b311a593ff989cdc2c0cd5",
+  "release_folder": "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\release-v1",
+  "manual": "docs/manual/CuraLoop-Solo-Product-v1-Guide-EN.pdf",
+  "resource_accounting_sha256": "8579cdc2972a54722ff9f28b49189c6a004a736e7be19448938741e30e67bc6e",
+  "closed_ledger_sha256": "f850610d5606277583b20384e469e6f9375364c0b20489b852a6670ae2f96d97",
+  "git_delivery": "Authorized; final SHA and remote equality recorded separately after push",
+  "not_run": [
+    "fresh OS",
+    "fresh online resolver",
+    "cross-platform",
+    "external users",
+    "new research comparison",
+    "manuscript",
+    "public deployment",
+    "live external team writes"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "status": "PASS_SAME_HOST_FRESH_FOLDER_NEW_VENV_BACKUP_RESTORE",
+  "runtime_method": "Offline retained installed artifacts; no fresh resolver, new OS or cross-platform claim",
+  "distributions": {
+    "pandas": "2.2.3",
+    "tzdata": "2026.5",
+    "pytz": "2026.5",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.17.0",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.3",
+    "scipy": "1.17.0",
+    "gymnasium": "1.4.0",
+    "farama-notifications": "0.0.6",
+    "typing-extensions": "4.16.0",
+    "cloudpickle": "3.1.2",
+    "rdkit": "2026.9.1",
+    "pillow": "12.3.0",
+    "uvicorn": "0.54.0",
+    "h11": "0.16.0",
+    "click": "8.5.0",
+    "fastapi": "0.162.0",
+    "opentelemetry-api": "1.45.2",
+    "annotated-doc": "0.0.5",
+    "typing-inspection": "0.4.4",
+    "pydantic": "2.14.1",
+    "pydantic-core": "2.50.1",
+    "annotated-types": "0.8.0",
+    "starlette": "1.10.0",
+    "anyio": "4.16.0",
+    "idna": "3.19"
+  },
+  "files": 8313,
+  "bytes": 309386701,
+  "receipts": [
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "start",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\owner-data",
+        "--port",
+        "8767"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"RUNNING_LOCALHOST\", \"url\": \"http://127.0.0.1:8767/workflow\", \"model_started\": false, \"data\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\fresh-folder-v1\\\\owner-data\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "status",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\owner-data"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"health\": {\"status\": \"ok\", \"service\": \"curaloop-local\", \"version\": \"0.3.0\", \"sessions_persistent\": true, \"storage_status\": \"ok\", \"storage_error\": null}, \"runtime\": {\"sessions\": [], \"total_attempts\": 0, \"lifetime_limit\": null, \"automatic_start\": false}}\n",
+      "stderr": ""
+    },
+    {
+      "actual_fresh_folder_workflow": "PASS",
+      "counts": {
+        "input_rows": 50,
+        "valid": 50,
+        "rejected": 0,
+        "selected": 30
+      },
+      "model_calls": 0,
+      "job_id": "b945026144f74da6b87d12b4783d8b09"
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "backup",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\owner-data",
+        "--archive",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\saved-work.zip"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"WORKFLOW_BACKUP_SAVED\", \"archive\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\fresh-folder-v1\\\\saved-work.zip\", \"runtime_sessions_included\": false}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "stop",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\owner-data"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"STOPPING_OWNER_APP\", \"model_started\": false}\nOwner localhost server stopped\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "restore",
+        "--archive",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\saved-work.zip",
+        "--destination",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\restored-data\\app-local-workflow"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS_RESTORE_VERIFIED_NEW_DESTINATION\", \"destination\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\fresh-folder-v1\\\\restored-data\\\\app-local-workflow\", \"jobs\": 1, \"files\": 15, \"archive_sha256\": \"a751ce5d46df313929dd60e59e139babce07c23e2e1f0ace0925f94e5e6054df\", \"runtime_reactivated\": false, \"model_calls\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "start",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\restored-data",
+        "--port",
+        "8767"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"RUNNING_LOCALHOST\", \"url\": \"http://127.0.0.1:8767/workflow\", \"model_started\": false, \"data\": \"C:\\\\Users\\\\User\\\\Desktop\\\\myProject\\\\curaloop-rl\\\\.local\\\\solo-product-20261115-v1\\\\fresh-folder-v1\\\\restored-data\"}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "status",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\restored-data"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"health\": {\"status\": \"ok\", \"service\": \"curaloop-local\", \"version\": \"0.3.0\", \"sessions_persistent\": true, \"storage_status\": \"ok\", \"storage_error\": null}, \"runtime\": {\"sessions\": [], \"total_attempts\": 0, \"lifetime_limit\": null, \"automatic_start\": false}}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\scripts\\solo_product.py",
+        "stop",
+        "--data",
+        "C:\\Users\\User\\Desktop\\myProject\\curaloop-rl\\.local\\solo-product-20261115-v1\\fresh-folder-v1\\restored-data"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"status\": \"STOPPING_OWNER_APP\", \"model_started\": false}\nOwner localhost server stopped\n",
+      "stderr": ""
+    }
+  ],
+  "model_calls": 0,
+  "restarted_result_unchanged": true
+}

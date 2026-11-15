@@ -1,0 +1,140 @@
+{
+  "status": "PASS_REAL_CPU_AND_WALL_HARD_STOP",
+  "results": [
+    {
+      "status": "PASS_WATCHDOG_ACTUALLY_TERMINATED_CONTAINER",
+      "kind": "cpu",
+      "elapsed_seconds": 12.4858980178833,
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-11-15T01:40:07.714810331Z",
+        "FinishedAt": "2026-11-15T01:40:19.103640816Z"
+      },
+      "observations": [
+        {
+          "wall_seconds": 1.8596854209899902,
+          "cpu_seconds": 1.650868
+        },
+        {
+          "wall_seconds": 2.9136664867401123,
+          "cpu_seconds": 3.792166
+        },
+        {
+          "wall_seconds": 3.9833312034606934,
+          "cpu_seconds": 5.926732
+        },
+        {
+          "wall_seconds": 5.061224460601807,
+          "cpu_seconds": 8.065887
+        },
+        {
+          "wall_seconds": 6.120057106018066,
+          "cpu_seconds": 10.195136
+        },
+        {
+          "wall_seconds": 7.1862475872039795,
+          "cpu_seconds": 12.312798
+        },
+        {
+          "wall_seconds": 8.25856637954712,
+          "cpu_seconds": 14.473397
+        },
+        {
+          "wall_seconds": 9.320711135864258,
+          "cpu_seconds": 16.605738
+        },
+        {
+          "wall_seconds": 10.389133214950562,
+          "cpu_seconds": 18.73576
+        }
+      ],
+      "model_calls": 0
+    },
+    {
+      "status": "PASS_WATCHDOG_ACTUALLY_TERMINATED_CONTAINER",
+      "kind": "wall",
+      "elapsed_seconds": 6.045636415481567,
+      "state": {
+        "Status": "exited",
+        "Running": false,
+        "Paused": false,
+        "Restarting": false,
+        "OOMKilled": false,
+        "Dead": false,
+        "Pid": 0,
+        "ExitCode": 0,
+        "Error": "",
+        "StartedAt": "2026-11-15T01:40:42.517278587Z",
+        "FinishedAt": "2026-11-15T01:40:47.866555349Z"
+      },
+      "observations": [
+        {
+          "wall_seconds": 1.8027355670928955,
+          "cpu_seconds": 1.555912
+        },
+        {
+          "wall_seconds": 2.8661465644836426,
+          "cpu_seconds": 1.59981
+        },
+        {
+          "wall_seconds": 3.922422170639038,
+          "cpu_seconds": 1.650206
+        },
+        {
+          "wall_seconds": 4.986174821853638,
+          "cpu_seconds": 1.695992
+        }
+      ],
+      "model_calls": 0
+    }
+  ],
+  "model_calls": 0,
+  "sessions": {
+    "sessions": [
+      {
+        "session_id": "183387c0f20e476487c2c88c02e6165a",
+        "state": "CLOSED",
+        "expires_epoch": 1794706852.8930063,
+        "max_calls": 1,
+        "model": "hf.co/scb10x/typhoon2.1-gemma3-12b-gguf:Q4_K_M",
+        "model_digest": "ab914ef406c9a78e2a8893eaa3b0ef78049f6c4e2703626433028e838d3a168b",
+        "gpu_uuid": "GPU-044a8b11-4729-458b-a07b-297e45439419",
+        "attempts": 0,
+        "available": false
+      },
+      {
+        "session_id": "9748d41e524740b88686f4fd0be5071a",
+        "state": "CLOSED",
+        "expires_epoch": 1794706848.0155332,
+        "max_calls": 1,
+        "model": "hf.co/scb10x/typhoon2.1-gemma3-12b-gguf:Q4_K_M",
+        "model_digest": "ab914ef406c9a78e2a8893eaa3b0ef78049f6c4e2703626433028e838d3a168b",
+        "gpu_uuid": "GPU-044a8b11-4729-458b-a07b-297e45439419",
+        "attempts": 0,
+        "available": false
+      },
+      {
+        "session_id": "0dd4239a84284cdc97ce76554c9f1071",
+        "state": "CLOSED",
+        "expires_epoch": 1794706050.3226016,
+        "max_calls": 4,
+        "model": "hf.co/scb10x/typhoon2.1-gemma3-12b-gguf:Q4_K_M",
+        "model_digest": "ab914ef406c9a78e2a8893eaa3b0ef78049f6c4e2703626433028e838d3a168b",
+        "gpu_uuid": "GPU-044a8b11-4729-458b-a07b-297e45439419",
+        "attempts": 1,
+        "available": false
+      }
+    ],
+    "total_attempts": 1,
+    "lifetime_limit": 96,
+    "automatic_start": false
+  }
+}

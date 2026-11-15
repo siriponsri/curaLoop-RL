@@ -1,0 +1,51 @@
+{
+  "status": "PASS_REAL_MODEL_PLAN_AND_RDKIT_REPORT",
+  "session_id": "0dd4239a84284cdc97ce76554c9f1071",
+  "model": "hf.co/scb10x/typhoon2.1-gemma3-12b-gguf:Q4_K_M",
+  "model_digest": "ab914ef406c9a78e2a8893eaa3b0ef78049f6c4e2703626433028e838d3a168b",
+  "plan": {
+    "action": "compute",
+    "parameters": {
+      "molecular_weight_max": 500,
+      "logp_max": 5,
+      "tpsa_max": 140
+    }
+  },
+  "tokens": 56,
+  "prompt_tokens": 69,
+  "model_wall_seconds": 70.03893446922302,
+  "workflow": {
+    "job_id": "6d34ad18b52341da95819d4a1b379279",
+    "state": "COMPLETED",
+    "counts": {
+      "input_rows": 50,
+      "valid": 50,
+      "rejected": 0,
+      "selected": 30
+    },
+    "tool_cpu_seconds": 0.25,
+    "tool_wall_seconds": 0.5160000000032596
+  },
+  "model_attempts": 1,
+  "real_source": "MoleculeNet HIV structure projection50",
+  "scientific_effect_claim": false,
+  "stop_and_return": {
+    "sessions": [
+      {
+        "session_id": "0dd4239a84284cdc97ce76554c9f1071",
+        "state": "CLOSED",
+        "expires_epoch": 1794706050.3226016,
+        "max_calls": 4,
+        "model": "hf.co/scb10x/typhoon2.1-gemma3-12b-gguf:Q4_K_M",
+        "model_digest": "ab914ef406c9a78e2a8893eaa3b0ef78049f6c4e2703626433028e838d3a168b",
+        "gpu_uuid": "GPU-044a8b11-4729-458b-a07b-297e45439419",
+        "attempts": 1,
+        "available": false
+      }
+    ],
+    "total_attempts": 1,
+    "lifetime_limit": 96,
+    "automatic_start": false
+  },
+  "total_wall_seconds": 95.71799999999348
+}

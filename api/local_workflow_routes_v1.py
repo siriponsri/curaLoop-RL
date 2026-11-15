@@ -1,6 +1,7 @@
 """Additive local molecular workflow API, using the existing single agent queue."""
 
 import csv
+import io
 import json
 import sqlite3
 import threading
@@ -14,7 +15,7 @@ from curaloop_rd.local_agent_v1.chemistry import validate_csv
 from curaloop_rd.local_agent_v1.engine import LocalWorkflowEngine
 from curaloop_rd.local_agent_v1.provider import configured_provider
 from curaloop_rd.local_agent_v1.store import TERMINAL, JobConflict, JobStore
-from curaloop_rd.local_agent_v1.workflow import inspect_bundle
+from curaloop_rd.local_agent_v1.bundle_versions import inspect_bundle
 
 
 class Parameters(BaseModel):
@@ -31,11 +32,16 @@ class CreateWorkflow(BaseModel):
     parameters: Parameters = Field(default_factory=Parameters)
     mode: Literal["deterministic", "agent"] = "deterministic"
     locale: Literal["en", "th"] = "en"
+    require_review: bool = False
 
 
 class JobAction(BaseModel):
     model_config = ConfigDict(extra="forbid")
     expected_revision: StrictInt = Field(ge=0)
+
+
+class ClarifyWorkflow(JobAction):
+    goal: str = Field(min_length=1, max_length=2000)
 
 
 def install_local_workflow_routes(app, root):
@@ -64,6 +70,8 @@ def install_local_workflow_routes(app, root):
     executor = app.state.agent_executor or app.state.executor
     lock = threading.RLock()
     active = {}
+    app.state.local_workflow_active = active
+    app.state.local_workflow_lock = lock
     router = APIRouter(prefix="/api/v1/local-workflow")
 
     def read(identity):
@@ -172,10 +180,14 @@ def install_local_workflow_routes(app, root):
                 )
         try:
             validate_csv(body.csv_text)
+            if body.require_review and set(csv.DictReader(io.StringIO(body.csv_text.removeprefix('\ufeff'))).fieldnames or []) != {'compound_id','smiles'}:
+                raise ValueError('The reviewed product workflow accepts only compound_id and smiles; remove assay/outcome columns before upload')
             with lock:
                 if active:
                     raise HTTPException(429, "A local workflow is already running")
-                row = store.create(body.model_dump())
+                from curaloop_rd.solo_runtime_v1.sources import identify_source
+                spec = body.model_dump(); spec["source"] = identify_source(body.csv_text)
+                row = store.create(spec)
                 submit(row["job_id"])
             return row
         except (ValueError, csv.Error) as error:
@@ -206,10 +218,24 @@ def install_local_workflow_routes(app, root):
                     identity,
                     row["revision"],
                     detail="Explicit cancellation requested",
-                    state="CANCELLED" if queued else "CANCEL_REQUESTED",
+                    state="CANCELLED" if queued or row["state"] in {"AWAITING_REVIEW", "NEEDS_CLARIFICATION"} else "CANCEL_REQUESTED",
                 )
             except JobConflict as error:
                 raise HTTPException(409, str(error)) from error
+
+    @router.post("/jobs/{identity}/approve")
+    def approve(identity: str, body: JobAction):
+        with lock:
+            row = read(identity)
+            if row["revision"] != body.expected_revision or row["state"] != "AWAITING_REVIEW":
+                raise HTTPException(409,"A current reviewed plan is required")
+            if active:
+                raise HTTPException(429,"A local workflow is already running")
+            from curaloop_rd.local_agent_v1.chemistry import FilterSpec
+            FilterSpec(**row["parameters"])
+            row = store.update(identity,row["revision"],state="APPROVED",detail="Owner explicitly approved the exact current plan")
+            submit(identity)
+            return row
 
     @router.post("/jobs/{identity}/resume")
     def resume(identity: str, body: JobAction):
@@ -237,6 +263,26 @@ def install_local_workflow_routes(app, root):
             )
             submit(identity)
             return row
+
+    @router.post('/jobs/{identity}/clarify', status_code=202)
+    def clarify(identity: str, body: ClarifyWorkflow):
+        with lock:
+            row=read(identity)
+            if row['revision']!=body.expected_revision or row['state']!='NEEDS_CLARIFICATION':
+                raise HTTPException(409,'A current clarification request is required')
+            if active:
+                raise HTTPException(429,'A local workflow is already running')
+            provider=app.state.local_workflow_provider
+            if row['spec']['mode']=='agent' and (provider is None or not provider.available()):
+                raise HTTPException(503,'Start a bounded model session before sending a clarification')
+            spec={**row['spec'],'goal':body.goal,'parent_job_id':identity}
+            try:
+                replacement=store.create(spec)
+            except JobConflict as error:
+                raise HTTPException(409,str(error)) from error
+            store.update(identity,row['revision'],state='CANCELLED',detail='Explicit clarification created a linked new job; original model response retained')
+            submit(replacement['job_id'])
+            return replacement
 
     @router.get("/jobs/{identity}/artifacts/{name}")
     def collect(identity: str, name: str):

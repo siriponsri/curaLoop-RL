@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="28" time="6.105" timestamp="2026-11-15T08:34:22.342301+07:00" hostname="DESKTOP-C8EHASQ"><testcase classname="tests.test_local_workflow_api_v1" name="test_same_origin_loopback_preview_and_external_refusal" time="0.057" /><testcase classname="tests.test_local_workflow_api_v1" name="test_actual_submit_status_collect_and_structure" time="0.813" /><testcase classname="tests.test_local_workflow_api_v1" name="test_invalid_scope_fields_and_unconfigured_model_do_not_run" time="0.095" /><testcase classname="tests.test_local_workflow_api_v1" name="test_tampered_export_is_refused_without_replacing_original" time="0.648" /><testcase classname="tests.test_local_workflow_api_v1" name="test_stale_revision_and_terminal_resume_are_refused" time="0.646" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_actual_bundle_counts_content_provenance_and_tamper_detection" time="0.207" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_changed_artifact_cannot_be_collected_as_current" time="0.103" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_actual_rdkit_child_process_and_persisted_completion" time="0.646" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_no_provider_is_an_explicit_failure_without_tool_or_deterministic_fallback" time="0.023" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_cancel_between_process_start_and_state_commit_stops_only_owned_handle" time="0.031" /><testcase classname="tests.test_local_agent_workflow_v1" name="test_revision_conflict_and_restart_require_explicit_resume" time="0.017" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_byte_edit_with_same_timestamp_invalidates_and_revalidation_restores" time="0.020" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_program_dependency_and_validator_version_both_invalidate" time="0.013" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_changed_during_check_missing_artifact_and_history_tamper" time="0.010" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_workspace_escape_cannot_be_evidence[../hidden.txt]" time="0.002" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_workspace_escape_cannot_be_evidence[C:/private.txt]" time="0.001" /><testcase classname="tests.test_local_agent_evidence_v1" name="test_workspace_escape_cannot_be_evidence[/private.txt]" time="0.001" /><testcase classname="tests.test_local_agent_chemistry_v1" name="test_real_formula_masses_filter_boundaries_and_rejected_rows" time="0.001" /><testcase classname="tests.test_local_agent_chemistry_v1" name="test_malformed_header_and_bounds_are_explicit_errors" time="0.000" /><testcase classname="tests.test_local_agent_chemistry_v1" name="test_nonfinite_or_boolean_filters_are_rejected[nan]" time="0.000" /><testcase classname="tests.test_local_agent_chemistry_v1" name="test_nonfinite_or_boolean_filters_are_rejected[inf]" time="0.000" /><testcase classname="tests.test_local_agent_chemistry_v1" name="test_nonfinite_or_boolean_filters_are_rejected[True]" time="0.000" /><testcase classname="tests.test_solo_product_v1" name="test_real_plan_requires_explicit_approval_and_actual_tool_executes" time="0.601" /><testcase classname="tests.test_solo_product_v1" name="test_clarification_never_executes_a_chemistry_tool" time="0.029" /><testcase classname="tests.test_solo_product_v1" name="test_backup_restores_completed_real_data_and_refuses_overwrite_or_tamper" time="0.600"><failure message="PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\User\\AppData\\Local\\Temp\\pytest-of-User\\pytest-2689\\test_backup_restores_completed0\\curaloop-backup-9uaftj7u\\jobs.sqlite3'">path = 'C:\\Users\\User\\AppData\\Local\\Temp\\pytest-of-User\\pytest-2689\\test_backup_restores_completed0\\curaloop-backup-9uaftj7u'
+onexc = &lt;function TemporaryDirectory._rmtree.&lt;locals&gt;.onexc at 0x0000015C2D3C47C0&gt;
+
+    def _rmtree_unsafe(path, onexc):
+        def onerror(err):
+            onexc(os.scandir, err.filename, err)
+        results = os.walk(path, topdown=False, onerror=onerror, followlinks=os._walk_symlinks_as_files)
+        for dirpath, dirnames, filenames in results:
+            for name in dirnames:
+                fullname = os.path.join(dirpath, name)
+                try:
+                    os.rmdir(fullname)
+                except OSError as err:
+                    onexc(os.rmdir, fullname, err)
+            for name in filenames:
+                fullname = os.path.join(dirpath, name)
+                try:
+&gt;                   os.unlink(fullname)
+E                   PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\User\\AppData\\Local\\Temp\\pytest-of-User\\pytest-2689\\test_backup_restores_completed0\\curaloop-backup-9uaftj7u\\jobs.sqlite3'
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\shutil.py:633: PermissionError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = WindowsPath('C:/Users/User/AppData/Local/Temp/pytest-of-User/pytest-2689/test_backup_restores_completed0')
+
+    def test_backup_restores_completed_real_data_and_refuses_overwrite_or_tamper(tmp_path):
+        store=JobStore(tmp_path/'work');s=spec();s.update(mode='deterministic',require_review=False)
+        row=store.create(s);done=LocalWorkflowEngine(store).run(row['job_id']);assert done['state']=='COMPLETED',done['error']
+&gt;       p=tmp_path/'saved.zip';receipt=create_backup(store,p);assert receipt['runtime_sessions_included'] is False
+                                       ^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_solo_product_v1.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\curaloop_rd\solo_runtime_v1\backup.py:31: in create_backup
+    with tempfile.TemporaryDirectory(prefix='curaloop-backup-',dir=output.parent) as temporary:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\tempfile.py:950: in __exit__
+    self.cleanup()
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\tempfile.py:954: in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\tempfile.py:934: in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\shutil.py:781: in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\shutil.py:635: in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+func = &lt;built-in function unlink&gt;
+path = 'C:\\Users\\User\\AppData\\Local\\Temp\\pytest-of-User\\pytest-2689\\test_backup_restores_completed0\\curaloop-backup-9uaftj7u\\jobs.sqlite3'
+exc = PermissionError(13, 'The process cannot access the file because it is being used by another process')
+
+    def onexc(func, path, exc):
+        if isinstance(exc, PermissionError):
+            if repeated and path == name:
+                if ignore_errors:
+                    return
+                raise
+    
+            try:
+                if path != name:
+                    _resetperms(_os.path.dirname(path))
+                _resetperms(path)
+    
+                try:
+&gt;                   _os.unlink(path)
+E                   PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\User\\AppData\\Local\\Temp\\pytest-of-User\\pytest-2689\\test_backup_restores_completed0\\curaloop-backup-9uaftj7u\\jobs.sqlite3'
+
+..\..\..\AppData\Local\Programs\Python\Python312\Lib\tempfile.py:909: PermissionError</failure></testcase><testcase classname="tests.test_solo_product_v1" name="test_input_source_does_not_credit_a_modified_dataset" time="0.001" /><testcase classname="tests.test_solo_product_v1" name="test_new_api_real_samples_review_and_paused_cancellation" time="0.183"><failure message="AssertionError: assert 409 == 200&#10; +  where 409 = &lt;Response [409 Conflict]&gt;.status_code&#10; +    where &lt;Response [409 Conflict]&gt; = get('/api/v1/solo-product/backup')&#10; +      where get = &lt;starlette.testclient.TestClient object at 0x0000015C2D49CAA0&gt;.get">tmp_path = WindowsPath('C:/Users/User/AppData/Local/Temp/pytest-of-User/pytest-2689/test_new_api_real_samples_revi0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000015C2D3CC140&gt;
+
+    def test_new_api_real_samples_review_and_paused_cancellation(tmp_path,monkeypatch):
+        monkeypatch.delenv('CURALOOP_PRODUCT_RUNTIME_PATH',raising=False)
+        app=create_app(tmp_path/'app.sqlite3');p=UnitPlan();app.state.local_workflow_provider=p
+        with TestClient(app) as client:
+            samples=client.get('/api/v1/solo-product/samples').json();assert len(samples['items'])==2 and samples['scientific_synthetic_values'] is False
+            text=client.get('/api/v1/solo-product/samples/hiv50').text;assert text==CSV
+            assert list(next(csv.DictReader(text.splitlines())))==['compound_id','smiles']
+            response=client.post('/api/v1/local-workflow/jobs',json={k:v for k,v in spec().items() if k!='source'});assert response.status_code==202,response.text
+            identity=response.json()['job_id']
+            for _ in range(100):
+                row=client.get('/api/v1/local-workflow/jobs/'+identity).json()
+                if row['state']=='AWAITING_REVIEW':break
+                time.sleep(.02)
+            assert row['state']=='AWAITING_REVIEW'
+            cancelled=client.post('/api/v1/local-workflow/jobs/'+identity+'/cancel',json={'expected_revision':row['revision']});assert cancelled.json()['state']=='CANCELLED'
+&gt;           assert client.get('/api/v1/solo-product/backup').status_code==200
+E           AssertionError: assert 409 == 200
+E            +  where 409 = &lt;Response [409 Conflict]&gt;.status_code
+E            +    where &lt;Response [409 Conflict]&gt; = get('/api/v1/solo-product/backup')
+E            +      where get = &lt;starlette.testclient.TestClient object at 0x0000015C2D49CAA0&gt;.get
+
+tests\test_solo_product_v1.py:86: AssertionError</failure></testcase><testcase classname="tests.test_solo_product_v1" name="test_runtime_recovery_never_reactivates_an_old_session" time="0.015" /></testsuite></testsuites>

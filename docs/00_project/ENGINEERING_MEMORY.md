@@ -171,3 +171,54 @@ scoped cr-at-eol attribute rather than normalize pinned receipt bytes. Write the
 new attributes file with explicit LF bytes; a default Windows text writer can
 otherwise introduce the same issue into that policy file. Failed delivery
 preflights were administrative, before commit/push; no scientific job reran.
+
+## EM-20261115-01: Solo Product v1 is a separate operating contract
+
+Owner-authorized product delivery completed the genuine EN/TH molecular workflow
+with retained Typhoon, local RDKit and named real MoleculeNet HIV structures.
+Do not reactivate old research ledgers to run the product. Start a new bounded
+owner session explicitly; reopening/restoring saved work does not authorize
+inference. Preserve final16/private CF1/hidden outcomes and all scientific
+negative results. See SOLO_PRODUCT_V1_FINAL_OWNER_REPORT_20261115.md and the
+solo-product-20261115-v1 evidence directory. Developer checks are not independent
+expert, external-user, clinical or comparative research validation.
+
+## EM-20261115-02: close SQLite handles and preserve validator bytes
+
+SQLite connection context managers commit/rollback but do not close the handle.
+Windows backup cleanup failed until the destination/read-only connections were
+explicitly closed. Retain the failed checks and test backup plus a real restore.
+Saved bundles pin the entire validator source. Adding presentation fields to the
+original validator invalidates old bundles. Preserve the legacy file byte for
+byte, use a separate product validator, dispatch only to a matching installed
+hash, and refuse unknown versions. Narrow -text Git attributes keep source and
+receipt hashes stable across Windows checkout; do not normalize frozen bytes.
+
+## EM-20261115-03: interrupted/unknown is not zero cost or a replay grant
+
+One live-lifecycle preparation was wall-cap aborted after an observed timing gap.
+The exact operating-system cause is unestablished; do not assert suspension as
+proved. Zero model calls and no recorded container lease were retained for that
+preparation; its three files were returned/reread/cleaned. A distinct actual
+server-handle interruption then retained one unknown attempt, required explicit
+runtime cleanup/new start/resume, and completed attempt 2 with real model/RDKit.
+Keep all reservations and unknown costs. Never kill a PID from an old saved job.
+
+The first delivery helper wrongly expected the newer verified-return receipt
+from the old calibration session. Compatibility checks must accept the original
+returned-file manifest plus its original cleanup/absence receipts, independently
+reread files and check fresh absence. Do not invent or rewrite a historical
+receipt just to satisfy the new helper. The continuation returned/cleaned all
+nine model sessions and the three-file inventory root, retaining shared caches.
+
+## EM-20261115-04: no-code operation needs a separate user path
+
+Use named real samples, plain choices, scientific definitions, readable numeric
+review and task-oriented downloads. Raw CSV, JSON and infrastructure details
+belong behind progressive disclosure. A failed runtime poll must clear stale
+AI readiness and stop repeated connection noise. Research archive notices must
+not masquerade as failures of the current molecular workflow. Web backup restore
+creates a verified read-only copy, never overwrites active work or starts AI.
+The same-host offline installed-artifact rehearsal is not a fresh online resolver,
+fresh OS or cross-platform installation claim. Preconfigured dr-train remains an
+operator dependency; no paid fallback or live external team connector was added.

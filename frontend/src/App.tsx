@@ -71,7 +71,7 @@ export default function App() {
   return <I18nProvider><Workspace /></I18nProvider>;
 }
 function Workspace() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const store = useApp();
   const { run, meta, loading, error, notice, busy } = store;
   const { pathname } = useLocation();
@@ -86,7 +86,10 @@ function Workspace() {
           <img src="/brand/logo-v2.png" alt={t("CuraLoop-RL")} />
         </Link>
         <nav className="main-nav" aria-label={t("Main navigation")}>
-          {pages.map((p, i) => (
+          <NavLink to="/workflow" onClick={() => setMobile(false)} className={({ isActive }) => isActive ? 'nav-item nav-active' : 'nav-item'}><FlaskConical size={19}/><span>{t('Molecular workflow')}</span></NavLink>
+          <details className="archive-navigation" open={pathname !== '/workflow' || undefined}>
+          <summary>{locale === 'th' ? 'คลังงานวิจัยย้อนหลัง' : 'Research archive'}</summary>
+          {pages.slice(1).map((p, i) => (
             <div key={p.path}>
               {i === 4 && <div className="nav-divider" />}
               <NavLink
@@ -106,6 +109,8 @@ function Workspace() {
               </NavLink>
             </div>
           ))}
+          <a className="nav-item" href="/archive/c-workspace/workspace.html"><BookOpen size={19}/><span>C Workspace</span></a>
+          </details>
         </nav>
         <div className="sidebar-bottom">
           <span className="status-dot" />
@@ -150,7 +155,8 @@ function Workspace() {
           </div>
         </header>
         <main id="main-content" className="main-content" ref={content}>
-          {error && (
+          {pathname !== '/workflow' && <div className="notice-banner" role="note">{locale === 'th' ? 'คลังงานเดิม: ผลย้อนหลังและ Retrospective Simulator แยกจากงานวิเคราะห์สารใหม่' : 'Research archive: recorded evidence and a Retrospective Simulator, separate from new compound analyses.'}</div>}
+          {error && pathname !== '/workflow' && (
             <div className="error-banner" role="alert">
               <div>
                 <strong>
@@ -176,7 +182,7 @@ function Workspace() {
               </div>
             </div>
           )}
-          {notice && !error && (
+          {notice && !error && pathname !== '/workflow' && (
             <div role="status" className="notice-banner">
               <CheckMark />
               {t(notice)}

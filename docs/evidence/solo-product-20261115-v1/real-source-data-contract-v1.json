@@ -1,0 +1,95 @@
+{
+  "schema": "curaloop.solo.real-source-data.v1",
+  "workflow_name": "Compound Library QC & Physicochemical Triage",
+  "scientific_synthetic_values": false,
+  "activity_columns_used": false,
+  "source_datasets": {
+    "hiv": {
+      "path": "src/curaloop/resources/hiv_replay_v1.json.gz",
+      "sha256": "7ed3d7b1b6c49a41e4e1558683bd0ddcaffe9c4a55b84f0c7162351ae94de107",
+      "shape": {
+        "type": "list",
+        "rows": 1200,
+        "row_fields": [
+          "active",
+          "canonical_smiles",
+          "compound_id",
+          "morgan_on_bits",
+          "scaffold_id",
+          "source_row_zero_based"
+        ]
+      },
+      "paper": "10.1039/C7SC02664A",
+      "source": "MoleculeNet / NCI DTP AIDS Antiviral Screen",
+      "source_rows": 41127,
+      "selected_rows": 1200
+    },
+    "tox21_ahr": {
+      "path": "research/raw_data/ncats-development-20261104/prepared-v1/ahr.json",
+      "sha256": "3fe744e077982beff3e620f1eda8f2f824b5d967b54a06a4cb9c528573bad344",
+      "shape": {
+        "type": "dict",
+        "fields": [
+          "assay",
+          "controller_role",
+          "fingerprints",
+          "raw_sha256",
+          "rdkit_version",
+          "records",
+          "sample_size",
+          "sampling",
+          "schema_version",
+          "standardization",
+          "task_id"
+        ],
+        "containers": {
+          "assay": {
+            "type": "dict",
+            "length": 4,
+            "row_fields": null
+          },
+          "records": {
+            "type": "list",
+            "length": 600,
+            "row_fields": [
+              "active",
+              "candidate_id",
+              "canonical_smiles",
+              "morgan_on_bits",
+              "scaffold",
+              "source_ids",
+              "source_rows"
+            ]
+          }
+        }
+      },
+      "paper": "10.3389/fenvs.2015.00085",
+      "source": "NCATS Tox21 Challenge 2014 AhR / PubChem AID743122",
+      "rights": "Existing local-use review; not automatically cleared for public redistribution"
+    }
+  },
+  "product_files": [
+    {
+      "path": "examples/solo-product-real/hiv-1200-structures.csv",
+      "sha256": "989cc46ad1b5e0cb469af4daa644bb89b71f4c9e822121856f88b9e85eef6b26",
+      "rows": 1200
+    },
+    {
+      "path": "examples/solo-product-real/hiv-50-structures.csv",
+      "sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "rows": 50
+    },
+    {
+      "path": ".local/solo-product-20261115-v1/real-data/tox21-ahr-600-structures.csv",
+      "sha256": "aacdf285d6796be823cb20ab48864ed4a87af00d792a17001fcc357b8ec9af70",
+      "rows": 600
+    }
+  ],
+  "projection": [
+    "compound_id",
+    "canonical_smiles -> smiles"
+  ],
+  "selection": "Retained outcome-blind source subsets; HIV50 uses fixed source order prefix, not selected by activity or product outcomes",
+  "tox21_distribution": "Local QA only; no new commercial/public redistribution clearance claimed",
+  "technical_fault_cases": "Labelled altered copies of these real CSV inputs only; no invented molecules, assay values or scientific effect"
+}

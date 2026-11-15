@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "script": "typecheck",
+      "exit_code": 0,
+      "wall_seconds": 7.078000000037719,
+      "tail": "npm notice run curaloop-research-web@0.3.0 typecheck\nnpm notice run tsc --noEmit\n"
+    },
+    {
+      "script": "lint",
+      "exit_code": 0,
+      "wall_seconds": 5.905999999959022,
+      "tail": "npm notice run curaloop-research-web@0.3.0 lint\nnpm notice run eslint src --max-warnings 0\n"
+    },
+    {
+      "script": "test",
+      "exit_code": 0,
+      "wall_seconds": 26.39100000000326,
+      "tail": "\n RUN  v4.1.12 C:/Users/User/Desktop/myProject/curaloop-rl/frontend\n\n\n Test Files  4 passed (4)\n      Tests  32 passed (32)\n   Start at  10:06:30\n   Duration  24.91s (transform 1.23s, setup 1.28s, import 1.74s, tests 15.57s, environment 5.42s)\n\nnpm notice run curaloop-research-web@0.3.0 test\nnpm notice run vitest run\n"
+    },
+    {
+      "script": "build",
+      "exit_code": 0,
+      "wall_seconds": 10.203000000037719,
+      "tail": " \u2502 gzip:   0.13 kB\ndist/assets/arrow-right-eXx99mXQ.js           0.15 kB \u2502 gzip:   0.15 kB\ndist/assets/arrow-up-right-B-Mmglpk.js        0.15 kB \u2502 gzip:   0.15 kB\ndist/assets/clock-3-DL8fzsPD.js               0.15 kB \u2502 gzip:   0.15 kB\ndist/assets/search-_uJKeoeu.js                0.16 kB \u2502 gzip:   0.16 kB\ndist/assets/circle-check-D96CTg_E.js          0.16 kB \u2502 gzip:   0.16 kB\ndist/assets/play-CCTGC44z.js                  0.17 kB \u2502 gzip:   0.17 kB\ndist/assets/rotate-ccw-DXsltSn8.js            0.18 kB \u2502 gzip:   0.17 kB\ndist/assets/arrow-down-to-line-DxwpgtZJ.js    0.19 kB \u2502 gzip:   0.17 kB\ndist/assets/history-VI9V-72O.js               0.22 kB \u2502 gzip:   0.18 kB\ndist/assets/file-check-corner-B1KmeOOC.js     0.30 kB \u2502 gzip:   0.22 kB\ndist/assets/sliders-horizontal-Ck9rn8GU.js    0.41 kB \u2502 gzip:   0.23 kB\ndist/assets/charts-DOj9-mxO.js                1.38 kB \u2502 gzip:   0.49 kB\ndist/assets/Presentation-cyV-JC2U.js          3.60 kB \u2502 gzip:   1.60 kB\ndist/assets/shared-l6B8hJN_.js                4.83 kB \u2502 gzip:   1.78 kB\ndist/assets/Scenario-D8PU7Gl9.js              7.63 kB \u2502 gzip:   2.88 kB\ndist/assets/Evidence-mwAZVYHF.js              8.19 kB \u2502 gzip:   2.56 kB\ndist/assets/Overview-DJz1h4iQ.js              9.03 kB \u2502 gzip:   3.07 kB\ndist/assets/Compounds-BJ_tu2Yd.js             9.47 kB \u2502 gzip:   3.07 kB\ndist/assets/Confirmation-CFtkVQPr.js         12.56 kB \u2502 gzip:   4.04 kB\ndist/assets/Benchmarks-CZwwlVhf.js           12.82 kB \u2502 gzip:   3.84 kB\ndist/assets/Lab-DmqDSaXo.js                  14.82 kB \u2502 gzip:   4.55 kB\ndist/assets/AgentMission-Do57wpZ8.js         15.04 kB \u2502 gzip:   4.93 kB\ndist/assets/LocalWorkflow-BPa4l5KL.js        33.69 kB \u2502 gzip:  10.14 kB\ndist/assets/i18n-DIEfVmfS.js                119.56 kB \u2502 gzip:  32.60 kB\ndist/assets/index-CVAxiEsa.js               385.90 kB \u2502 gzip: 128.69 kB\ndist/assets/chart-content-B4XymYIw.js       410.21 kB \u2502 gzip: 116.22 kB\n\n\u2713 built in 1.78s\nnpm notice run curaloop-research-web@0.3.0 build\nnpm notice run tsc --noEmit && vite build\n"
+    }
+  ]
+}

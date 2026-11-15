@@ -8,7 +8,8 @@ export function useWorkspaceMotion(root: RefObject<HTMLElement | null>, route: s
     const media = gsap.matchMedia();
     const context = gsap.context(() => {
       media.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.fromTo(".page-heading h1", { opacity: 0.85 },
+        const heading = root.current?.querySelector('.page-heading h1, .workflow-heading h1');
+        if (heading) gsap.fromTo(heading, { opacity: 0.85 },
           { opacity: 1, duration: 0.16, ease: "none", clearProps: "opacity" });
       });
     }, root);

@@ -1,0 +1,818 @@
+{
+  "status": "CLOSED_ALL_RESERVATIONS_RETAINED",
+  "cpu_reserved_seconds": 50520,
+  "cpu_reserved_hours": 14.033333333333333,
+  "gpu_allocated_reserved_seconds": 5180,
+  "gpu_allocated_reserved_hours": 1.4388888888888889,
+  "approved_cpu_hours": 24,
+  "approved_gpu_hours": 6,
+  "reservations": [
+    {
+      "id": "initial-authority-and-planning-v1",
+      "stage": "baseline",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "RETAINED_UNMETERED_ADMINISTRATION",
+      "scope": "Authority, inventory and source/data-contract preparation; whole-host actual CPU not established"
+    },
+    {
+      "id": "baseline-software-realdata-v1",
+      "stage": "baseline",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_baseline_v1.py",
+      "started_utc": "2026-11-15T01:07:23.713264+00:00",
+      "finished_utc": "2026-11-15T01:07:34.260142+00:00",
+      "script": "tools/solo_baseline_v1.py",
+      "source_sha256": "919eaad5add6271ba4b62f3426972abc75fb251a282788825983081feadcc0b2",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 4.09375,
+      "receipt_sha256": "9e018529ca7a55cbbb270426f6870dbadf874929ed5993ae9e42aacfe67014a4"
+    },
+    {
+      "id": "structure-intake-inventory-v1",
+      "stage": "baseline",
+      "cpu_seconds": 300,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_intake_v1.py",
+      "started_utc": "2026-11-15T01:11:23.249442+00:00",
+      "finished_utc": "2026-11-15T01:11:24.822280+00:00",
+      "script": "tools/solo_intake_v1.py",
+      "source_sha256": "0e0a9f5e678f7ce823a37d0d3bb2c3fca2ed3d73ea82bd81b6dbcd56fa7cbd96",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 1.109375,
+      "receipt_sha256": "7a198bace19b12bd7b46e6056dfec230eeafb1096e61a32eae4b73e959193520"
+    },
+    {
+      "id": "remote-runtime-inventory-v1",
+      "stage": "baseline",
+      "cpu_seconds": 120,
+      "gpu_allocated_seconds": 0,
+      "remote": true,
+      "status": "PASS_REMOTE_METADATA_NO_GPU_ALLOCATION",
+      "scope": "Existing image/model metadata and GPU conflict inventory only; no inference/GPU allocation",
+      "started_utc": "2026-11-15T01:11:23.416157+00:00",
+      "finished_utc": "2026-11-15T01:11:24.777488+00:00"
+    },
+    {
+      "id": "freeze-real-acceptance-v1",
+      "stage": "baseline",
+      "cpu_seconds": 300,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_acceptance_contract_v1.py",
+      "started_utc": "2026-11-15T01:21:25.925110+00:00",
+      "finished_utc": "2026-11-15T01:21:27.885319+00:00",
+      "script": "tools/solo_acceptance_contract_v1.py",
+      "source_sha256": "e4c513ef117eeff374c4565e56f07edb223a75b7058314c5e3564f6c7e33d815",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 1.5625,
+      "receipt_sha256": "4252d04c0c43b80cd31b431d2f375e7a5f894cf1c2b068835ec3bf46cef55eda"
+    },
+    {
+      "id": "runtime-calibration-v1",
+      "stage": "baseline",
+      "cpu_seconds": 300,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_calibrate_v1.py",
+      "started_utc": "2026-11-15T01:22:30.114619+00:00",
+      "finished_utc": "2026-11-15T01:24:06.029921+00:00",
+      "script": "tools/solo_calibrate_v1.py",
+      "source_sha256": "ee2b2623808eb1dd38ed25ad36325542fb47e0069f86b8ee8d818e23b518a86f",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 0.921875,
+      "receipt_sha256": "12580252f4a7e36618d95f91f2a5c2b12d73b83a23ead1c2769338e5984ee3a8"
+    },
+    {
+      "id": "remote-calibration-runtime-v1",
+      "stage": "baseline",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 300,
+      "remote": true,
+      "status": "PASS_REAL_MODEL_PLAN_AND_RDKIT_REPORT",
+      "scope": "One bounded dedicated retained-model session; one real plan, actual descriptors, complete per-session return and exact cleanup",
+      "started_utc": "2026-11-15T01:22:30.259484+00:00",
+      "finished_utc": "2026-11-15T01:24:05.998345+00:00",
+      "model_sessions_created": 1
+    },
+    {
+      "id": "candidate-components-v1",
+      "stage": "baseline",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "FAIL",
+      "scope": "solo_check_candidate_v1.py",
+      "started_utc": "2026-11-15T01:34:21.827706+00:00",
+      "finished_utc": "2026-11-15T01:34:28.879117+00:00",
+      "script": "tools/solo_check_candidate_v1.py",
+      "source_sha256": "913f03a06c458f34a6409aaa01df247e98a8c09f4f14a81231d95f55681e6761",
+      "args": [
+        "candidate-components-v1"
+      ],
+      "exit_code": 1,
+      "measured_cpu_seconds": 3.734375,
+      "receipt_sha256": "c633865a76120a8bf9716c469f74181a87f964ff6275ea84e9c72ea289b73689"
+    },
+    {
+      "id": "candidate-components-v2",
+      "stage": "baseline",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_check_candidate_v1.py",
+      "started_utc": "2026-11-15T01:39:20.376324+00:00",
+      "finished_utc": "2026-11-15T01:39:28.919955+00:00",
+      "script": "tools/solo_check_candidate_v1.py",
+      "source_sha256": "913f03a06c458f34a6409aaa01df247e98a8c09f4f14a81231d95f55681e6761",
+      "args": [
+        "candidate-components-v2"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 4.0625,
+      "receipt_sha256": "649f3f61c6fc9a87f9f69697d6fc2ef22203e52f125345b8fed7f1d823636689"
+    },
+    {
+      "id": "product-guard-probes-v1",
+      "stage": "baseline",
+      "cpu_seconds": 300,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_guard_probes_v1.py",
+      "started_utc": "2026-11-15T01:39:47.945518+00:00",
+      "finished_utc": "2026-11-15T01:40:50.879099+00:00",
+      "script": "tools/solo_guard_probes_v1.py",
+      "source_sha256": "3b52292a1e2fbe01cb9e184484d62709f2aec3b4518ae6b3198be0bc40575679",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 0.921875,
+      "receipt_sha256": "4e14d99743f26b81d983964703357639b66b9eefa4c9050682b241ec80c17f7a"
+    },
+    {
+      "id": "remote-product-guard-probes-v1",
+      "stage": "baseline",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 180,
+      "remote": true,
+      "status": "PASS_REAL_CPU_AND_WALL_HARD_STOP",
+      "scope": "Two actual dedicated CPU/wall watchdog probes; zero inference",
+      "started_utc": "2026-11-15T01:39:48.007532+00:00",
+      "finished_utc": "2026-11-15T01:40:50.833545+00:00"
+    },
+    {
+      "id": "ui-build-v1",
+      "stage": "baseline",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_build_checks_v1.py",
+      "started_utc": "2026-11-15T01:42:23.520548+00:00",
+      "finished_utc": "2026-11-15T01:43:16.753493+00:00",
+      "script": "tools/solo_build_checks_v1.py",
+      "source_sha256": "8fb56b7a7cf78be920433d7f07e199aaf44d7f0b7615c8447c52c3792248afde",
+      "args": [
+        "ui-build-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 28.0,
+      "receipt_sha256": "0f26a5194d3fe07a8fb287b55fb8d002be146e3c08976566f8a6a74f7aa2f6fb"
+    },
+    {
+      "id": "real-acceptance-v1",
+      "stage": "completion",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_real_acceptance_v1.py",
+      "started_utc": "2026-11-15T01:44:43.062208+00:00",
+      "finished_utc": "2026-11-15T01:47:33.272136+00:00",
+      "script": "tools/solo_real_acceptance_v1.py",
+      "source_sha256": "2867fc9ff5a8a6f8f7f18cba14e9d56ca473c239312060fa4633d14e28aed015",
+      "args": [
+        "real-acceptance-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 18.015625,
+      "receipt_sha256": "dd62a731d0b1a980c61fcb1d5cbb2182ca036ac5733527b9512c3eb620286eee"
+    },
+    {
+      "id": "remote-real-acceptance-v1",
+      "stage": "completion",
+      "cpu_seconds": 5400,
+      "gpu_allocated_seconds": 1500,
+      "remote": true,
+      "status": "PASS_FIXED_REAL_MODEL_ACCEPTANCE",
+      "scope": "Fixed EN/TH API acceptance using retained real model and real source structures; all attempts retained",
+      "started_utc": "2026-11-15T01:44:44.217108+00:00",
+      "finished_utc": "2026-11-15T01:47:33.225423+00:00"
+    },
+    {
+      "id": "fresh-folder-rehearsal-v1",
+      "stage": "completion",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_rehearsal_v1.py",
+      "started_utc": "2026-11-15T01:47:54.099833+00:00",
+      "finished_utc": "2026-11-15T01:52:32.714384+00:00",
+      "script": "tools/solo_rehearsal_v1.py",
+      "source_sha256": "1ef8b737ddd083fccd533fde140ff79cfc1656aa7c3e1058060ec871bd0581cd",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 42.34375,
+      "receipt_sha256": "a7c3158c0d20def3b7d53567a81ae183f9fe740c111a4ed9568198f3744ed43f"
+    },
+    {
+      "id": "candidate-components-v3",
+      "stage": "completion",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_check_candidate_v1.py",
+      "started_utc": "2026-11-15T01:52:45.143071+00:00",
+      "finished_utc": "2026-11-15T01:52:53.481587+00:00",
+      "script": "tools/solo_check_candidate_v1.py",
+      "source_sha256": "913f03a06c458f34a6409aaa01df247e98a8c09f4f14a81231d95f55681e6761",
+      "args": [
+        "candidate-components-v3"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 4.453125,
+      "receipt_sha256": "d358e1817cb4a28a9d9266d959f0182cb04634e95dcca60f0b825c18bb8d036c"
+    },
+    {
+      "id": "ui-build-v2",
+      "stage": "completion",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_build_checks_v1.py",
+      "started_utc": "2026-11-15T01:52:54.640572+00:00",
+      "finished_utc": "2026-11-15T01:53:44.285241+00:00",
+      "script": "tools/solo_build_checks_v1.py",
+      "source_sha256": "8fb56b7a7cf78be920433d7f07e199aaf44d7f0b7615c8447c52c3792248afde",
+      "args": [
+        "ui-build-v2"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 30.390625,
+      "receipt_sha256": "a40095ca31c4b703bea9b4c1b2da2925a180648457a0f33f3dac86bc2aef1dbe"
+    },
+    {
+      "id": "live-interruption-v1",
+      "stage": "verification",
+      "cpu_seconds": 1200,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "FAIL_RESOURCE_LIMIT",
+      "scope": "solo_interruption_v1.py",
+      "started_utc": "2026-11-15T01:54:07.364757+00:00",
+      "finished_utc": "2026-11-15T02:56:35.106085+00:00",
+      "measured_cpu_seconds": 0.75,
+      "resource_receipt_sha256": "c7159d60ef551097cece822bc0b6be784db8c0bf5a9a20967bfc449cfc74538a"
+    },
+    {
+      "id": "remote-live-interruption-v1",
+      "stage": "verification",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 700,
+      "remote": true,
+      "status": "ABORTED_NO_MODEL_CALL_FULL_RETURN_CLEANUP",
+      "scope": "Actual in-flight server interruption, explicit runtime cleanup and new real model attempt after restart",
+      "started_utc": "2026-11-15T01:54:07.475508+00:00",
+      "finished_utc": "2026-11-15T02:56:35.086083+00:00"
+    },
+    {
+      "id": "live-interruption-v2",
+      "stage": "verification",
+      "cpu_seconds": 1200,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_interruption_v2.py",
+      "started_utc": "2026-11-15T02:56:36.354160+00:00",
+      "finished_utc": "2026-11-15T02:58:42.859060+00:00",
+      "script": "tools/solo_interruption_v2.py",
+      "source_sha256": "85ec39291cddb9182cfd81554acf0a9ae4cbdf363e2166d03488c6bca31d4a7f",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 6.640625,
+      "receipt_sha256": "f3387a3acbcf04a8e7ee637492cf9497f314d5d0a72a049be3a6e2059d102b17"
+    },
+    {
+      "id": "remote-live-interruption-v2",
+      "stage": "verification",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 700,
+      "remote": true,
+      "status": "PASS_ACTUAL_RUNNING_INTERRUPTION_AND_EXPLICIT_REAL_MODEL_RESUME",
+      "scope": "Actual in-flight server interruption, explicit runtime cleanup and new real model attempt after restart",
+      "started_utc": "2026-11-15T02:56:36.487538+00:00",
+      "finished_utc": "2026-11-15T02:58:42.800056+00:00"
+    },
+    {
+      "id": "browser-host-v1",
+      "stage": "verification",
+      "cpu_seconds": 1800,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_browser_host_v1.py",
+      "started_utc": "2026-11-15T02:59:03.057307+00:00",
+      "finished_utc": "2026-11-15T03:02:21.490515+00:00",
+      "script": "tools/solo_browser_host_v1.py",
+      "source_sha256": "691429485af7c248e77a3dd6459883d31a5ff4af031cc68104b69eec2f2d0fff",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 4.609375,
+      "receipt_sha256": "1e2366e6d7bbd1c7cf1e0fb375923b54a5777d0a3a53e15d59df04670fe4c12a"
+    },
+    {
+      "id": "remote-browser-session-v1",
+      "stage": "verification",
+      "cpu_seconds": 3600,
+      "gpu_allocated_seconds": 900,
+      "remote": true,
+      "status": "PASS_BOUNDED_BROWSER_HOST_LIFECYCLE",
+      "scope": "At most one UI-started 900-second model session for actual browser workflow; no automatic inference",
+      "started_utc": "2026-11-15T02:59:03.152324+00:00",
+      "finished_utc": "2026-11-15T03:02:21.427839+00:00"
+    },
+    {
+      "id": "no-code-components-v1",
+      "stage": "verification",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_check_candidate_v1.py",
+      "started_utc": "2026-11-15T03:05:09.145644+00:00",
+      "finished_utc": "2026-11-15T03:05:19.156663+00:00",
+      "script": "tools/solo_check_candidate_v1.py",
+      "source_sha256": "913f03a06c458f34a6409aaa01df247e98a8c09f4f14a81231d95f55681e6761",
+      "args": [
+        "no-code-components-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 5.234375,
+      "receipt_sha256": "79d555209d5f547dbc417e0c89a1ad8c8af6ad6028db9f44d862768caee99bb5"
+    },
+    {
+      "id": "no-code-build-v1",
+      "stage": "verification",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_build_checks_v1.py",
+      "started_utc": "2026-11-15T03:06:16.325677+00:00",
+      "finished_utc": "2026-11-15T03:07:05.957976+00:00",
+      "script": "tools/solo_build_checks_v1.py",
+      "source_sha256": "8fb56b7a7cf78be920433d7f07e199aaf44d7f0b7615c8447c52c3792248afde",
+      "args": [
+        "no-code-build-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 32.578125,
+      "receipt_sha256": "8047349787bc3f22f5d002a98d756212afa2327e0c415283e985ebf00a1f3355"
+    },
+    {
+      "id": "final-no-code-build-v2",
+      "stage": "verification",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_build_checks_v1.py",
+      "started_utc": "2026-11-15T03:08:41.734706+00:00",
+      "finished_utc": "2026-11-15T03:09:29.484742+00:00",
+      "script": "tools/solo_build_checks_v1.py",
+      "source_sha256": "8fb56b7a7cf78be920433d7f07e199aaf44d7f0b7615c8447c52c3792248afde",
+      "args": [
+        "final-no-code-build-v2"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 31.03125,
+      "receipt_sha256": "5cc60181da113a47df788f0c871ab92c13aa4cbe4837569e8633db5bd828dc28"
+    },
+    {
+      "id": "browser-host-v2",
+      "stage": "verification",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_browser_host_v2.py",
+      "started_utc": "2026-11-15T03:10:13.138021+00:00",
+      "finished_utc": "2026-11-15T03:15:10.312238+00:00",
+      "script": "tools/solo_browser_host_v2.py",
+      "source_sha256": "6d8927648d787233119e82e15e0f7ef17719d98654475a2414ea87f8850c90d2",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 5.5625,
+      "receipt_sha256": "5134bb5255e5f9eee9ce3a2e23dc8b3e23de8a369a4197263f003f22af77c49a"
+    },
+    {
+      "id": "remote-browser-session-v2",
+      "stage": "verification",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 900,
+      "remote": true,
+      "status": "PASS_BOUNDED_BROWSER_HOST_LIFECYCLE",
+      "scope": "At most one UI-started 900-second model session for actual browser workflow; no automatic inference",
+      "started_utc": "2026-11-15T03:10:13.210584+00:00",
+      "finished_utc": "2026-11-15T03:15:10.268686+00:00"
+    },
+    {
+      "id": "final-compiled-ui-v1",
+      "stage": "verification",
+      "cpu_seconds": 300,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_build_checks_v1.py",
+      "started_utc": "2026-11-15T03:15:27.644209+00:00",
+      "finished_utc": "2026-11-15T03:16:16.110843+00:00",
+      "script": "tools/solo_build_checks_v1.py",
+      "source_sha256": "8fb56b7a7cf78be920433d7f07e199aaf44d7f0b7615c8447c52c3792248afde",
+      "args": [
+        "final-compiled-ui-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 31.828125,
+      "receipt_sha256": "3adfa050f7130805f341d6114f510d7c130e7fde2ba5a515ffdd461dc94aae4a"
+    },
+    {
+      "id": "implementation-administration-v1",
+      "stage": "completion",
+      "cpu_seconds": 1800,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "RETAINED_UNMETERED_ADMINISTRATION",
+      "scope": "Retained ceiling for unmetered source authoring, inspections and administration; not measured aggregate CPU",
+      "started_utc": "2026-11-15T03:16:49.276206+00:00",
+      "finished_utc": "2026-11-15T03:16:49.297264+00:00"
+    },
+    {
+      "id": "final-product-and-archive-v1",
+      "stage": "verification",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_final_checks_v1.py",
+      "started_utc": "2026-11-15T03:17:18.259685+00:00",
+      "finished_utc": "2026-11-15T03:18:14.332935+00:00",
+      "script": "tools/solo_final_checks_v1.py",
+      "source_sha256": "c2aaf4dffa4ef30bb6b16d1099fe43cd1e91e0c6e5108d7c167529788adc802b",
+      "args": [
+        "final-product-and-archive-v1"
+      ],
+      "exit_code": 0,
+      "measured_cpu_seconds": 26.671875,
+      "receipt_sha256": "a7f345d95b51cea90e21f56c3a5b07a82408161ac2153adf020bfdfdba4a3a88"
+    },
+    {
+      "id": "browser-final-v1",
+      "stage": "verification",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_browser_final_v1.py",
+      "started_utc": "2026-11-15T03:19:35.809893+00:00",
+      "finished_utc": "2026-11-15T03:21:38.934417+00:00",
+      "script": "tools/solo_browser_final_v1.py",
+      "source_sha256": "4a32ba352c07a5ec863319b23fcdd110fe541c58750cd82919a30453bbecf6cf",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 2.921875,
+      "receipt_sha256": "becf115a84af76ec9b4456e4b8a962c74723359c3859c36a536a725f6ec6d47a"
+    },
+    {
+      "id": "final-release-rehearsal-v1",
+      "stage": "delivery",
+      "cpu_seconds": 1800,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_release_rehearsal_v1.py",
+      "started_utc": "2026-11-15T03:22:16.399231+00:00",
+      "finished_utc": "2026-11-15T03:25:31.178612+00:00",
+      "script": "tools/solo_release_rehearsal_v1.py",
+      "source_sha256": "401be294e5aa8bcda2373bbb8338d66a690c287d8a151f51a432e2a5c5e276f0",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 20.671875,
+      "receipt_sha256": "7e4ca44c51b67bf8db0bcc10f33c1048460900c694e5d9e0eea3090f0c343abc"
+    },
+    {
+      "id": "manual-build-v1",
+      "stage": "delivery",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_manual_v1.py",
+      "started_utc": "2026-11-15T03:26:16.142938+00:00",
+      "finished_utc": "2026-11-15T03:26:18.709562+00:00",
+      "script": "tools/solo_manual_v1.py",
+      "source_sha256": "ae3d7d5b86bc1bb7f68d3bca42a1fa494360218db62b8df10a464b63933d4f18",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 0.96875,
+      "receipt_sha256": "b3d09df53de5f5dd812b4d00c1d3830a2c6f6cce8555ba6c519d9c985f89569a"
+    },
+    {
+      "id": "final-remote-return-v1",
+      "stage": "delivery",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "FAIL",
+      "scope": "solo_remote_closeout_v1.py",
+      "started_utc": "2026-11-15T03:27:51.968835+00:00",
+      "finished_utc": "2026-11-15T03:27:59.391251+00:00",
+      "script": "tools/solo_remote_closeout_v1.py",
+      "source_sha256": "d84491a1af38c28cd00b05b64fa351160d4f68ce0728eb727598c12f880ba31a",
+      "args": [],
+      "exit_code": 1,
+      "measured_cpu_seconds": 0.609375,
+      "receipt_sha256": "bc9c23d7074fec7bde033f1f7204ded54d761d88fe8b888acfe9fcbb1b2f1973"
+    },
+    {
+      "id": "remote-final-return-v1",
+      "stage": "delivery",
+      "cpu_seconds": 1200,
+      "gpu_allocated_seconds": 0,
+      "remote": true,
+      "status": "FAIL",
+      "scope": "No GPU/inference; verify all session absences and return/reread/exact-clean inventory root",
+      "started_utc": "2026-11-15T03:27:52.077654+00:00",
+      "finished_utc": "2026-11-15T03:27:59.350734+00:00"
+    },
+    {
+      "id": "final-remote-return-v2",
+      "stage": "delivery",
+      "cpu_seconds": 600,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_remote_closeout_v2.py",
+      "started_utc": "2026-11-15T03:28:53.778080+00:00",
+      "finished_utc": "2026-11-15T03:29:02.531342+00:00",
+      "script": "tools/solo_remote_closeout_v2.py",
+      "source_sha256": "4ec630884a90f411bfdab5ec3ba65b70b38e5b9f733e8184d6153089092d847e",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 0.90625,
+      "receipt_sha256": "0ad8ad0897d0c368d270c8ae7509ac4f69e12ec6cb7522c170add71bf9bf005e"
+    },
+    {
+      "id": "remote-final-return-v2",
+      "stage": "delivery",
+      "cpu_seconds": 1200,
+      "gpu_allocated_seconds": 0,
+      "remote": true,
+      "status": "PASS_ALL_PRODUCT_REMOTE_RETURN_REREAD_AND_FRESH_ABSENCE",
+      "scope": "No GPU/inference; verify all session absences and return/reread/exact-clean inventory root",
+      "started_utc": "2026-11-15T03:28:53.881995+00:00",
+      "finished_utc": "2026-11-15T03:29:02.475828+00:00"
+    },
+    {
+      "id": "delivery-administration-v1",
+      "stage": "delivery",
+      "cpu_seconds": 2400,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "RETAINED_UNMETERED_ADMINISTRATION",
+      "scope": "Retained ceiling for unmetered packaging, visual review, source/Git audit, memory and delivery administration; not measured whole-host CPU",
+      "started_utc": "2026-11-15T03:30:41.011377+00:00",
+      "finished_utc": "2026-11-15T03:30:41.031394+00:00"
+    },
+    {
+      "id": "package-audit-v1",
+      "stage": "delivery",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "PASS",
+      "scope": "solo_package_audit_v1.py",
+      "started_utc": "2026-11-15T03:34:38.807916+00:00",
+      "finished_utc": "2026-11-15T03:34:45.816677+00:00",
+      "script": "tools/solo_package_audit_v1.py",
+      "source_sha256": "08c39ee688b9a95e712a5d8e28df89ccc2e2df2f0fe83e9aed92d1d4c3caa306",
+      "args": [],
+      "exit_code": 0,
+      "measured_cpu_seconds": 2.515625,
+      "receipt_sha256": "962a880eb1dad3c61f7fd5f145df2ccbe57345ee448b911c80ef4c7105b8910e"
+    },
+    {
+      "id": "final-account-and-git-administration-v1",
+      "stage": "delivery",
+      "cpu_seconds": 900,
+      "gpu_allocated_seconds": 0,
+      "remote": false,
+      "status": "RETAINED_UNMETERED_ADMINISTRATION",
+      "scope": "Retained ceiling for final source/index checks, project memory, account closure and main Git delivery; not measured whole-host CPU",
+      "started_utc": "2026-11-15T03:35:52.673377+00:00",
+      "finished_utc": "2026-11-15T03:35:52.727494+00:00"
+    }
+  ],
+  "model_attempts": [
+    {
+      "call_id": "solo-calibration-plan-v1",
+      "stage": "baseline",
+      "purpose": "calibration",
+      "status": "PASS_REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-3b0a05255074452d8cece3b68977cab2-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-4ad57dc0b38c44efa01d2a43fec10cda-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-833814813d7f4288b27ecea6b504ae7c-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-16f8345154284821b2f59db07345d261-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-2affc5318c474bc284bf14b7bdbd6486-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-5153ece8c0664440ab8c27ec00486a3f-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-5ad313771d424adb8581ad8423522f66-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-ef3192bc386e4d8e9720bc5052e3bc58-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-e2a250c082a64d31b099a61945531296-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-456bf0dcb9b44c57af3d126191f2d2b3-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-b4e5841f43dd439693234bc5f2db34dd-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-55baf056cd644668a787af3859475004-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-ea4a8f699ee9475bbdff5495e0d23ed2-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-97335d8b9d7d4dc28596d7eed26b3f9f-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-b114e114e08b4daa9db9590c92dcae65-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-55657e4675b84a87b3b69b34700b304d-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-e6eeae464632481893f5ba5827dcb250-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-cc6bca64494242bf86d0393ee934df82-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-b42b79c467c544bc8d4dc30b1f577e10-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-c9708eb869d341cfaca861bc50ad9765-1-plan",
+      "stage": "completion",
+      "purpose": "real-acceptance-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-ea2a735d0eff4e29817dff06f06ede85-1-plan",
+      "stage": "verification",
+      "purpose": "live-interruption-v2",
+      "status": "INTERRUPTED_UNKNOWN"
+    },
+    {
+      "call_id": "product-ea2a735d0eff4e29817dff06f06ede85-2-plan",
+      "stage": "verification",
+      "purpose": "live-interruption-v2",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-2a539d25783b475c92ef23f3a62b9eb2-1-plan",
+      "stage": "verification",
+      "purpose": "browser-v1",
+      "status": "REAL_RESPONSE"
+    },
+    {
+      "call_id": "product-ac3af233cbb84fafbca57b1ff91c078c-1-plan",
+      "stage": "verification",
+      "purpose": "browser-v2",
+      "status": "REAL_RESPONSE"
+    }
+  ],
+  "fix_verify_cycles": [
+    {
+      "cycle": 1,
+      "stage": "baseline",
+      "status": "PASS",
+      "scope": "Decouple product runtime and prove bounded lifecycle; one pre-dispatch generated-shell quoting error caught by compile was corrected before any runtime session"
+    },
+    {
+      "cycle": 2,
+      "stage": "completion",
+      "status": "PASS",
+      "scope": "Reviewed product workflow, lifecycle, real-data UI and consolidated acceptance"
+    },
+    {
+      "cycle": 3,
+      "stage": "verification",
+      "status": "PASS",
+      "scope": "Retain wall-gap aborted lifecycle probe; recover orphaned preparation and finish consolidated lifecycle/browser acceptance without replaying model attempts"
+    }
+  ],
+  "active_jobs": [],
+  "measured_local_component_cpu_seconds": 313.109375,
+  "whole_host_actual_cpu": "NOT_ESTABLISHED",
+  "unmetered_administration": "BOOKED_NOT_ZERO",
+  "unused_allowance": "CLOSED_NOT_REUSABLE"
+}

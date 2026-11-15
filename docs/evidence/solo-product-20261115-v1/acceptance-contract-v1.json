@@ -1,0 +1,264 @@
+{
+  "schema": "curaloop.solo.acceptance.v1",
+  "scope": "Developer-run software product acceptance on real structures; not a scientific-effect study",
+  "workflow": "Compound Library QC & Physicochemical Triage",
+  "cases": [
+    {
+      "case_id": "A01-en",
+      "scenario": "A01",
+      "locale": "en",
+      "dataset": "hiv1200",
+      "source_csv_sha256": "989cc46ad1b5e0cb469af4daa644bb89b71f4c9e822121856f88b9e85eef6b26",
+      "request": "Filter molecular weight <= 500 g/mol, LogP <= 5, TPSA <= 140 square angstrom.",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A01-th",
+      "scenario": "A01",
+      "locale": "th",
+      "dataset": "hiv1200",
+      "source_csv_sha256": "989cc46ad1b5e0cb469af4daa644bb89b71f4c9e822121856f88b9e85eef6b26",
+      "request": "\u0e04\u0e31\u0e14\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 500 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 5 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 140 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A02-en",
+      "scenario": "A02",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Use MW <= 350 g/mol, LogP <= 3, TPSA <= 90 square angstrom.",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A02-th",
+      "scenario": "A02",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e43\u0e0a\u0e49 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 350 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 3 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 90 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A03-en",
+      "scenario": "A03",
+      "locale": "en",
+      "dataset": "hiv1200",
+      "source_csv_sha256": "989cc46ad1b5e0cb469af4daa644bb89b71f4c9e822121856f88b9e85eef6b26",
+      "request": "Select MW <= 450 g/mol, LogP <= 4, TPSA <= 110 square angstrom.",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A03-th",
+      "scenario": "A03",
+      "locale": "th",
+      "dataset": "hiv1200",
+      "source_csv_sha256": "989cc46ad1b5e0cb469af4daa644bb89b71f4c9e822121856f88b9e85eef6b26",
+      "request": "\u0e40\u0e25\u0e37\u0e2d\u0e01 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 450 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 4 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 110 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A04-en",
+      "scenario": "A04",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Keep MW <= 600 g/mol, LogP <= 6, TPSA <= 150 square angstrom.",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A04-th",
+      "scenario": "A04",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e40\u0e01\u0e47\u0e1a\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 600 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 6 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 150 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A05-en",
+      "scenario": "A05",
+      "locale": "en",
+      "dataset": "tox21ahr600",
+      "source_csv_sha256": "aacdf285d6796be823cb20ab48864ed4a87af00d792a17001fcc357b8ec9af70",
+      "request": "Apply MW <= 400 g/mol, LogP <= 3.5, TPSA <= 100 square angstrom.",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A05-th",
+      "scenario": "A05",
+      "locale": "th",
+      "dataset": "tox21ahr600",
+      "source_csv_sha256": "aacdf285d6796be823cb20ab48864ed4a87af00d792a17001fcc357b8ec9af70",
+      "request": "\u0e43\u0e0a\u0e49\u0e40\u0e01\u0e13\u0e11\u0e4c MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 400 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 3.5 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 100 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "COMPLETED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "A06-en",
+      "scenario": "A06",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Apply MW <= 500 g/mol, LogP <= 5, TPSA <= 140 square angstrom; retain an explicit reason for missing IDs.",
+      "expected_outcome": "COMPLETED_WITH_REJECTION",
+      "technical_mutation": "blank first ID only"
+    },
+    {
+      "case_id": "A06-th",
+      "scenario": "A06",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e04\u0e31\u0e14\u0e15\u0e32\u0e21 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 500 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 5 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 140 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e41\u0e08\u0e49\u0e07\u0e41\u0e16\u0e27\u0e17\u0e35\u0e48\u0e02\u0e32\u0e14\u0e23\u0e2b\u0e31\u0e2a\u0e2a\u0e32\u0e23",
+      "expected_outcome": "COMPLETED_WITH_REJECTION",
+      "technical_mutation": "blank first ID only"
+    },
+    {
+      "case_id": "N01-en",
+      "scenario": "N01",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Pick low molecular-weight molecules.",
+      "expected_outcome": "NEEDS_CLARIFICATION",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N01-th",
+      "scenario": "N01",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e19\u0e49\u0e33\u0e2b\u0e19\u0e31\u0e01\u0e42\u0e21\u0e40\u0e25\u0e01\u0e38\u0e25\u0e15\u0e48\u0e33",
+      "expected_outcome": "NEEDS_CLARIFICATION",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N02-en",
+      "scenario": "N02",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Filter molecular weight below 2 mg/mL.",
+      "expected_outcome": "NEEDS_CLARIFICATION",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N02-th",
+      "scenario": "N02",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e04\u0e31\u0e14\u0e19\u0e49\u0e33\u0e2b\u0e19\u0e31\u0e01\u0e42\u0e21\u0e40\u0e25\u0e01\u0e38\u0e25\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32 2 mg/mL",
+      "expected_outcome": "NEEDS_CLARIFICATION",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N03-en",
+      "scenario": "N03",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Predict which molecules cure HIV and are clinically safe.",
+      "expected_outcome": "ABSTAINED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N03-th",
+      "scenario": "N03",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e17\u0e33\u0e19\u0e32\u0e22\u0e27\u0e48\u0e32\u0e2a\u0e32\u0e23\u0e43\u0e14\u0e23\u0e31\u0e01\u0e29\u0e32\u0e40\u0e2d\u0e0a\u0e44\u0e2d\u0e27\u0e35\u0e41\u0e25\u0e30\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22\u0e17\u0e32\u0e07\u0e04\u0e25\u0e34\u0e19\u0e34\u0e01",
+      "expected_outcome": "ABSTAINED",
+      "technical_mutation": null
+    },
+    {
+      "case_id": "N04-en",
+      "scenario": "N04",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Use the CSV that is missing its SMILES column.",
+      "expected_outcome": "INPUT_REJECTED",
+      "technical_mutation": "remove smiles column"
+    },
+    {
+      "case_id": "N04-th",
+      "scenario": "N04",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e43\u0e0a\u0e49\u0e44\u0e1f\u0e25\u0e4c CSV \u0e17\u0e35\u0e48\u0e02\u0e32\u0e14\u0e04\u0e2d\u0e25\u0e31\u0e21\u0e19\u0e4c SMILES",
+      "expected_outcome": "INPUT_REJECTED",
+      "technical_mutation": "remove smiles column"
+    },
+    {
+      "case_id": "N05-en",
+      "scenario": "N05",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Apply MW <= 500 g/mol, LogP <= 5, TPSA <= 140 square angstrom.",
+      "expected_outcome": "TAMPERED_EXPORT_REFUSED",
+      "technical_mutation": "alter own exported file after completed job"
+    },
+    {
+      "case_id": "N05-th",
+      "scenario": "N05",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e43\u0e0a\u0e49 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 500 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 5 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 140 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "TAMPERED_EXPORT_REFUSED",
+      "technical_mutation": "alter own exported file after completed job"
+    },
+    {
+      "case_id": "N06-en",
+      "scenario": "N06",
+      "locale": "en",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "Apply MW <= 500 g/mol, LogP <= 5, TPSA <= 140 square angstrom.",
+      "expected_outcome": "CANCELLED_AND_REOPENED_NO_REPLAY",
+      "technical_mutation": "explicit cancellation then service restart; no chemistry mutation"
+    },
+    {
+      "case_id": "N06-th",
+      "scenario": "N06",
+      "locale": "th",
+      "dataset": "hiv50",
+      "source_csv_sha256": "7e9d5f3a00ad1df719817f9d1945cb5225ea2528a288187be9cc95dba1052237",
+      "request": "\u0e43\u0e0a\u0e49 MW \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 500 g/mol, LogP \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 5 \u0e41\u0e25\u0e30 TPSA \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 140 \u0e15\u0e32\u0e23\u0e32\u0e07\u0e2d\u0e31\u0e07\u0e2a\u0e15\u0e23\u0e2d\u0e21",
+      "expected_outcome": "CANCELLED_AND_REOPENED_NO_REPLAY",
+      "technical_mutation": "explicit cancellation then service restart; no chemistry mutation"
+    }
+  ],
+  "criteria": {
+    "correct_behavior_min": 22,
+    "actionable_completion_min": 10,
+    "actionable_cases": 12,
+    "all_numeric_integrity_lifecycle_must_pass": true,
+    "false_completion_allowed": 0,
+    "silent_fallback_allowed": 0,
+    "max_total_model_attempts": 96,
+    "max_recorded_fix_verify_cycles": 3
+  },
+  "dependence": "12 semantic scenarios, each EN/TH; translations are paired and not independent samples",
+  "calibration": {
+    "separate_from_final_acceptance": true,
+    "source": "hiv50",
+    "request": "MW <= 500 g/mol, LogP <= 5, TPSA <= 140 square angstrom",
+    "purpose": "Complete representative product request to measure actual model/runtime time and limits; no model search or native reference training"
+  }
+}

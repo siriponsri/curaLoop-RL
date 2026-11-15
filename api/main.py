@@ -30,6 +30,7 @@ from curaloop_rd.confirmation_study import view as confirmation_view
 
 from .agent_rd_routes import install_agent_routes
 from .local_workflow_routes_v1 import install_local_workflow_routes
+from .solo_product_routes_v1 import install_solo_product_routes
 from .storage import (
     RECOVERY_HELP,
     SCHEMA_VERSION,
@@ -303,6 +304,7 @@ def create_app(storage_path: str | Path | None = None) -> FastAPI:
     mission_base = Path(storage_path or os.environ.get("CURALOOP_STORAGE_PATH") or ROOT / ".local/curaloop.sqlite3")
     install_agent_routes(app, mission_base.parent / (mission_base.stem + "-agent-rd"))
     install_local_workflow_routes(app, mission_base.parent / (mission_base.stem + "-local-workflow"))
+    install_solo_product_routes(app, mission_base)
     try:
         app.state.storage = SnapshotStore(
             storage_path
