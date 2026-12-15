@@ -1,0 +1,32 @@
+{
+  "contract_version": "0.4.0-design",
+  "id": "demo:handoff",
+  "illustrative": true,
+  "source_repository": "https://github.com/siriponsri/patent-to-pilot",
+  "source_commit": "cca33abba5572c773ee0754c3bef9e9493e63198",
+  "bridge_contract_version": "0.4.0-design",
+  "recipient_id": "demo:owner",
+  "purpose": "local_research",
+  "projection_id": "demo:projection",
+  "artifact_ids": [
+    "demo:artifact-patent"
+  ],
+  "allowed_exposure_roles": [
+    "illustrative"
+  ],
+  "payload_field_allowlist": [
+    "illustrative",
+    "document_id",
+    "document_role",
+    "field",
+    "value",
+    "omissions"
+  ],
+  "protected_material_included": false,
+  "execution_authorized": false,
+  "notes": [
+    "Synthetic fixture only.",
+    "Original payload hash is producer-reported and is not independently rechecked from this filtered projection.",
+    "No live tools, jobs, API calls or scientific claims are authorized."
+  ]
+}

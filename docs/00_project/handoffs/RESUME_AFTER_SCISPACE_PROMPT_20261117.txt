@@ -1,0 +1,21 @@
+ทำงานต่อที่ C:\Users\User\Desktop\myProject\curaloop-rl โดยเริ่มจากการทบทวนงานวิจัยหลังได้ผล SciSpace
+
+อ่าน AGENTS.md, C:\Users\User\.codex\RTK.md และ HANDOFF.md ที่ root ของ repo ก่อน เอกสาร HANDOFF ฉบับล่าสุดระบุสถานะและลำดับการอ่านแล้ว อย่าใช้หัวข้อ active/pending จากแผนเก่าหรือ handoff ที่เก็บเป็นประวัติมาเริ่มงาน
+
+อ่านบริบทประกอบที่:
+C:\Users\User\Downloads\CuraLoop_SciSpace_Research_Pack_20261117\CORE_UPLOAD\01_CURRENT_RESEARCH_CONTEXT.md
+
+จากนั้นอ่านผล SciSpace ที่ผมแนบ/ระบุในข้อความนี้ หากยังไม่มีไฟล์ผลใหม่ ให้แจ้งว่ารอไฟล์ อย่านำ deep-research-report.md รุ่นเก่ามาแทนคำตอบ SciSpace
+
+สิ่งที่ต้องทำในรอบนี้:
+1. ยืนยัน branch/HEAD และ local changes ปัจจุบันก่อน โดยรักษา HANDOFF และเอกสารที่ยังไม่ commit ไว้
+2. เปรียบเทียบข้อเสนอ SciSpace กับผลจริง ทั้งผลลบ/ผลไม่ชัด และตรวจ references สำคัญจาก primary sources ระบุสิ่งที่ถูก สิ่งที่ต้องแก้ สิ่งที่ยังไม่ยืนยัน และผลต่อแบบวิจัย
+3. เสนอหนึ่งแผนที่ดีที่สุด ให้ contribution และคำถามวิจัยชัด พร้อมความต่างจากงานใกล้เคียง dataset/benchmark ที่มี paper รองรับ baseline ที่ยุติธรรม การแบ่งข้อมูล/กลุ่มแหล่งที่มา scoring/statistics ต้นทุน และข้อจำกัด
+4. เสนอแผนเดียวตั้งแต่ readiness/calibration ที่มีขอบเขต ไปถึงทดลอง วิเคราะห์ และส่งผลให้ผมพิจารณาก่อนเขียน manuscript ระบุ CPU/GPU-hours เวลา RAM/disk/download contingency และเกณฑ์หยุด โดยไม่วนเปิด qualification หรือเปลี่ยน benchmark/model อัตโนมัติ
+5. ประเมินว่าอะไรยังขาดสำหรับ ESE เป้าหมายหลัก/JSS สำรอง ผลลบหรือผลไม่ต่างยังเป็นผลที่รายงานได้ แต่ห้ามฝืน claim หรือรับประกันตีพิมพ์ รวมสิ่งที่ต้องให้ผมตัดสินใจไว้ครั้งเดียวหลังแผนพร้อมตรวจ
+
+สถานะสำคัญ: Product v1 จบแล้ว บัญชีทดลองเดิมปิดทั้งหมด งาน AgentRD เดิมรันครบและ P ไม่เหนือกว่า B2 ส่วน external benchmark comparison ใหม่ยัง NOT_RUN อย่าสรุปว่าไม่เคยทดลอง agent มาก่อน หรือว่าผ่าน product acceptance แล้วจึงพร้อมตีพิมพ์
+
+รอบนี้อนุญาตอ่าน วิเคราะห์ ตรวจแหล่งอ้างอิง และจัดทำแผนที่ตรวจสอบได้ ยังไม่อนุมัติเปิด Goal ทดลอง ใช้ SSH/CPU-GPU ทดลอง ดาวน์โหลด model/dataset บริการเสียเงิน หรือเขียน manuscript ใหม่ ต้องเสนอ scope และงบใหม่ให้ผมพิจารณาก่อน รักษา final16/private CF1 rows/hidden outcomes ให้ปิด และห้ามแก้ frozen results/ledgers หรือรันงานเก่าซ้ำเพื่อให้ผ่าน
+
+เอกสาร repo เป็นภาษาอังกฤษ อธิบายกับผมเป็นภาษาไทย และทำตามข้อกำหนด parent sole writer/no subagents ใน repo ครับ

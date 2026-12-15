@@ -1,0 +1,52 @@
+{
+  "contract_version": "0.4.0-design",
+  "id": "demo:plan",
+  "illustrative": true,
+  "task_id": "demo:task",
+  "budget_id": "demo:budget",
+  "status": "PROPOSED",
+  "steps": [
+    {
+      "step_id": "demo:step1",
+      "capability_id": "ptp:artifact_read",
+      "depends_on": [],
+      "input_artifact_ids": [
+        "demo:artifact-patent"
+      ],
+      "output_ref": "demo:planned-output1"
+    },
+    {
+      "step_id": "demo:step2",
+      "capability_id": "conductor:verify_projection",
+      "depends_on": [
+        "demo:step1"
+      ],
+      "input_artifact_ids": [
+        "demo:artifact-patent"
+      ],
+      "output_ref": "demo:planned-output2"
+    },
+    {
+      "step_id": "demo:step3",
+      "capability_id": "conductor:entity_link",
+      "depends_on": [
+        "demo:step2"
+      ],
+      "input_artifact_ids": [
+        "demo:artifact-patent"
+      ],
+      "output_ref": "demo:planned-output3"
+    },
+    {
+      "step_id": "demo:step4",
+      "capability_id": "conductor:render_dossier",
+      "depends_on": [
+        "demo:step3"
+      ],
+      "input_artifact_ids": [
+        "demo:artifact-patent"
+      ],
+      "output_ref": "demo:planned-output4"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/task_request.schema.json",
+  "title": "Task Request",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "actor_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "purpose": {
+      "enum": [
+        "local_research",
+        "product_display",
+        "redistribution"
+      ]
+    },
+    "budget_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "input_artifact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+      },
+      "minItems": 1
+    },
+    "exposure_role": {
+      "enum": [
+        "illustrative",
+        "public_approved",
+        "internal_approved",
+        "protected",
+        "unknown"
+      ]
+    },
+    "requested_outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "execution_requested": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "objective",
+    "actor_id",
+    "purpose",
+    "budget_id",
+    "input_artifact_ids",
+    "exposure_role",
+    "requested_outputs",
+    "execution_requested"
+  ],
+  "additionalProperties": false
+}

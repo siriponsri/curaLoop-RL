@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-20",
+  "agent": "literature_audit",
+  "scope": "Focused patent evidence extension; not a systematic review",
+  "constraints": [
+    "No paid research sessions",
+    "No corpus/model/benchmark downloads",
+    "No inference or experiments",
+    "No legal/FTO conclusion",
+    "No access to protected evaluations"
+  ],
+  "operations": [
+    {
+      "tool": "SciSpace.search",
+      "query": "Which reusable public datasets and pipelines link chemical or pharmaceutical patents to extracted molecular structures and experimentally measured bioactivity, while preserving patent document provenance and distinguishing claims from assay evidence? Include SureChEMBL, BindingDB patent curation, chemical patent extraction benchmarks and entity linking. year:2015-2026 limit:8",
+      "result": "HARVEST identified; several posters/repository items excluded from core evidence."
+    },
+    {
+      "tool": "SciSpace.fetch",
+      "id": "harvest-unlocking-the-dark-bioactivity-data-of-kdhn5s962lkb",
+      "result": "Metadata and abstract, not full text. Generic topic tags and Journal Article classification not accepted as verified."
+    },
+    {
+      "tool": "Web primary search",
+      "queries_or_search_targets": [
+        "SureChEMBL large-scale chemically annotated patent document database",
+        "BindingDB patent curation 2024/2025",
+        "ChEMU chemical patent extraction benchmark",
+        "Chemical structure extraction from patents 2026 benchmark",
+        "HARVEST patent bioactivity extraction",
+        "Papyrus curated bioactivity dataset",
+        "PubChem 2025 update",
+        "SureChEMBL current bulk-data documentation"
+      ],
+      "result": "Primary papers, official data landing pages and maintained documentation identified."
+    },
+    {
+      "tool": "scite.search_literature",
+      "identifiers": [
+        "10.1093/nar/gkv1253",
+        "10.64898/2026.03.15.711910",
+        "10.1007/978-3-030-45442-5_74",
+        "10.1021/acs.chemrestox.6c00057"
+      ],
+      "limit": 4,
+      "result": "Metadata verified; initial fulltextStatus=not_searched is not full-text reading."
+    },
+    {
+      "tool": "scite.read_fulltext",
+      "doi": "10.64898/2026.03.15.711910",
+      "offsets": [
+        0,
+        8000,
+        16000,
+        24000
+      ],
+      "length": 8000,
+      "result": "source=fulltext. Read 0–32000 of32500 characters; body version differs from SciSpace abstract."
+    },
+    {
+      "tool": "scite.read_fulltext",
+      "doi": "10.1093/nar/gkae1075",
+      "offsets": [
+        0,
+        8000
+      ],
+      "length": 8000,
+      "result": "source=fulltext. Read 0–16000 of34283 characters, including curation and shared-source lineage."
+    },
+    {
+      "tool": "scite.read_fulltext",
+      "doi": "10.1093/nar/gkv1253",
+      "offsets": [
+        0,
+        8000
+      ],
+      "length": 8000,
+      "result": "source=fulltext. Read 0–16000 of32706 characters, including extraction pipeline."
+    },
+    {
+      "tool": "scite.read_fulltext",
+      "doi": "10.1021/acs.chemrestox.6c00057",
+      "offsets": [
+        0
+      ],
+      "length": 8000,
+      "result": "No readable body. No full-text claims made."
+    },
+    {
+      "tool": "scite.search_literature",
+      "titles": [
+        "BindingDB in 2024: a FAIR knowledgebase of protein-small molecule binding data",
+        "Papyrus: a large-scale curated dataset aimed at bioactivity predictions",
+        "PubChem 2025 update"
+      ],
+      "limit": 3,
+      "result": "Returned BindingDB, Papyrus journal article and Papyrus preprint. PubChem verified separately through primary sources."
+    },
+    {
+      "tool": "Web primary retrieval (opens and indexed search results)",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/39574417/",
+        "https://jcheminf.biomedcentral.com/articles/10.1186/s13321-022-00672-x",
+        "https://chembl.gitbook.io/surechembl/downloads/bulk-data",
+        "https://data.mendeley.com/datasets/wy6745bjfj/1",
+        "https://zenodo.org/records/13987985"
+      ],
+      "result": "Primary metadata/methods and official schema/release metadata used at recorded read depths."
+    },
+    {
+      "tool": "Web.system1_search_query",
+      "queries": [
+        "\"PubChem 2025 update\" DOI authors",
+        "\"ChEMU: Named Entity Recognition and Event Extraction of Chemical Reactions from Patents\" authors",
+        "\"HARVEST\" \"711910\" code dataset GitHub"
+      ],
+      "result": "PubChem and ChEMU metadata verified; no independently verified HARVEST artifact/version/license added."
+    }
+  ],
+  "access_and_quality_limits": [
+    "Direct PMC opens for some sources returned a CAPTCHA; no bypass attempted. Indexed scite body or primary publisher page used where available.",
+    "Direct bioRxiv full page returned403; scite indexed body used, version pin unresolved.",
+    "PubMed query-page open returned internal error; exact primary record obtained by search.",
+    "HARVEST headline counts/agreement disagree between SciSpace and indexed body; excluded from synthesis.",
+    "Official BindingDB homepage snapshots had inconsistent counts; no current dataset counts used.",
+    "Search coverage is targeted and cannot establish absence of prior work.",
+    "Root coordinates other connected research apps; this log records only this subagent's calls."
+  ],
+  "artifact_policy": "No large verbatim paper excerpts retained in deliverable. Normalized metadata and synthesis only."
+}
+

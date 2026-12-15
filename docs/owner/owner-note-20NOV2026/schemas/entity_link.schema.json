@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/entity_link.schema.json",
+  "title": "Entity Link",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "left_entity_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "right_entity_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "relation": {
+      "enum": [
+        "exact_identity",
+        "standardized_parent",
+        "ambiguous",
+        "no_match"
+      ]
+    },
+    "source_form": {
+      "enum": [
+        "explicit_structure",
+        "salt_or_parent",
+        "stereochemistry_unspecified",
+        "markush",
+        "text_mention"
+      ]
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+      },
+      "minItems": 1
+    },
+    "transformation_notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "review_status": {
+      "enum": [
+        "proposed",
+        "checked_for_declared_identity",
+        "unresolved"
+      ]
+    },
+    "implies_bioactivity": {
+      "const": false
+    },
+    "implies_legal_scope": {
+      "const": false
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "left_entity_id",
+    "right_entity_id",
+    "relation",
+    "source_form",
+    "method",
+    "method_version",
+    "evidence_ids",
+    "transformation_notes",
+    "review_status",
+    "implies_bioactivity",
+    "implies_legal_scope"
+  ],
+  "additionalProperties": false
+}

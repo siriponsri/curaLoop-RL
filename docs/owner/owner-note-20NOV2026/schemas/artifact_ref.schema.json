@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/artifact_ref.schema.json",
+  "title": "Artifact Ref",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "relative_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "media_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hash": {
+      "type": "object",
+      "properties": {
+        "algorithm": {
+          "const": "sha256"
+        },
+        "scheme": {
+          "enum": [
+            "file_bytes",
+            "utf8_text_bytes",
+            "ptp_canonical_json_payload_v1",
+            "canonical_json_utf8_sorted_compact"
+          ]
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "algorithm",
+        "scheme",
+        "digest"
+      ],
+      "additionalProperties": false
+    },
+    "artifact_kind": {
+      "enum": [
+        "patent_projection_payload",
+        "native_dossier",
+        "scientific_dossier",
+        "receipt",
+        "example_text"
+      ]
+    },
+    "producer_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "immutable": {
+      "const": true
+    },
+    "exposure_role": {
+      "enum": [
+        "illustrative",
+        "public_approved",
+        "internal_approved",
+        "protected",
+        "unknown"
+      ]
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "relative_path",
+    "media_type",
+    "size_bytes",
+    "hash",
+    "artifact_kind",
+    "producer_id",
+    "immutable",
+    "exposure_role"
+  ],
+  "additionalProperties": false
+}

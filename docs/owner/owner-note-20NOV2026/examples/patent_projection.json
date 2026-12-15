@@ -1,0 +1,79 @@
+{
+  "contract_version": "0.4.0-design",
+  "id": "demo:projection",
+  "illustrative": true,
+  "artifact_kind": "conductor.patent-evidence-projection",
+  "producer": {
+    "repository": "https://github.com/siriponsri/patent-to-pilot",
+    "commit": "cca33abba5572c773ee0754c3bef9e9493e63198",
+    "schema_name": "ILLUSTRATIVE producer example, not an actual export",
+    "schema_version": "illustrative",
+    "original_verification": "producer_reported",
+    "schema_sha256": "595e7ecc1dfda88363b5c2d63efcadec3d22d29c8ea6cf5f91cb602738ca4638",
+    "bridge_revision": "0.4.0-design-illustrative-fixture"
+  },
+  "producer_dossier_id": "ILLUSTRATIVE-NOT-A-REAL-DOSSIER",
+  "producer_dossier_version": 1,
+  "producer_run_id": "ILLUSTRATIVE-NOT-A-REAL-RUN",
+  "source_id": "demo:source1",
+  "producer_source_digest": {
+    "algorithm": "sha256",
+    "scheme": "ptp_canonical_json_payload_v1",
+    "digest": "78b6f6c6e59a91ac8ea72fe21bdcfe88e5b28b2dd6dcb905b9bd24bba1aee630"
+  },
+  "source_digest_verification": "producer_reported",
+  "received_artifact_id": "demo:artifact-patent",
+  "received_artifact_digest": {
+    "algorithm": "sha256",
+    "scheme": "file_bytes",
+    "digest": "c6d6a5d2f93382296fa9fbbd558e8d81bb18f1e5cf8fed6b734bfc09c74c2b9b"
+  },
+  "export_purpose": "local_research",
+  "recipient_id": "demo:owner",
+  "exposure_role": "illustrative",
+  "rights": {
+    "policy_id": "illustrative-fields-only",
+    "policy_revision": "fixture-v1",
+    "permitted_purposes": [
+      "local_research"
+    ],
+    "allowed_payload_fields": [
+      "illustrative",
+      "document_id",
+      "document_role",
+      "field",
+      "value",
+      "omissions"
+    ],
+    "basis": "Synthetic example authored only for this package; no upstream license is inferred."
+  },
+  "evidence_ids": [
+    "demo:evidence1"
+  ],
+  "validation_scope": "source_integrity_only",
+  "scientific_validation": "not_performed",
+  "legal_assessment": "not_performed",
+  "completeness": "partial_with_omissions",
+  "omissions": [
+    "source_text",
+    "quote_only_evidence"
+  ],
+  "original_payload_available_to_consumer": false,
+  "producer_schema_compatibility": "not_native_roundtrip",
+  "producer_project_id": "ILLUSTRATIVE-NOT-A-REAL-PROJECT",
+  "producer_parent_version": null,
+  "producer_job_id": null,
+  "source_provenance": {
+    "source_id": "demo:source1",
+    "source_uri": "urn:conductor:illustrative:source1",
+    "source_type": "illustrative_structured_document",
+    "source_revision": "fixture-v1",
+    "source_date": null,
+    "jurisdiction": null,
+    "retrieved_at": null,
+    "permitted_locator": "/technology_topic",
+    "rights_basis": "Synthetic fixture authored for this design package only.",
+    "omitted_metadata_fields": []
+  },
+  "producer_candidates": []
+}

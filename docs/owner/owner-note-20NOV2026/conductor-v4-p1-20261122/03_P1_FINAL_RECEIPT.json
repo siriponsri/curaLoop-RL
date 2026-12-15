@@ -1,0 +1,111 @@
+{
+  "status": "CLOSED_P1_NO_GO_FIXED_RESERVE_P2_NOT_RUN",
+  "release_repo_commit": "a8378f4d5398c6be9fc71957b8c25a8135bdf60c",
+  "original_bangkok_start": "2026-11-22T16:41:09+07:00",
+  "original_bangkok_deadline": "2026-12-06T16:41:09+07:00",
+  "amendment_bangkok_observed_start": "2026-11-22T16:48:30+07:00",
+  "closed_bangkok": "2026-11-22T16:57:06+07:00",
+  "amendment": "Owner approved live ChEMBL 37 and before/after schema verification with hashed responses, retaining all cohort/resource limits.",
+  "source_binding_before": {
+    "database_release_date": "2026-05-01",
+    "database_version": "ChEMBL_37",
+    "schema_canonical_sha256": {
+      "activity": "70421df293539813d67ffb5b1284ea2730df61455c818a84a03003ee01e4bc06",
+      "assay": "8edd13a1e2107245f7d17accef44dae099ec17900ed0139d97dc2d8f50714102",
+      "target": "e13cf56fa50ed1f758d3cd7a0913b03ef99f9439acdcad9d8a92cb44a1ed78e4"
+    },
+    "service_software_version": null
+  },
+  "source_binding_after": {
+    "database_release_date": "2026-05-01",
+    "database_version": "ChEMBL_37",
+    "schema_canonical_sha256": {
+      "activity": "70421df293539813d67ffb5b1284ea2730df61455c818a84a03003ee01e4bc06",
+      "assay": "8edd13a1e2107245f7d17accef44dae099ec17900ed0139d97dc2d8f50714102",
+      "target": "e13cf56fa50ed1f758d3cd7a0913b03ef99f9439acdcad9d8a92cb44a1ed78e4"
+    },
+    "service_software_version": null
+  },
+  "screen_summary": {
+    "activity_id_marker_rows_returned": 90,
+    "before_after_binding_match": true,
+    "blocker": null,
+    "certified_eligible_groups": null,
+    "completed_utc": "2026-11-22T09:55:52.976453+00:00",
+    "definite_exclusions": 65,
+    "exclusions_by_reason": {
+      "FEWER_THAN_FOUR_EXACT_IC50_ROWS": 3,
+      "FEWER_THAN_FOUR_IC50_ROWS": 59,
+      "TARGET_IC50_SCOPE_OVER_5000_ROWS": 3
+    },
+    "optimistic_upper_bound_on_qualified_groups": 95,
+    "reserve_size": 160,
+    "retained_response_bytes_cumulative": 872323,
+    "retained_response_bytes_new": 815582,
+    "scientific_activity_value_rows_collected": 0,
+    "screened_targets": 97,
+    "source_http_attempts_cumulative": 159,
+    "source_http_attempts_new": 152,
+    "status": "NO_GO_OPTIMISTIC_GROUP_BOUND_BELOW_96",
+    "unexamined_reserve_targets": 63,
+    "worker_measured_cpu_seconds": 1.390625,
+    "worker_wall_seconds": 277.344
+  },
+  "recount_summary": {
+    "checks": "PASS",
+    "universe_count": 5869,
+    "before_after_source_binding_match": true,
+    "excluded_breakdown": {
+      "FEWER_THAN_FOUR_IC50_ROWS": 59,
+      "FEWER_THAN_FOUR_EXACT_IC50_ROWS": 3,
+      "TARGET_IC50_SCOPE_OVER_5000_ROWS": 3
+    },
+    "screened_nonexcluded_count": 32,
+    "unexamined": 63,
+    "optimistic_max_groups": 95,
+    "response_bodies_verified": 152,
+    "preserved_identities": 21,
+    "verified_original_package_hashes": 83
+  },
+  "accounting": {
+    "p1_cpu_core_hours_cap": 40,
+    "p2_cpu_core_hours_cap": 32,
+    "cumulative_cpu_core_hours_cap": 72,
+    "previous_p1_booked_local_admin_core_hours": 2,
+    "resumed_job_and_admin_conservative_core_hours": 3,
+    "resumed_booking_basis": "12 logical cores over a 15 minute local closure window. The one-core worker booking and measured subtotal are included and are not added again.",
+    "resumed_admin_window_end_bangkok": "2026-11-22T17:03:30+07:00",
+    "cumulative_conservative_local_core_hours": 5,
+    "exact_local_aggregate_cpu_core_hours": null,
+    "allocated_gpu_hours_actual": 0,
+    "model_calls": 0,
+    "ssh_attempts": 0,
+    "model_download_bytes": 0,
+    "paid_spend_usd": 0
+  },
+  "scope": {
+    "eligible_groups_established": false,
+    "independence_graph": "NOT_RUN",
+    "prospective_split": "NOT_RUN",
+    "P2": "NOT_RUN_P1_GATE_FAILED",
+    "P3": "NOT_AUTHORIZED",
+    "protected_payload_access": false,
+    "active_jobs": []
+  },
+  "evidence_hashes": {
+    "release.json": "d8bbfd6d1bd864a4fbb47f4cca87d1593c73304e51b286bda20af136128caf52",
+    "settlement.json": "b5959f2d8bdc580f1b648367e1f4700db707e593cd72858a8971e7041b4ab45d",
+    "p1_screen.py": "e4ac3ab6fa3bebb0b7dcffad7764c96f3c27aa63884a0aba76cfcbea911a906e",
+    "p1-screen-freeze.json": "b52e7d6c1215eec0d5dbb1c00d53f75c1302b3a53292d5cf0ce5561a65775607",
+    "p1-screen-booking.json": "cd1d803c3c17cecf7631979d17a22b1e1cee3634629d528bd69ff3586ececfd5",
+    "p1-screen-http.jsonl": "8e94c59ac0e10a3ac8372390f374711eee5675a79f2e198b372fbdea5ebce3ca",
+    "p1-screen-targets.jsonl": "5e1cd3515c018674735c21974e9d0af2ff91610b6e844948ec1f28cae0f177c7",
+    "p1-frozen-target-reserve.json": "1b5f5c3eb057b606a00617750e49d1d48c2988c1630dcc6109ef6863d43e0235",
+    "p1-live-binding-before.json": "7ca0ff1dff7e0bc0fd8adb42f5384112dd049526a724153fb3163a8512190beb",
+    "p1-live-binding-after.json": "7ca0ff1dff7e0bc0fd8adb42f5384112dd049526a724153fb3163a8512190beb",
+    "p1-screen-report.json": "f395de536ab1f366779b750f8668ca6db4c6d1ac44e12b4acebd581de528bfc8",
+    "p1-recount.py": "8341ab991ad93d03f9c66bfccb4f07a11fd7a061efe15d565faf76db251448ad",
+    "p1-recount-result.json": "a9fe71845a7d53e58607c2d4148d0a0c6eca06d3e3f30ae696b70be8c090638d"
+  },
+  "owner_report_sha256": "62daf336b62e89f19198769957fbafc5e1be40d897841f56089d5492472da234"
+}

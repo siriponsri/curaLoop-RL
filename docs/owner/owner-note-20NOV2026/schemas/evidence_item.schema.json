@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/evidence_item.schema.json",
+  "title": "Evidence Item",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "evidence_kind": {
+      "enum": [
+        "patent_structured_field",
+        "patent_passage",
+        "activity_record",
+        "structure",
+        "computed_property",
+        "literature_statement",
+        "system_inference"
+      ]
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "artifact_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "locator": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "json_pointer",
+            "text_span",
+            "page_region",
+            "record_id"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "value"
+      ],
+      "additionalProperties": false
+    },
+    "section_role": {
+      "enum": [
+        "abstract",
+        "description",
+        "example",
+        "assay_table",
+        "claim_text",
+        "structured_field",
+        "unknown"
+      ]
+    },
+    "entity_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+      },
+      "minItems": 0
+    },
+    "support_status": {
+      "enum": [
+        "source_field_only",
+        "source_integrity_only",
+        "not_independently_validated",
+        "unsupported",
+        "unknown"
+      ]
+    },
+    "producer_reported_validation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bridge_check": {
+      "enum": [
+        "not_rechecked",
+        "projection_bytes_checked",
+        "permitted_original_checked"
+      ]
+    },
+    "exposure_role": {
+      "enum": [
+        "illustrative",
+        "public_approved",
+        "internal_approved",
+        "protected",
+        "unknown"
+      ]
+    },
+    "permitted_purposes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "local_research",
+          "product_display",
+          "redistribution"
+        ]
+      },
+      "minItems": 1
+    },
+    "omissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "scientific_validation": {
+      "enum": [
+        "not_performed",
+        "separately_evaluated"
+      ]
+    },
+    "legal_assessment": {
+      "enum": [
+        "not_performed",
+        "external_specialist_reference"
+      ]
+    },
+    "producer_evidence": {
+      "type": "object",
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "payload_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "evidence_kind": {
+          "enum": [
+            "source_fact",
+            "patent_disclosure",
+            "reported_experiment",
+            "regulatory_record",
+            "trial_record",
+            "system_inference",
+            "unresolved"
+          ]
+        },
+        "statement": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "support_basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extraction_method": {
+          "enum": [
+            "literal_span",
+            "structured_field",
+            "authored_inference"
+          ]
+        },
+        "verification_status": {
+          "enum": [
+            "not_checked",
+            "exact_span_checked",
+            "field_value_checked",
+            "not_independently_validated"
+          ]
+        },
+        "source_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jurisdiction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "omitted_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "evidence_id",
+        "source_version",
+        "payload_hash",
+        "evidence_kind",
+        "statement",
+        "support_basis",
+        "extraction_method",
+        "verification_status",
+        "source_date",
+        "jurisdiction",
+        "omitted_fields"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "evidence_kind",
+    "statement",
+    "source_id",
+    "artifact_id",
+    "locator",
+    "section_role",
+    "entity_ids",
+    "support_status",
+    "producer_reported_validation",
+    "bridge_check",
+    "exposure_role",
+    "permitted_purposes",
+    "omissions",
+    "scientific_validation",
+    "legal_assessment",
+    "producer_evidence"
+  ],
+  "additionalProperties": false
+}

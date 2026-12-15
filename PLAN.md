@@ -1,5 +1,11 @@
 # Method-first plan
 
+## Current research plan, 27 November 2026
+
+Scope one cancer-cell context and target, then review a bounded comparison of one-shot, rule-based and model-guided decisions. The [cancer-cell docking research design](docs/03_research/CANCER_CELL_DOCKING_DIRECTION.md) records the proposed endpoints and decisions needed before execution.
+
+## Earlier project plans
+
 **Latest: LR-DC2 is PAUSED_OWNER_REQUEST after complete dataset receipt.**
 Follow the [exact pause/resume handoff](docs/08_agent_rd/LR_DC2_DATASET_PAUSE_HANDOFF_20261111.md).
 No next phase runs before owner resume. The effective168-hour clock starts then;

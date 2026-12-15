@@ -1,0 +1,120 @@
+{
+  "checked_at_utc": "2026-11-20T12:51:28.074765+00:00",
+  "scope": "Offline design schemas, illustrative fixture invariants, arithmetic and authorization flags only",
+  "status": "PASS",
+  "schema_count": 10,
+  "illustrative_fixture_count": 13,
+  "negative_cases": [
+    {
+      "name": "artifact hash mismatch",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "artifact digest mismatch"
+    },
+    {
+      "name": "relative path traversal",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "unsafe artifact path"
+    },
+    {
+      "name": "absolute Windows path",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "absolute artifact path"
+    },
+    {
+      "name": "unknown contract version",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "'0.4.0-design' was expected"
+    },
+    {
+      "name": "workflow cycle",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "cyclic workflow dependency"
+    },
+    {
+      "name": "unresolved dependency",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "unresolved workflow dependency"
+    },
+    {
+      "name": "wrong intended purpose",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "purpose mismatch"
+    },
+    {
+      "name": "unapproved transmitted field",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "payload contains a field outside the projection allowlist"
+    },
+    {
+      "name": "protected material role",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "protected or unknown exposure role"
+    },
+    {
+      "name": "original source check without source",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "original digest recheck claimed without original payload"
+    },
+    {
+      "name": "evidence original check without source",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "evidence claims original check without permitted original"
+    },
+    {
+      "name": "producer inference promoted to fact",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "original inference promoted to checked fact"
+    },
+    {
+      "name": "missing original field without omission",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "missing original field has no omission record"
+    },
+    {
+      "name": "native/projected artifact confusion",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "filtered projection mislabeled as native"
+    },
+    {
+      "name": "source integrity promoted to science",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "scientific validation needs a separate independent evaluation contract"
+    },
+    {
+      "name": "invented exact Markush link",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "ambiguous form promoted to exact identity"
+    },
+    {
+      "name": "proposed budget starts execution",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "execution requested without active authority"
+    },
+    {
+      "name": "unsupported evidence text",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "evidence statement does not match the transmitted field"
+    },
+    {
+      "name": "negative resource budget",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "-1 is less than the minimum of 0"
+    },
+    {
+      "name": "symlink artifact",
+      "status": "REJECTED_AS_EXPECTED",
+      "reason": "symlink artifact path"
+    }
+  ],
+  "research_ledger_arithmetic": "PASS",
+  "execution_authorization_remains": false,
+  "scientific_or_integration_result": "NOT_RUN",
+  "limits": [
+    "No native PTP round-trip check",
+    "No real service/MCP/authentication run",
+    "No scientific oracle or data eligibility validation",
+    "No browser GUI acceptance",
+    "No performance measurement",
+    "No exhaustive security verification"
+  ]
+}

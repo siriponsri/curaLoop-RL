@@ -1,0 +1,88 @@
+{
+  "schema": "egfr-l858r-phase2-preflight-receipt-v1",
+  "status": "CLOSED_BLOCKED_LOCAL_DEPENDENCY_PREFLIGHT",
+  "release": {
+    "source": "Owner release in Orchestrator thread, message position 129",
+    "phase1_contract": "docs/03_research/CANCER_CELL_DOCKING_PHASE1_REPORT_20261127.md",
+    "executor": "gpt-6.2-sol medium via Codex"
+  },
+  "start_utc": "2026-11-27T04:13:54.6417078+00:00",
+  "deadline_utc": "2026-11-30T04:13:54.6417078+00:00",
+  "closed_utc": "2026-11-27T04:17:31.0671914+00:00",
+  "limits": {
+    "cpu_core_seconds": 43200,
+    "preflight_cpu_core_seconds": 7200,
+    "concurrent_cpu_equivalents": 2,
+    "scratch_bytes": 524288000,
+    "inbound_bytes": 52428800,
+    "docking_attempts": 80,
+    "model_attempts": 52,
+    "controller_revisions": 2
+  },
+  "usage": {
+    "docking_attempts": 0,
+    "model_attempts": 0,
+    "controller_revisions": 0,
+    "inbound_structure_bytes": 0,
+    "gpu_allocations": 0,
+    "paid_spend": 0,
+    "preflight_cpu_core_seconds_reserved": 2598,
+    "actual_cpu_core_seconds": null,
+    "structure_attempts": 0,
+    "remote_jobs": 0
+  },
+  "elapsed_seconds": 216.4254836,
+  "logical_processors_for_charge": 12,
+  "preflight_cap_pass": true,
+  "cpu_accounting": "Conservative entire preflight wall window times observed logical processors, rounded up. No experimental compute. Not measured aggregate CPU.",
+  "private_work_dir": ".local/egfr-l858r-phase2-20261127-v1",
+  "private_bytes_at_close": 16870.0,
+  "ledger_sha256": "c9166d1af8bb9619361a52952e78904d1f9ad39c49d419d18678509c488fa4b9",
+  "probe_artifacts": [
+    {
+      "file": "inventory.json",
+      "bytes": 7642,
+      "sha256": "80673036a2d634c2d7b9f9af517c725198da17a1cc408fbee6fa28eb240f694f"
+    },
+    {
+      "file": "inventory.ps1",
+      "bytes": 4481,
+      "sha256": "c27f1bf6bcee2bd0f265451adcf91d1fa30fffc1b68cf49a97c058d737919cd9"
+    },
+    {
+      "file": "path-commands.json",
+      "bytes": 570,
+      "sha256": "04cc305fbb33bfa936be2306be6f04ac16f596b7f7598c2c835d7cb99022743f"
+    },
+    {
+      "file": "rdkit-import.json",
+      "bytes": 80,
+      "sha256": "fe92dbeefdc4df713594d8185ce21c44794b0f2345f24b98afac9df703ea8eb5"
+    },
+    {
+      "file": "ubuntu-inventory.json",
+      "bytes": 380,
+      "sha256": "ad4bf1f389ee91791d1d6434c73a691629dd359326e8e02929bc3df5cdb50b84"
+    },
+    {
+      "file": "ubuntu-inventory.ps1",
+      "bytes": 1573,
+      "sha256": "7f710f5a5e93405a2469d159077d565078a8f48185b810f4657c630f402aef37"
+    }
+  ],
+  "active_pilot_jobs": 0,
+  "outcome": {
+    "vina_and_preparation": "BLOCKED",
+    "evaluator": "BLOCKED",
+    "local_cpu_actor": "BLOCKED",
+    "isolation_acceptance": "NOT_RUN",
+    "coordinate_admission": "NOT_RUN",
+    "protocol_freeze": "NOT_RUN",
+    "docking": "NOT_RUN",
+    "scoring": "NOT_RUN",
+    "replay": "NOT_RUN",
+    "model_inference": "NOT_RUN",
+    "policy_revisions": "NOT_RUN",
+    "effect": "NOT_ESTIMABLE"
+  }
+}

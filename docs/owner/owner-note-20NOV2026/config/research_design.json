@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0",
+  "design_version": "4.0",
+  "date": "2026-11-20",
+  "status": "PROPOSED_NOT_RUN_NOT_AUTHORIZED",
+  "study_title": "Feedback-dependent scientific evidence acquisition under a fixed interaction budget",
+  "scope": {
+    "product": "Broad GUI scientific workspace with tool registry, ToolUniverse-compatible catalog access and MCP integration",
+    "primary_research": "Supported compound-target evidence dossier completion using a bounded scientific capability subset",
+    "excluded": [
+      "molecule-generation RL",
+      "LLM weight fine-tuning",
+      "clinical/biological discovery efficacy claims",
+      "GUI screenshot-control learning",
+      "patent retrieval as a second main study",
+      "automatic new tools/models/benchmarks"
+    ],
+    "previous_v3_budget_inherited": false
+  },
+  "authorization": {
+    "planning_documents": true,
+    "static_schema_fixture_validation": true,
+    "experiments": false,
+    "scientific_data_acquisition": false,
+    "inference_or_training": false,
+    "ssh_or_remote_changes": false,
+    "new_model_download": false,
+    "paid_services": false,
+    "manuscript": false,
+    "publication": false,
+    "hidden_outcomes": false
+  },
+  "source": {
+    "name": "ChEMBL bounded single-release IC50 evidence",
+    "release": null,
+    "release_status": "UNVERIFIED",
+    "target_frame": "public human single-protein targets",
+    "fixed_local_checks": "RDKit version and installed status must be verified",
+    "data_ground_truth": "Source-faithful scientific projection; not experimental confirmation of biological efficacy"
+  },
+  "cohort": {
+    "proposed_dependency_groups": {
+      "training": 48,
+      "development": 16,
+      "final": 32,
+      "total": 96
+    },
+    "eligibility_and_independence_status": "UNVERIFIED",
+    "candidate_target_id_cap": 160,
+    "dossiers_per_group": 4,
+    "nominal_dossiers": 384,
+    "core_orderings_per_group": 2,
+    "macro_preparation_training_orderings": 4,
+    "dependency_edges": [
+      "target identity/aliases",
+      "compound identity",
+      "assay identity",
+      "source-document joins"
+    ],
+    "inadequate_frame_action": "STOP_BEFORE_CONFIRMATORY_FREEZE_AND_RETURN_OWNER_DECISION",
+    "automatic_smaller_test_set": false
+  },
+  "task": {
+    "dossier_requirements": [
+      "source-based evidence inventory with completeness and qualifiers",
+      "within-assay exact-value descriptive summary"
+    ],
+    "all_main_dossiers_source_answerable": true,
+    "partial_evidence_is_complete_success": false,
+    "weights": "four equally weighted requested dossiers",
+    "tool_action_families": [
+      "resolve_identifier",
+      "fetch_activity_page",
+      "fetch_assay_metadata",
+      "fetch_declared_source_metadata",
+      "stop"
+    ],
+    "max_grounded_candidate_actions": 32,
+    "fixed_normalizer_and_gate_not_optional_actions": true
+  },
+  "budget": {
+    "unit": "charged model/external/scientific interaction",
+    "atomic_tool_provider_request_maximum": 1,
+    "multi_request_adapter_rule": "charge every underlying provider request",
+    "failed_redundant_cached_blocked_attempts_charged": true,
+    "external_candidate_finding_requests_charged": true,
+    "main_external_candidate_finding_requests": 0,
+    "local_candidate_enumeration": "count calls and CPU/wall; zero external/model interaction credits",
+    "main_small_controller_model_calls": 0,
+    "training_interaction_budgets": [
+      8,
+      12
+    ],
+    "primary_test_interaction_budget": 12,
+    "secondary_test_interaction_budgets": [
+      8,
+      16
+    ],
+    "max_main_episode_interactions": 16,
+    "llm_baseline_secondary_budgets_status": "NOT_PLANNED",
+    "no_prefix_substitution": true,
+    "model_retries": 0,
+    "llm_model_calls_per_primary_episode_cap": 6,
+    "invalid_model_output_or_timeout": "TERMINATE_EPISODE_NO_REPAIR"
+  },
+  "controller": {
+    "method": "Small action-scoring Double-DQN",
+    "max_input_features": 96,
+    "hidden_units": [
+      64,
+      64
+    ],
+    "max_parameters": 50000,
+    "gamma": 1,
+    "replay_buffer_transition_cap": 100000,
+    "minibatch_size": 64,
+    "learning_rate_candidates": [
+      0.001,
+      0.0003
+    ],
+    "optimizer": "Adam",
+    "optimizer_update_interval_environment_steps": 4,
+    "target_network_update_interval_optimizer_steps": 500,
+    "exploration": {
+      "initial_epsilon": 1,
+      "final_epsilon": 0.05,
+      "linear_decay_fraction": 0.2
+    },
+    "training_seeds": [
+      17,
+      29,
+      43
+    ],
+    "settings": 2,
+    "total_runs": 6,
+    "episodes_per_run_cap": 20000,
+    "optimizer_updates_per_run_cap": 50000,
+    "total_optimizer_updates_cap": 300000,
+    "development_checkpoints_per_run": 5,
+    "checkpoint_episode_schedule": [
+      4000,
+      8000,
+      12000,
+      16000,
+      20000
+    ],
+    "checkpoint_choice": "final scheduled checkpoint only; earlier checks monitor, do not select best checkpoint",
+    "hyperparameter_selection": "development mean completion at budget12 across all three training seeds; final outputs concealed",
+    "reward": "(correct_complete_releases - 2*incorrect_or_unsupported_releases)/4",
+    "wrong_release_penalty_status": "PROPOSED_ENGINEERING_PREFERENCE",
+    "runtime_oracle_labels_visible_to_policy": false
+  },
+  "policies": {
+    "non_llm_final_families": [
+      "D0_DEPENDENCY",
+      "D1_GREEDY",
+      "B0_CONTEXTUAL_BANDIT",
+      "I0_IMITATION",
+      "R0_RL",
+      "RBLIND"
+    ],
+    "primary_llm_family": "L0_FROZEN_LLM_TYPED_PLANNER",
+    "llm_primary_only": true,
+    "macro_strategies": [
+      "dependency_first",
+      "round_robin",
+      "shared_metadata_first",
+      "observed_lowest_remaining_cost"
+    ],
+    "bandit_imitation_training_labels": "scripted/macro-strategy training pool only; no RL demonstrations under non-RL label",
+    "primary_comparator_candidates": [
+      "D0_DEPENDENCY",
+      "D1_GREEDY",
+      "B0_CONTEXTUAL_BANDIT",
+      "I0_IMITATION"
+    ],
+    "primary_comparator_selection": "development highest completion at B12; fewer wrong releases; lower observed interaction use; fixed order D1,D0,B0,I0",
+    "complete_retrieval_reference_interaction_cap": 64,
+    "always_stop_and_random": "development sanity only",
+    "deterministic_repeats": "deduplicate exact identical computations; not independent replications"
+  },
+  "evaluation": {
+    "final_non_llm_families": 6,
+    "final_orderings": 2,
+    "evaluation_seeds": 3,
+    "primary_endpoint": "equal-dependency-group mean correct complete dossiers / 4",
+    "primary_contrast": "Q_R0 - Q_development_selected_non_RL_baseline",
+    "bootstrap": {
+      "resamples": 10000,
+      "unit": "final dependency group",
+      "interval": "paired percentile95%; conditional on observed training/development",
+      "preserve_all_arm_order_seed_budget_outcomes": true
+    },
+    "multiplicity": "Holm for any declared formal multiple-comparator superiority family; otherwise estimation-first secondary reporting",
+    "proposed_practical_difference": 0.05,
+    "practical_difference_status": "OWNER_REVIEW_POLICY_NOT_POWER_GUARANTEE",
+    "llm_baseline_final_episodes": 192,
+    "llm_secondary_evaluation": false,
+    "live_product_scenarios": 32,
+    "synthetic_fixture_rows_in_scientific_exposure_count": false
+  },
+  "model_calls": {
+    "final_llm": {
+      "formula": "32*2*3*floor(12/2)",
+      "maximum": 1152
+    },
+    "calibration_llm": {
+      "formula": "8*2*1*floor(12/2)",
+      "maximum": 96
+    },
+    "live_product": {
+      "formula": "32*2",
+      "maximum": 64
+    },
+    "engineering_reserve": {
+      "formula": "fixed total across at most2 correction cycles",
+      "maximum": 128
+    },
+    "total_maximum": 1440
+  },
+  "operation_ledger": {
+    "definition": "Upper bounds on state-transition/charged-interaction records and bounded diagnostic evaluations; not all local machine operations",
+    "model_call_overlap": "model requests are included in applicable rows; do not add full model ledger as disjoint cost",
+    "entries": [
+      {
+        "name": "rl_training",
+        "formula": "6*20000*12",
+        "maximum": 1440000
+      },
+      {
+        "name": "macro_preparation",
+        "formula": "48*4*4*(8+12)",
+        "maximum": 15360
+      },
+      {
+        "name": "rl_development",
+        "formula": "6*5*16*2*(8+12)",
+        "maximum": 19200
+      },
+      {
+        "name": "bandit_imitation_development",
+        "formula": "6*16*2*(8+12)",
+        "maximum": 3840
+      },
+      {
+        "name": "deterministic_pilot",
+        "formula": "4*16*2*(8+12)",
+        "maximum": 2560
+      },
+      {
+        "name": "final_non_llm",
+        "formula": "6*32*2*3*(8+12+16)",
+        "maximum": 41472
+      },
+      {
+        "name": "final_llm_interactions",
+        "formula": "32*2*3*12",
+        "maximum": 2304
+      },
+      {
+        "name": "calibration_llm_interactions",
+        "formula": "8*2*12",
+        "maximum": 192
+      },
+      {
+        "name": "live_product_interactions",
+        "formula": "32*(8+2)",
+        "maximum": 320
+      },
+      {
+        "name": "engineering_interactions",
+        "formula": "128+128",
+        "maximum": 256
+      },
+      {
+        "name": "complete_retrieval_reference",
+        "formula": "32*2*64",
+        "maximum": 4096
+      },
+      {
+        "name": "development_enumeration",
+        "formula": "fixed cap",
+        "maximum": 50000
+      }
+    ],
+    "explicit_subtotal": 1579600,
+    "unallocated_remainder": 20400,
+    "total_cap": 1600000
+  },
+  "resource_caps": {
+    "aggregate_cpu_core_hours": 240,
+    "allocated_gpu_device_hours": 48,
+    "elapsed_calendar_days": 42,
+    "combined_cpu_equivalents": 4,
+    "gpus": 1,
+    "concurrent_model_requests": 1,
+    "ram_GiB": 32,
+    "additional_disk_GiB": 32,
+    "scientific_transfer_GiB": 4,
+    "scientific_request_attempts": 12000,
+    "transport_attempts_per_request": 3,
+    "candidate_activity_records_per_target": 5000,
+    "candidate_activity_records_total": 250000,
+    "new_model_download_bytes": 0,
+    "paid_service_spend": 0,
+    "human_effort_estimate_hours": [
+      80,
+      140
+    ],
+    "hardware_and_throughput_status": "UNVERIFIED_REQUIRES_MEASURED_PREFLIGHT"
+  },
+  "phase_caps": [
+    {
+      "phase": "P0",
+      "cpu_core_hours": 8,
+      "gpu_device_hours": 0
+    },
+    {
+      "phase": "P1",
+      "cpu_core_hours": 40,
+      "gpu_device_hours": 0
+    },
+    {
+      "phase": "P2",
+      "cpu_core_hours": 32,
+      "gpu_device_hours": 8
+    },
+    {
+      "phase": "P3",
+      "cpu_core_hours": 100,
+      "gpu_device_hours": 0
+    },
+    {
+      "phase": "P4",
+      "cpu_core_hours": 40,
+      "gpu_device_hours": 36
+    },
+    {
+      "phase": "P5",
+      "cpu_core_hours": 20,
+      "gpu_device_hours": 4
+    }
+  ],
+  "disk_allocation_GiB": {
+    "raw_cache": 12,
+    "traces": 4,
+    "features_replay": 3,
+    "small_models_configs": 1,
+    "temporary": 4,
+    "headroom": 8
+  },
+  "calibration": {
+    "phases": 1,
+    "maximum_engineering_correction_cycles": 2,
+    "candidate_request_timeout_seconds": 120,
+    "timeout_status": "PROPOSED; choose once from measured pilot beforefreeze",
+    "automatic_model_benchmark_reward_source_switching": false
+  },
+  "patent_bridge": {
+    "role": "future external evidence branch; not maintraining reward or second confirmatory study",
+    "first_mode": "read-only approved versioned evidence",
+    "distinctions": [
+      "patent relevance",
+      "scientific evidential support",
+      "legal status or freedom to operate"
+    ],
+    "ptp_main_commit_parent_verified": "cca33abba5572c773ee0754c3bef9e9493e63198",
+    "ptp_snapshot_time": "2026-11-20T12:13:43Z",
+    "ptp_active_status": "Pinned handoff reports detached AM-7 stage2a/sensitivity on dr-train and TEST sealed; live process status unverified",
+    "must_not": [
+      "interrupt activePTPjobs",
+      "resume activePTPjobs",
+      "merge activePTPwork",
+      "read sealedTEST",
+      "use private labels or hiddenoutcomes"
+    ],
+    "closed_accounts_statement_scope": "CuraLoop only; not Patent-to-Pilot"
+  },
+  "immutable_boundaries": [
+    "historic negative AL/RL outcomes",
+    "frozen ledgers/results",
+    "final16",
+    "privateCF1rows",
+    "hiddenoutcomes",
+    "PTPsealedTEST",
+    "PTPactivejobs"
+  ],
+  "results": {
+    "status": "NOT_RUN",
+    "primary_effect": null,
+    "interval": null,
+    "rl_benefit": null,
+    "source_eligibility": null,
+    "capacity_feasibility": null
+  }
+}

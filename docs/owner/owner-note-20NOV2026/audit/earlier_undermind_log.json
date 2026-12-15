@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-20",
+  "tool": "Undermind",
+  "operations": [
+    {
+      "operation": "get_orientation",
+      "status": "success",
+      "connected_account": "present; email redacted"
+    },
+    {
+      "operation": "list_workspaces",
+      "status": "success",
+      "returned": 1,
+      "chosen_existing_workspace_id": "fa9827a6-d943-4486-a2ca-ecb83059160c",
+      "chosen_existing_workspace_title": "Cross-domain patent retrieval methods"
+    },
+    {
+      "operation": "inspect_folders",
+      "status": "success",
+      "result": "No folders yet."
+    },
+    {
+      "operation": "search_papers",
+      "search_type": "semantic",
+      "query": "We study adaptive orchestration of scientific or biomedical tools under a limited inference and tool-call budget. A sequential decision policy chooses which tool to invoke, whether to acquire more evidence, and when to stop, while independent verification measures final task correctness and provenance rather than using the policy's learned reward model as its own evaluator. We compare reinforcement learning with deterministic workflows, greedy acquisition, and contextual-bandit routing to determine whether feedback-dependent multistep decisions improve verified outcomes per unit cost.",
+      "limit": 10,
+      "detail_level": "full",
+      "status": "success",
+      "result_count": 10
+    },
+    {
+      "operation": "get_paper_info",
+      "cite_keys": [
+        "Bad22",
+        "Liu26",
+        "Kap26",
+        "Sak26",
+        "Che26"
+      ],
+      "show_doi": true,
+      "status": "success"
+    },
+    {
+      "operation": "display_references",
+      "cite_keys": [
+        "Bad22",
+        "Kap26",
+        "Che26"
+      ],
+      "status": "interactive_card_displayed"
+    }
+  ],
+  "explicit_mutations": [],
+  "deep_searches_started": 0,
+  "paid_operations_invoked": 0,
+  "logs_note": "Verbatim abstracts and connected account email omitted from portable log. Exact returned metadata headers retained.",
+  "raw_search_metadata_headers": "[Bad22] Leveraging Reinforcement Learning for Task Resource Allocation in Scientific Workflows (2022)\n2022 IEEE International Conference on Big Data (Big Data), pp. 3714-3719\nDate: 2022-11-22\nBy Jonathan Bader, Nicolas Zunker, Soeren Becker, Odej Kao - 13 citations - 3.3 cit./yr\nPDF ✓\n\n[Liu26] Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection (2026)\nArXiv\nDate: 2026-09-09\nBy Hao-Yue Liu, Xiao-Yu Ma, Ye-Heng Chen, Zhi-Chao Wang, Xiao-Ying Tang\nPDF ✓\n\n[Kap26] Federation Is Nearly Free, Reasoning Is Not: Tradeoffs for AI Co-Scientists in Protein Characterization Workflows (2026)\nArXiv\nDate: 2026-08-25\nBy M. Kapur, T. Boe, Abby Jerger, Paul Rigor\nPDF ✓\n\n[Bin26] Adaptive ETL Orchestration for Biomedical Data Streams Using Reinforcement Learning (2026)\n2026 IEEE International Conference on Automation, Quality and Testing, Robotics (AQTR), pp. 1-4\nDate: 2026-05-21\nBy B. Bindea, C. Cenan, Gratiana Hermann, Z. Spârchez\nPDF X\n\n[Yan26] Process-Reward Tactic Evolution for Long-Horizon Bioinformatics Workflows (2026)\nArXiv\nDate: 2026-06-18\nBy Ling-Zhi Yang, Yubo Fan, Songli Wu, Gilchan Park\nPDF ✓\n\n[Sak26] BioWeaver: Adaptive Workflow Orchestration for Biomedical Data Integration with Progressive Deep Web Exploration (2026)\nProceedings of the 38th International Conference on Scalable Scientific Data Management\nDate: 2026-08-11\nBy S. M. Sakib, S. Y. Rubaiat, H. Jamil\nPDF X\n\n[Pan26] Scientific AI Agents Must Learn and Share (2026)\n2026 IEEE International Conference on Information Reuse and Integration for Data Science (IRI), pp. 557-562\nDate: 2026-07-01\nBy Thomas Pan, J. Y. Chen\nPDF X\n\n[Zha26] The Evidence Ladder for Reinforcement Learning in Healthcare: From Retrospective Policies to Trusted Interventions (2026)\nArXiv\nDate: 2026-09-20\nBy Yun-Fan Zhao\nPDF ✓\n\n[Ana26] What Structurally Breaks an Agent? Auditing Difficulty in Stateful Tool-Use Workflows (2026)\nUnknown Journal\nDate: 2026-11-02\nBy S. Anand, Ju-Fen Wang, Ya-Li Du\nPDF ✓\n\n[Che26] Case-Guided Sequential Assay Planning in Drug Discovery (2026)\nArXiv\nDate: 2026-01-21\nBy Tian-Chi Chen, Jan Bíma, Sean L. Wu, O. Ritter, Bing-Jia Yang, Xiang Yu\nPDF ✓",
+  "raw_selected_metadata_headers": "[Bad22] Leveraging Reinforcement Learning for Task Resource Allocation in Scientific Workflows (2022)\n2022 IEEE International Conference on Big Data (Big Data), pp. 3714-3719\nDate: 2022-11-22\nBy Jonathan Bader, Nicolas Zunker, Soeren Becker, Odej Kao - 13 citations - 3.3 cit./yr\nDOI: 10.1109/BigData55660.2022.10020688\nPDF ✓\n\n[Liu26] Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection (2026)\nArXiv\nDate: 2026-09-09\nBy Hao-Yue Liu, Xiao-Yu Ma, Ye-Heng Chen, Zhi-Chao Wang, Xiao-Ying Tang\nDOI: 10.48550/arXiv.2609.10221\nPDF ✓\n\n[Kap26] Federation Is Nearly Free, Reasoning Is Not: Tradeoffs for AI Co-Scientists in Protein Characterization Workflows (2026)\nArXiv\nDate: 2026-08-25\nBy M. Kapur, T. Boe, Abby Jerger, Paul Rigor\nDOI: 10.48550/arXiv.2608.25215\nPDF ✓\n\n[Sak26] BioWeaver: Adaptive Workflow Orchestration for Biomedical Data Integration with Progressive Deep Web Exploration (2026)\nProceedings of the 38th International Conference on Scalable Scientific Data Management\nDate: 2026-08-11\nBy S. M. Sakib, S. Y. Rubaiat, H. Jamil\nDOI: 10.1145/3828820.3828822\nPDF X\n\n[Che26] Case-Guided Sequential Assay Planning in Drug Discovery (2026)\nArXiv\nDate: 2026-01-21\nBy Tian-Chi Chen, Jan Bíma, Sean L. Wu, O. Ritter, Bing-Jia Yang, Xiang Yu\nDOI: 10.48550/arXiv.2601.14710\nPDF ✓",
+  "primary_checks": [
+    {
+      "cite_key": "Bad22",
+      "url": "https://arxiv.org/abs/2211.12076",
+      "status": "matching primary arXiv search record; abstract-level",
+      "source_ref": "turn919474154academia7"
+    },
+    {
+      "cite_key": "Liu26",
+      "url": "https://arxiv.org/abs/2609.10221",
+      "status": "direct primary fetch failed; index-level metadata and abstract only",
+      "source_ref": null
+    },
+    {
+      "cite_key": "Kap26",
+      "url": "https://arxiv.org/abs/2608.25215",
+      "status": "matching primary arXiv search record; abstract-level",
+      "source_ref": "turn919474154academia6"
+    },
+    {
+      "cite_key": "Sak26",
+      "url": "https://doi.org/10.1145/3828820.3828822",
+      "status": "direct publisher fetch failed; index-level metadata and abstract only",
+      "source_ref": null
+    },
+    {
+      "cite_key": "Che26",
+      "url": "https://arxiv.org/abs/2601.14710",
+      "status": "primary abstract and metadata opened",
+      "source_ref": "turn811777172view2"
+    }
+  ]
+}

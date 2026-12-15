@@ -1,0 +1,43 @@
+{
+  "contract_version": "0.4.0-design",
+  "id": "demo:evidence1",
+  "illustrative": true,
+  "evidence_kind": "patent_structured_field",
+  "statement": "Illustrative assay evidence workflow; no real patent or biological assertion.",
+  "source_id": "demo:source1",
+  "artifact_id": "demo:artifact-patent",
+  "locator": {
+    "kind": "json_pointer",
+    "value": "/value"
+  },
+  "section_role": "structured_field",
+  "entity_ids": [
+    "demo:entity-A"
+  ],
+  "support_status": "source_field_only",
+  "producer_reported_validation": "source_integrity_only",
+  "bridge_check": "projection_bytes_checked",
+  "exposure_role": "illustrative",
+  "permitted_purposes": [
+    "local_research"
+  ],
+  "omissions": [
+    "source_text",
+    "quote_only_evidence"
+  ],
+  "scientific_validation": "not_performed",
+  "legal_assessment": "not_performed",
+  "producer_evidence": {
+    "evidence_id": "ILLUSTRATIVE-NATIVE-EVIDENCE-001",
+    "source_version": "fixture-v1",
+    "payload_hash": "78b6f6c6e59a91ac8ea72fe21bdcfe88e5b28b2dd6dcb905b9bd24bba1aee630",
+    "evidence_kind": "source_fact",
+    "statement": "Illustrative assay evidence workflow; no real patent or biological assertion.",
+    "support_basis": "Illustrative structured field; no empirical claim.",
+    "extraction_method": "structured_field",
+    "verification_status": "field_value_checked",
+    "source_date": null,
+    "jurisdiction": null,
+    "omitted_fields": []
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/capability_descriptor.schema.json",
+  "title": "Capability Descriptor",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_service": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "IMPLEMENTED_UNVERIFIED",
+        "VERIFIED_FOR_DECLARED_SCOPE"
+      ]
+    },
+    "operation_kind": {
+      "enum": [
+        "read_existing",
+        "local_transform",
+        "create_job",
+        "mutate_job"
+      ]
+    },
+    "transport": {
+      "enum": [
+        "file",
+        "mcp_stdio",
+        "mcp_http",
+        "http",
+        "python",
+        "cli"
+      ]
+    },
+    "input_contract": {
+      "type": "string",
+      "minLength": 1
+    },
+    "output_contract": {
+      "type": "string",
+      "minLength": 1
+    },
+    "intended_purposes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "local_research",
+          "product_display",
+          "redistribution"
+        ]
+      },
+      "minItems": 1
+    },
+    "side_effects": {
+      "enum": [
+        "none",
+        "local_state",
+        "remote_job"
+      ]
+    },
+    "idempotency": {
+      "enum": [
+        "read_only",
+        "key_required",
+        "unsupported"
+      ]
+    },
+    "provider_requests_max_per_call": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "authority_required": {
+      "type": "string",
+      "minLength": 1
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "provider_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "implementation_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cost_hint": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "unknown",
+            "estimated",
+            "measured"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "timeout_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "cancel_support": {
+      "enum": [
+        "not_applicable",
+        "unsupported",
+        "request_supported"
+      ]
+    },
+    "validated_task_contracts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "name",
+    "owner_service",
+    "status",
+    "operation_kind",
+    "transport",
+    "input_contract",
+    "output_contract",
+    "intended_purposes",
+    "side_effects",
+    "idempotency",
+    "provider_requests_max_per_call",
+    "authority_required",
+    "enabled",
+    "preconditions",
+    "evidence_types",
+    "provider_version",
+    "implementation_ref",
+    "cost_hint",
+    "timeout_seconds",
+    "cancel_support",
+    "validated_task_contracts"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-20",
+  "scope": "Fresh pivot review: broad extensible online scientific/drug-discovery tools with optional MCP adapters,GUI,and a bounded RL-controller question.",
+  "scispace_queries": [
+    "Drug discovery agents trained with reinforcement learning to choose or sequence external computational tools or workflows, not reinforcement learning only for generating molecules. Also GUI visual no-code drug discovery orchestrators. year:2024-2026 limit:8",
+    "Which extensible scientific and drug-discovery agents expose heterogeneous online databases and computational tools through Model Context Protocol, reusable skills or workflow orchestration, especially ToolUniverse, BioManus, ChatInvent and no-code interfaces? year:2024-2026 limit:8"
+  ],
+  "scispace_fetch_ids": [
+    "wemol-a-cloud-based-and-zero-code-platform-for-ai-driven-vtqsdc1o7vfo",
+    "democratising-real-world-drug-discovery-through-agentic-ai-rbmxffe3x6u8",
+    "democratizing-ai-scientists-using-tooluniverse-uulqllytw69k",
+    "beyond-prompt-based-planning-mcp-native-graph-planning-based-zcutdqq0tvqc",
+    "experiences-with-model-context-protocol-servers-for-science-5ihy1c8aca2b"
+  ],
+  "scite_calls": [
+    {
+      "dois": [
+        "10.1016/j.drudis.2026.104605",
+        "10.1021/acs.jcim.6c00014",
+        "10.48550/arXiv.2606.04494"
+      ],
+      "limit": 3,
+      "result": "All3metadata returned; fulltext and SmartCitation snippets restricted by license/entitlement."
+    },
+    {
+      "dois": [
+        "10.48550/arXiv.2509.23426"
+      ],
+      "limit": 1,
+      "result": "Current-title metadata returned."
+    },
+    {
+      "dois": [
+        "10.48550/arXiv.2509.23426"
+      ],
+      "term": "\"Model Context Protocol\"",
+      "limit": 1,
+      "result": "Current metadata returned, no available body excerpt."
+    }
+  ],
+  "primary_verification": [
+    "arXiv abstract/metadata for ToolUniverse v3,BioManus(indexed),TRACE,MolReActv3,OnePolicyIsEnough(indexed),MCPscienceexperiences",
+    "ACS publisher-indexed abstract+issue metadata for WeMol",
+    "Elsevier publisher-indexed abstract/highlights for ChatInvent",
+    "TRACE targeted primary methods distinguish training-free adaptation from RL"
+  ],
+  "constraints": "No experiment,inference,dataset/model download,purchase,external write or table display. Root combines unified table and other connected-app logs.",
+  "status": "Targeted scoping review,not exhaustive. Publication-type labels from app indexes do not establish peer review.",
+  "notes": [
+    "No claim that GUI+MCP+RL is novel as a bundle.",
+    "Product extensibility may remain broad while research controller action/state/reward/evaluation remains narrow.",
+    "Raw metadata conflicts deliberately retained,not overwritten."
+  ],
+  "elicit_calls": [
+    {
+      "query": "Extensible biomedical scientific tool agents using Model Context Protocol or reusable tool interfaces, and learned reinforcement-learning policies for tool selection or workflow orchestration.",
+      "corpus": "elicit",
+      "filters": {
+        "minYear": 2024,
+        "maxYear": 2026
+      },
+      "maxResults": 6,
+      "response": {
+        "error_code": "INVALID_ARGUMENT"
+      }
+    },
+    {
+      "query": "Extensible biomedical scientific tool agents using Model Context Protocol and learned policies for tool selection or workflow orchestration",
+      "maxResults": 5,
+      "response": {
+        "error_code": "INVALID_ARGUMENT"
+      }
+    }
+  ],
+  "elicit_status": "CONNECTOR_ERROR; no paper records; no inference of null relevance; stopped after two attempts"
+}

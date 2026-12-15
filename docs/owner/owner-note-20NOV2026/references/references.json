@@ -1,0 +1,751 @@
+{
+  "schema_version": "1.0",
+  "review_type": "Focused design review; not systematic or exhaustive",
+  "date": "2026-11-20",
+  "references": [
+    {
+      "id": "V4L01",
+      "title": "BindingDB in 2024: a FAIR knowledgebase of protein-small molecule binding data",
+      "authors": [
+        "Tiqing Liu",
+        "Linda Hwang",
+        "Stephen K Burley",
+        "Carmen I Nitsche",
+        "Christopher Southan",
+        "W Patrick Walters",
+        "Michael K Gilson"
+      ],
+      "year": 2025,
+      "online_year": 2024,
+      "doi": "10.1093/nar/gkae1075",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39574417/",
+      "primary_fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701568/",
+      "venue": "Nucleic Acids Research 53(D1):D1633–D1644",
+      "publication_status": "journal article",
+      "read_depth": "Primary PubMed metadata/abstract; scite indexed fulltext chars 0–16000 (introduction, data structure, resource relationships, curation). Not entire paper.",
+      "source_refs": [
+        "turn814022244view0",
+        "turn430489456search0"
+      ],
+      "verified_status": "Primary metadata and relevant indexed fulltext verified; current dataset release not inspected",
+      "role": "Recommended reference-candidate source for bounded patent evidence verification",
+      "limitations": [
+        "Paper-era screening excludes binned-only affinity patents.",
+        "Database mirrors can share provenance.",
+        "Curated rows are not infallible ground truth.",
+        "Current data license/API limits and eligible cohort counts unverified."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L02",
+      "title": "SureChEMBL: a large-scale, chemically annotated patent document database",
+      "authors": [
+        "George Papadatos",
+        "Mark Davies",
+        "Nathan Dedman",
+        "Jon Chambers",
+        "Anna Gaulton",
+        "James Siddle",
+        "Richard Koks",
+        "Sean A. Irvine",
+        "Joe Pettersson",
+        "Nicko Goncharoff",
+        "Anne Hersey",
+        "John P. Overington"
+      ],
+      "year": 2016,
+      "online_year": 2015,
+      "doi": "10.1093/nar/gkv1253",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4702887/",
+      "venue": "Nucleic Acids Research 44(D1):D1220–D1228",
+      "publication_status": "journal article",
+      "read_depth": "Primary metadata and scite indexed fulltext chars 0–16000; introduction and data-content sections. Not entire paper.",
+      "source_refs": [
+        "turn271597514search0",
+        "turn271597514search1"
+      ],
+      "verified_status": "Primary identity and relevant indexed fulltext verified",
+      "role": "Patent–compound indexing and section provenance",
+      "limitations": [
+        "Historical implementation, not a current release specification.",
+        "Compound mention does not establish assay outcome."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L03",
+      "title": "SureChEMBL bulk data",
+      "authors": [
+        "EMBL-EBI SureChEMBL"
+      ],
+      "year": null,
+      "accessed": "2026-11-20",
+      "doi": null,
+      "url": "https://chembl.gitbook.io/surechembl/downloads/bulk-data",
+      "venue": "Official documentation",
+      "publication_status": "maintained documentation",
+      "read_depth": "Full retrieved documentation page, 98 lines",
+      "source_refs": [
+        "turn588533045view3"
+      ],
+      "verified_status": "Official schema documentation read; no files downloaded",
+      "role": "Current schema for compounds, patents, families, compound/section maps and biomedical entities",
+      "limitations": [
+        "Bulk snapshots and release-specific schema not inspected.",
+        "Unknown family_id is represented by -1 in documentation.",
+        "Section label does not interpret claim scope.",
+        "Current data-client documentation says old client no longer receives updates."
+      ]
+    },
+    {
+      "id": "V4L04",
+      "title": "HARVEST: Unlocking the Dark Bioactivity Data of Pharmaceutical Patents via Agentic AI",
+      "authors": [
+        "Viktoriia Shepard",
+        "Aibulat Musin",
+        "Kristina Chebykina",
+        "Natalia A. Zeninskaya",
+        "Lukia Mistryukova",
+        "Konstantin Avchaciov",
+        "Peter O. Fedichev"
+      ],
+      "authors_source": "SciSpace fetched metadata; first authors also matched scite",
+      "year": 2026,
+      "doi": "10.64898/2026.03.15.711910",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.03.15.711910v1",
+      "venue": "bioRxiv",
+      "publication_status": "preprint; no peer-reviewed venue verified",
+      "read_depth": "SciSpace metadata/abstract; primary indexed abstract; scite indexed main fulltext chars 0–32000 of 32500. Supplementary methods/artifacts not inspected.",
+      "source_refs": [
+        "turn271597514search9"
+      ],
+      "scispace_id": "harvest-unlocking-the-dark-bioactivity-data-of-kdhn5s962lkb",
+      "scispace_url": "https://scispace.com/papers/harvest-unlocking-the-dark-bioactivity-data-of-kdhn5s962lkb?utm_source=chatgpt&utm_medium=tool",
+      "verified_status": "Paper identity and relevant indexed body verified; source version unresolved",
+      "role": "Closest direct agentic patent bioactivity extraction and H-Bench prior",
+      "limitations": [
+        "SciSpace and current indexed body differ in record/scaffold/target totals and agreement figures; no headline quantitative claim adopted.",
+        "Strong reliance on structured USPTO XML/chemical attachments.",
+        "Markush and figure-only assay extraction limitations.",
+        "Most corpus records lack an independent reference according to paper.",
+        "Artifact URL, version and redistribution license unverified.",
+        "Absence from BindingDB does not prove pretraining exclusion."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L05",
+      "title": "ChEMU: Named Entity Recognition and Event Extraction of Chemical Reactions from Patents",
+      "authors": [
+        "Dat Quoc Nguyen",
+        "Zenan Zhai",
+        "Hiyori Yoshikawa",
+        "Biaoyan Fang",
+        "Christian Druckenbrodt",
+        "Camilo Thorne",
+        "Ralph Hoessel",
+        "Saber A. Akhondi",
+        "Trevor Cohn",
+        "Timothy Baldwin",
+        "Karin Verspoor"
+      ],
+      "year": 2020,
+      "doi": "10.1007/978-3-030-45442-5_74",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148043/",
+      "venue": "Advances in Information Retrieval, ECIR 2020; LNCS 12036:572–579",
+      "publication_status": "conference paper introducing CLEF evaluation lab",
+      "read_depth": "Primary indexed abstract/introduction/task description; primary author publication record. Entire paper and data not read.",
+      "source_refs": [
+        "turn938224403search3",
+        "turn938224403search4"
+      ],
+      "verified_status": "Primary metadata and task scope verified; dataset metadata only",
+      "role": "Optional reaction-role and event extraction task",
+      "related_resources": [
+        {
+          "id": "V4D01",
+          "title": "ChEMU Dataset for Information Extraction from Chemical Patents",
+          "doi": "10.17632/wy6745bjfj.1",
+          "url": "https://data.mendeley.com/datasets/wy6745bjfj/1",
+          "year": 2020,
+          "version": "1",
+          "publication_date": "2020-07-06",
+          "read_depth": "Official dataset landing metadata only",
+          "displayed_license": "CC BY-NC 3.0",
+          "source_refs": [
+            "turn271597514search6"
+          ]
+        }
+      ],
+      "limitations": [
+        "Reaction events are not bioactivity evidence tuples.",
+        "Noncommercial restriction displayed for dataset; no downstream redistribution permission inferred."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L06",
+      "title": "A Benchmark Evaluation of Chemical Structure Extraction from Patents: Insights and Challenges in Chemical Structure Recognition",
+      "authors": [
+        "Farina Tariq",
+        "Erik Ylipää",
+        "Lili Jiang",
+        "Patrik Ryden",
+        "Patrik L. Andersson"
+      ],
+      "year": 2026,
+      "doi": "10.1021/acs.chemrestox.6c00057",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42186716/",
+      "primary_fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13390035/",
+      "venue": "Chemical Research in Toxicology 39(7):1349–1356",
+      "publication_status": "journal article",
+      "read_depth": "Primary PubMed metadata/abstract only; scite returned no readable body",
+      "source_refs": [
+        "turn271597514search8"
+      ],
+      "verified_status": "Metadata/abstract verified; methods, artifact and detailed performance provisional",
+      "role": "Chemical diagram extraction boundary and optional component-level benchmark",
+      "limitations": [
+        "No dataset files or exact sample/metric details verified.",
+        "Do not extrapolate benchmark observations to all patent diagrams."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L07",
+      "title": "Papyrus: a large-scale curated dataset aimed at bioactivity predictions",
+      "authors": [
+        "O. J. M. Béquignon",
+        "B. J. Bongers",
+        "W. Jespers",
+        "A. P. IJzerman",
+        "B. van der Water",
+        "G. J. P. van Westen"
+      ],
+      "year": 2023,
+      "doi": "10.1186/s13321-022-00672-x",
+      "url": "https://link.springer.com/article/10.1186/s13321-022-00672-x",
+      "venue": "Journal of Cheminformatics 15, 3",
+      "publication_status": "journal article",
+      "read_depth": "Publisher abstract/introduction and selected methods: source integration, normalization, quality tiers, Papyrus++, mapping. Not entire paper.",
+      "source_refs": [
+        "turn814022244view2"
+      ],
+      "verified_status": "Primary metadata and selected methods verified; release contents not inspected",
+      "role": "Optional downstream predictive modelling resource",
+      "related_resources": [
+        {
+          "id": "V4D02",
+          "title": "Dataset — Papyrus 2024",
+          "authors": [
+            "Olivier J. M. Béquignon",
+            "Linde Schoenmaker"
+          ],
+          "year": 2024,
+          "version": "2024.2",
+          "url": "https://zenodo.org/records/13987985",
+          "doi": null,
+          "read_depth": "Official release metadata/change notes only; data not downloaded",
+          "source_refs": [
+            "turn430489456search1"
+          ]
+        }
+      ],
+      "limitations": [
+        "Modelling-oriented harmonization is not an original-patent evidence oracle.",
+        "Preserve assay/identity/provenance transformations.",
+        "Do not attribute paper results to later release contents."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L08",
+      "title": "PubChem 2025 update",
+      "authors": [
+        "Sunghwan Kim",
+        "Jie Chen",
+        "Tiejun Cheng",
+        "Asta Gindulyte",
+        "Jia He",
+        "Siqian He",
+        "Qingliang Li",
+        "Benjamin A Shoemaker",
+        "Paul A Thiessen",
+        "Bo Yu",
+        "Leonid Zaslavsky",
+        "Jian Zhang",
+        "Evan E Bolton"
+      ],
+      "year": 2025,
+      "online_year": 2024,
+      "doi": "10.1093/nar/gkae1059",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39558165/",
+      "primary_fulltext_url": "https://academic.oup.com/nar/article/53/D1/D1516/7903365",
+      "venue": "Nucleic Acids Research 53(D1):D1516–D1525",
+      "publication_status": "journal article",
+      "read_depth": "Primary metadata, abstract and indexed introduction/collection descriptions; not full article",
+      "source_refs": [
+        "turn938224403search0",
+        "turn938224403search2",
+        "turn938224403search6"
+      ],
+      "verified_status": "Primary metadata and collection roles verified",
+      "role": "Identity bridging and patent co-occurrence discovery",
+      "limitations": [
+        "Co-occurrence is not experimental evidence.",
+        "Substance/compound/bioassay provenance must remain distinct.",
+        "No current record counts or current release schema assumed."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "V4L09",
+      "title": "SureChEMBL in 2026: an open database of chemical and biomedical annotations from the patent literature",
+      "authors": [
+        "Nicolas Bosc",
+        "Tevfik Kizilören",
+        "Eloy Félix",
+        "Muhammad Arsalan",
+        "Carlos A Moreno-Vélez",
+        "James Webster",
+        "Ricardo Arcila",
+        "Melissa F Adasme",
+        "Idil Ismail",
+        "Michał Nowotka",
+        "Yury Zavarin",
+        "Maria P Magariños",
+        "Maria J Falaguera",
+        "Anna Gaulton",
+        "Anne Hersey",
+        "Andrew R Leach",
+        "Barbara Zdrazil",
+        "Noel M O’Boyle"
+      ],
+      "year": 2026,
+      "doi": "10.1093/nar/gkag1057",
+      "url": "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1057/9002501",
+      "venue": "Nucleic Acids Research, advance article gkag1057",
+      "publication_status": "journal article; published 27 October 2026",
+      "read_depth": "Primary publisher metadata, abstract, selected methods (extraction/API/delivery), data availability and relevant references. Not all article sections.",
+      "role": "Current patent chemical/biomedical annotation and data-access infrastructure",
+      "limitations": [
+        "No release artifact downloaded or schema exercised.",
+        "Primary paper weekly bulk cadence differs from documentation biweekly cadence.",
+        "Resource data CC BY 4.0 statement does not automatically license every underlying text/image or model."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "P01",
+      "title": "ToolUniverse: An open platform for democratizing AI scientists",
+      "doi": "10.48550/arXiv.2509.23426",
+      "primary_url": "https://arxiv.org/abs/2509.23426",
+      "version": "v3,2026-08-07;firstsubmitted2025-09-27",
+      "authors": [
+        "Shanghua Gao",
+        "Richard Zhu",
+        "Pengwei Sui",
+        "Zhenglun Kong",
+        "Sufian Aldogom",
+        "Yepeng Huang",
+        "Ayush Noori",
+        "Reza Shamji",
+        "Krishna Parvataneni",
+        "Theodoros Tsiligkaridis",
+        "Marinka Zitnik"
+      ],
+      "scispace_id": "democratizing-ai-scientists-using-tooluniverse-uulqllytw69k",
+      "scispace_url": "https://scispace.com/papers/democratizing-ai-scientists-using-tooluniverse-uulqllytw69k?utm_source=chatgpt&utm_medium=tool",
+      "read_depth": "Current primary abstract+metadata; SciSpace older record; Scite current-title metadata. MCP-term lookup returned no excerpt. No full-text inspection.",
+      "source_ref": "turn655686450view0",
+      "overlap": "Extensible scientific tool ecosystem, typed interfaces, backend-agnostic invocation, generated/refined tool interfaces and composed workflows.",
+      "limit": "SciSpace old title/authors and600tools conflict with current v3 title/11authors/2700+tools/130+skills. Version-pin any count. No inference about RL or MCP implementation details from abstract alone.",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2509.23426",
+      "review_scope": "Earlier GUI/MCP/RL direction review in this conversation on 2026-11-20; not a new full-text read",
+      "role": "Extensible scientific tool ecosystem, typed interfaces, backend-agnostic invocation, generated/refined tool interfaces and composed workflows.",
+      "limitations": [
+        "SciSpace old title/authors and600tools conflict with current v3 title/11authors/2700+tools/130+skills. Version-pin any count. No inference about RL or MCP implementation details from abstract alone."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "P02",
+      "title": "Beyond Prompt-Based Planning: MCP-Native Graph Planning-based Biomedical Agent System",
+      "doi": "10.48550/arXiv.2606.04494",
+      "primary_url": "https://arxiv.org/abs/2606.04494",
+      "scispace_id": "beyond-prompt-based-planning-mcp-native-graph-planning-based-zcutdqq0tvqc",
+      "scispace_url": "https://scispace.com/papers/beyond-prompt-based-planning-mcp-native-graph-planning-based-zcutdqq0tvqc?utm_source=chatgpt&utm_medium=tool",
+      "read_depth": "Primary indexed abstract previously verified; fresh SciSpace full metadata/abstract; fresh Scite metadata with restricted body. No full text.",
+      "source_ref": "turn237109708academia8",
+      "overlap": "BioinfoMCP Compiler standardizes heterogeneous biomedical software; a typed graph connects tools,operations,datatypes and workflow stages for planning.",
+      "limit": "Preprint; tool conversion and graph planning are already adjacent. No learned-RL claim verified.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2606.04494",
+      "review_scope": "Earlier GUI/MCP/RL direction review in this conversation on 2026-11-20; not a new full-text read",
+      "role": "BioinfoMCP Compiler standardizes heterogeneous biomedical software; a typed graph connects tools,operations,datatypes and workflow stages for planning.",
+      "limitations": [
+        "Preprint; tool conversion and graph planning are already adjacent. No learned-RL claim verified."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "P03",
+      "title": "Democratising real-world drug discovery through agentic AI",
+      "doi": "10.1016/j.drudis.2026.104605",
+      "primary_url": "https://www.sciencedirect.com/science/article/pii/S1359644626000103",
+      "scispace_id": "democratising-real-world-drug-discovery-through-agentic-ai-rbmxffe3x6u8",
+      "scispace_url": "https://scispace.com/papers/democratising-real-world-drug-discovery-through-agentic-ai-rbmxffe3x6u8?utm_source=chatgpt&utm_medium=tool",
+      "read_depth": "Primary indexed publisher abstract/highlights/metadata; SciSpace metadata/abstract; Scite metadata-only due license restriction. No full paper.",
+      "source_ref": "turn127048850search2",
+      "overlap": "ChatInvent: practitioner account of multi-agent drug-discovery system with GUI and molecular-design/synthesis-planning integration.",
+      "limit": "Publisher labels review article. Author-reported adoption does not independently quantify all workflow benefits; SciSpace author list omitted one primary author.",
+      "year": 2026,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1359644626000103",
+      "review_scope": "Earlier GUI/MCP/RL direction review in this conversation on 2026-11-20; not a new full-text read",
+      "role": "ChatInvent: practitioner account of multi-agent drug-discovery system with GUI and molecular-design/synthesis-planning integration.",
+      "limitations": [
+        "Publisher labels review article. Author-reported adoption does not independently quantify all workflow benefits; SciSpace author list omitted one primary author."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "P04",
+      "title": "WeMol: A Cloud-Based and Zero-Code Platform for AI-Driven Molecular Design and Simulation",
+      "doi": "10.1021/acs.jcim.6c00014",
+      "primary_url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c00014",
+      "scispace_id": "wemol-a-cloud-based-and-zero-code-platform-for-ai-driven-vtqsdc1o7vfo",
+      "scispace_url": "https://scispace.com/papers/wemol-a-cloud-based-and-zero-code-platform-for-ai-driven-vtqsdc1o7vfo?utm_source=chatgpt&utm_medium=tool",
+      "read_depth": "Primary indexed publisher abstract and issue metadata; PubMed metadata; SciSpace metadata/abstract; Scite metadata-only due license restriction. No full text.",
+      "source_ref": "turn127048850search1",
+      "additional_source_refs": [
+        "turn127048850search0",
+        "turn127048850search5"
+      ],
+      "overlap": "Zero-code cloud workflow construction across similarity,docking,ADMET,generation,and molecular dynamics.",
+      "limit": "Primary second author Xin Yan; SciSpace and Scite say Xiaoli Yan. Keep raw conflict and use primary. No RL controller verified.",
+      "year": 2026,
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c00014",
+      "review_scope": "Earlier GUI/MCP/RL direction review in this conversation on 2026-11-20; not a new full-text read",
+      "role": "Zero-code cloud workflow construction across similarity,docking,ADMET,generation,and molecular dynamics.",
+      "limitations": [
+        "Primary second author Xin Yan; SciSpace and Scite say Xiaoli Yan. Keep raw conflict and use primary. No RL controller verified."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "P05",
+      "title": "Molecular Lead Optimization via Agentic Tool Planning",
+      "doi": "10.48550/arXiv.2605.28862",
+      "primary_url": "https://arxiv.org/abs/2605.28862",
+      "scispace_id": "molecular-lead-optimization-via-agentic-tool-planning-hd0frdxf74l0",
+      "scispace_url": "https://scispace.com/papers/molecular-lead-optimization-via-agentic-tool-planning-hd0frdxf74l0?utm_source=chatgpt&utm_medium=tool",
+      "read_depth": "Primary abstract and targeted full text sections4-5,Algorithm1; SciSpace search excerpt.",
+      "source_ref": "turn620105548view0",
+      "overlap": "TRACE uses budget-aware tool sequencing,trajectory reuse,and feedback-based in-context correction.",
+      "limit": "Explicitly training-free; adaptive orchestration must not be mislabeled RL. Strong non-RL baseline.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2605.28862",
+      "review_scope": "Earlier GUI/MCP/RL direction review in this conversation on 2026-11-20; not a new full-text read",
+      "role": "TRACE uses budget-aware tool sequencing,trajectory reuse,and feedback-based in-context correction.",
+      "limitations": [
+        "Explicitly training-free; adaptive orchestration must not be mislabeled RL. Strong non-RL baseline."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "D01",
+      "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+      "authors": [
+        "B. Zdrazil",
+        "E. Felix",
+        "F. Hunter",
+        "E. J. Manners",
+        "J. Blackshaw",
+        "S. Corbett",
+        "M. de Veij",
+        "H. Ioannidis",
+        "D. M. Lopez",
+        "J. F. Mosquera",
+        "M. P. Magarinos",
+        "N. Bosc",
+        "R. Arcila",
+        "T. Kizilören",
+        "A. Gaulton",
+        "A. P. Bento",
+        "M. F. Adasme",
+        "P. Monecke",
+        "G. A. Landrum",
+        "A. R. Leach"
+      ],
+      "year": 2024,
+      "doi": "10.1093/nar/gkad1004",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767899/",
+      "read_depth": "Primary indexed abstract, introduction and selected data-content/access excerpts; not entire paper. Metadata corroborated by official ChEMBL citation page.",
+      "source_ref": "turn842768680search0",
+      "verified_status": "PRIMARY_TARGETED_EXCERPTS_VERIFIED",
+      "note": "Online publication 2023, journal issue 2024; the title refers to 2023, not a verified current release. Full author spellings should be reimported from DOI metadata before manuscript submission.",
+      "accessed": "2026-11-20",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "D02",
+      "title": "ChEMBL web services: streamlining access to drug discovery data and utilities",
+      "authors": [
+        "M. Davies",
+        "M. Nowotka",
+        "G. Papadatos",
+        "N. Dedman",
+        "A. Gaulton",
+        "F. Atkinson",
+        "L. Bellis",
+        "J. P. Overington"
+      ],
+      "year": 2015,
+      "doi": "10.1093/nar/gkv352",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489243/",
+      "read_depth": "Primary indexed abstract and official ChEMBL citation metadata; full body not read.",
+      "source_ref": "turn842768680search3",
+      "verified_status": "PRIMARY_ABSTRACT_METADATA_VERIFIED",
+      "note": "Supports the public-data service; exact current response schema still requires readiness verification.",
+      "accessed": "2026-11-20",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S01",
+      "title": "ChEMBL Data Questions",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/chembl-data-questions",
+      "doi": null,
+      "source_type": "official documentation",
+      "read_depth": "full relevant FAQ sections on standardization, pChEMBL, validity, duplicate flags and target-confidence scores",
+      "verified_status": "DOCUMENTATION_VERIFIED; installed adapter/schema unverified",
+      "source_ref": "turn209716300view0",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S02",
+      "title": "ChEMBL General Questions",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/general-questions",
+      "doi": null,
+      "source_type": "official documentation",
+      "read_depth": "full licensing and release-version sections; additional page context",
+      "verified_status": "current-only API, historical dump route, CC BY-SA 3.0 and computed-property caveat verified",
+      "source_ref": "turn910135106view7",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S03",
+      "title": "ChEMBL Data Web Services",
+      "url": "https://chembl.gitbook.io/chembl-interface-documentation/web-services/chembl-data-web-services",
+      "doi": null,
+      "source_type": "official documentation",
+      "read_depth": "resource list, status resource, pagination and filtering sections",
+      "verified_status": "documented API contract verified; no live activity dataset retrieved",
+      "source_ref": "turn209716300view2",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S05",
+      "title": "An overview of the RDKit",
+      "url": "https://www.rdkit.org/docs/Overview.html",
+      "doi": null,
+      "source_type": "official documentation",
+      "read_depth": "overview, licensing, release cadence and citation sections",
+      "verified_status": "BSD toolkit and version-specific citation recommendation verified; installed version unverified",
+      "source_ref": "turn911592548view2",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S12",
+      "title": "Empirical Software Engineering: Aims and scope",
+      "url": "https://link.springer.com/journal/10664/aims-and-scope",
+      "doi": null,
+      "source_type": "official publisher journal scope",
+      "read_depth": "full substantive scope text",
+      "verified_status": "empirical, replicable/expandable studies and QA/dependability fit verified; fit conclusion is reviewer inference",
+      "source_ref": "turn835536000view0",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "S14",
+      "title": "Journal of Systems and Software: official description and scope",
+      "url": "https://shop.elsevier.com/journals/journal-of-systems-and-software/0164-1212",
+      "doi": null,
+      "source_type": "official publisher journal description",
+      "read_depth": "full substantive scope, negative-result/replication and Open Science sections",
+      "verified_status": "SE knowledge beyond application domain, negative results and replication welcome; no acceptance implication",
+      "source_ref": "turn957555760view3",
+      "year": null,
+      "authors": [],
+      "accessed": "2026-11-20",
+      "note": "",
+      "review_scope": "Earlier package source review on 2026-11-20; D01 and official ChEMBL FAQ/API statements rechecked in v4"
+    },
+    {
+      "id": "R1",
+      "title": "ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration",
+      "year": 2025,
+      "doi": "10.48550/arXiv.2511.21689",
+      "url": "https://arxiv.org/abs/2511.21689",
+      "authors": [
+        "Hongjin Su",
+        "Shizhe Diao",
+        "Ximing Lu",
+        "Mingjie Liu",
+        "Jiacheng Xu",
+        "Xin Dong",
+        "Yonggan Fu",
+        "Peter Belcak",
+        "Hanrong Ye",
+        "Hongxu Yin",
+        "Yi Dong",
+        "Evelina Bakhturina",
+        "Tao Yu",
+        "Yejin Choi",
+        "Jan Kautz",
+        "Pavlo Molchanov"
+      ],
+      "publication_status": "preprint as reviewed",
+      "read_depth": "Consensus discovery and abstract fetched in v4; primary method review in immediately preceding direction review.",
+      "role": "Prior learned efficient model/tool orchestration and transfer; strong alternative context.",
+      "limitations": [
+        "Its gains and model-training cost are not Conductor feasibility evidence."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "R2",
+      "authors": [
+        "Robert Müller"
+      ],
+      "title": "Semantic Context for Tool Orchestration",
+      "year": 2025,
+      "doi": "10.48550/arXiv.2507.10820",
+      "url": "https://arxiv.org/abs/2507.10820v1",
+      "publication_status": "preprint as reviewed",
+      "read_depth": "Consensus abstract fetched; alphaXiv raw pages 1–4 and selected appendices for formulation and features.",
+      "role": "Contextual-bandit comparator and semantic action features.",
+      "limitations": [
+        "Conditional bounds are not universal guarantees for the proposed scientific workflow.",
+        "Current release/artifacts not exercised."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "R3",
+      "authors": [
+        "Xiaowei Sun",
+        "Jin Li",
+        "Yili Hong",
+        "Yikun Fu",
+        "Yanghua Xiao"
+      ],
+      "title": "One Policy, Any Budget: Internalizing Budget-Aware Search via Reinforcement Learning",
+      "year": 2026,
+      "doi": "10.48550/arXiv.2609.00813",
+      "url": "https://arxiv.org/abs/2609.00813",
+      "publication_status": "preprint as reviewed",
+      "read_depth": "Consensus abstract fetched; alphaXiv raw formulation, budgets, baseline tables, limitations and training appendix.",
+      "role": "Budget-conditioned learning and narrow budget-transfer prior.",
+      "limitations": [
+        "QA/search-call objective differs from source-based dossier completion.",
+        "Reported eight H800 80GB setup is not assumed or proposed here.",
+        "Consensus venue label not independently verified; cite arXiv."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "R4",
+      "title": "MCP-Universe RL: A Framework for Training MCP Tool-Use Agents via Reinforcement Learning",
+      "year": 2026,
+      "doi": "10.48550/arXiv.2608.22167",
+      "url": "https://arxiv.org/abs/2608.22167",
+      "authors": [
+        "Ziyang Luo",
+        "Yan Yang",
+        "Xiangru Jian",
+        "Ziji Shi",
+        "Xiaoqiang Lin",
+        "Jun Hao Liew",
+        "Silvio Savarese",
+        "Junnan Li"
+      ],
+      "publication_status": "preprint as reviewed",
+      "read_depth": "Earlier focused direction review: Consensus abstract fetch, primary project source and alphaXiv raw pages 1–9.",
+      "role": "MCP environment and rollout orchestration already exists.",
+      "limitations": [
+        "Not a drop-in scientific oracle or proof of solo-compute suitability."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "T01",
+      "title": "FastMCP OpenAPI integrations",
+      "url": "https://gofastmcp.com/docs/integrations/openapi",
+      "publication_status": "official documentation",
+      "read_depth": "Official page freshly opened in v4.",
+      "role": "Reuse API-to-MCP conversion and deliberate curated operation selection.",
+      "limitations": [
+        "Generated interface shape does not certify scientific semantics or authorization."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "T02",
+      "title": "FastMCP Proxy providers",
+      "url": "https://gofastmcp.com/docs/servers/providers/proxy",
+      "publication_status": "official documentation",
+      "read_depth": "Official page in immediately preceding direction review.",
+      "role": "Reuse controlled MCP facade/proxy instead of inventing transport.",
+      "limitations": [
+        "Version, authentication, session and header behavior require implementation checks."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "T03",
+      "title": "ToolUniverse MCP support",
+      "url": "https://zitniklab.hms.harvard.edu/ToolUniverse/guide/building_ai_scientists/mcp_support.html",
+      "publication_status": "official project documentation",
+      "read_depth": "Official project page in immediately preceding direction review.",
+      "role": "Selected scientific capability reuse.",
+      "limitations": [
+        "Task-level correctness, release, license and side effects must be validated per selected tool."
+      ],
+      "accessed": "2026-11-20"
+    },
+    {
+      "id": "T04",
+      "title": "About the official MCP Registry",
+      "url": "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/about.mdx",
+      "publication_status": "official repository documentation",
+      "read_depth": "Official document freshly opened in v4.",
+      "role": "Registry metadata/namespace role; registry is not scientific certification.",
+      "limitations": [
+        "Mutable documentation; SDK/protocol versions must be pinned at implementation."
+      ],
+      "accessed": "2026-11-20"
+    }
+  ]
+}

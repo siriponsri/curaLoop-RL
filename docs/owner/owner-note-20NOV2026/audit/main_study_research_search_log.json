@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "status": "READ_ONLY_LITERATURE_REVIEW_COMPLETED",
+  "session_date": "2026-11-20",
+  "timestamp_note": "Exact individual tool-call timestamps were not retained; none are reconstructed.",
+  "scope": "New v4 focused literature search only. No experiments, scientific data acquisition, paid deep-research jobs, model downloads or external mutations.",
+  "consensus": {
+    "tool": "mcp__codex_apps__consensus_search",
+    "query": "Scientific tool orchestration with reinforcement learning or active information acquisition under a budget, transfer to unseen tools or tasks, comparing learned policies with contextual bandits, greedy heuristics and independent verified outcomes",
+    "query_provenance": "Exact query retained in session work notes.",
+    "result_count": 10,
+    "result_depth": "Discovery metadata and snippets; only the three records below were fetched for this focused search.",
+    "fetches": [
+      {
+        "tool": "mcp__codex_apps__consensus_fetch",
+        "id": "w:47f42b61-d060-405b-989b-96cadb7c9bcf",
+        "title": "Semantic Context for Tool Orchestration",
+        "url": "https://consensus.app/papers/müller-semantic-context-for-tool-orchestration/w:47f42b61-d060-405b-989b-96cadb7c9bcf/?utm_source=chatgpt",
+        "metadata_returned": {
+          "authors": "Robert Müller",
+          "publish_year": "2025",
+          "journal": "arXiv (Cornell University)",
+          "volume": "abs/2507.10820",
+          "citation_count": "5"
+        },
+        "read_depth": "Fetched bibliographic metadata and abstract; not Consensus full-text access.",
+        "exact_call_timestamp": null
+      },
+      {
+        "tool": "mcp__codex_apps__consensus_fetch",
+        "id": "w:9646a18f-3019-48f7-86f2-293d3d858694",
+        "title": "One Policy, Any Budget: Internalizing Budget-Aware Search via Reinforcement Learning",
+        "url": "https://consensus.app/papers/sun-li-one-policy-any-budget-internalizing-budgetaware/w:9646a18f-3019-48f7-86f2-293d3d858694/?utm_source=chatgpt",
+        "metadata_returned": {
+          "authors": "Xiaowei Sun, Jin Li, Yili Hong, Yikun Fu, Yanghua Xiao",
+          "publish_year": "2026",
+          "journal": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+          "volume": "abs/2609.00813",
+          "pages": "39643-39665",
+          "citation_count": "3"
+        },
+        "read_depth": "Fetched bibliographic metadata and abstract; not Consensus full-text access.",
+        "exact_call_timestamp": null
+      },
+      {
+        "tool": "mcp__codex_apps__consensus_fetch",
+        "id": "w:d985201c-2bbe-400d-86ad-96564bbeeb8c",
+        "title": "ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration",
+        "url": "https://consensus.app/papers/su-diao-toolorchestra-elevating-intelligence-via-efficient/w:d985201c-2bbe-400d-86ad-96564bbeeb8c/?utm_source=chatgpt",
+        "metadata_returned": {
+          "authors": "Hongjin Su, Shizhe Diao, Ximing Lu, Mingjie Liu, Jiacheng Xu, Dong Xin, Yonggan Fu, Peter Belcak, Hanrong Ye, Hongxu Yin, Dong, Yi, Evelina Bakhturina, Tao Yu, Yejin Choi, Jan Kautz, Pavlo A. Molchanov",
+          "publish_year": "2025",
+          "journal": "arXiv (Cornell University)",
+          "volume": "abs/2511.21689",
+          "citation_count": "79"
+        },
+        "read_depth": "Fetched bibliographic metadata and abstract; not Consensus full-text access.",
+        "exact_call_timestamp": null
+      }
+    ]
+  },
+  "alphaxiv": {
+    "tool": "mcp__codex_apps__alphaxiv_answer_pdf_queries",
+    "query_strings": null,
+    "query_strings_note": "The exact question strings were not retained in the saved tool responses and are deliberately omitted.",
+    "reads": [
+      {
+        "paper_id": "2507.10820v1",
+        "primary_url": "https://arxiv.org/abs/2507.10820v1",
+        "pages_returned": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          14,
+          15,
+          16,
+          17
+        ],
+        "read_depth": "Selected raw primary PDF pages inspected: title/authorship, contextual-bandit formulation, semantic action features, experimental context and theoretical assumptions. Not a cover-to-cover review.",
+        "limits": "Conditional theoretical results do not establish universal lower regret or drug-discovery effectiveness."
+      },
+      {
+        "paper_id": "2609.00813v1",
+        "primary_url": "https://arxiv.org/abs/2609.00813v1",
+        "pages_returned": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          13,
+          16
+        ],
+        "read_depth": "Selected raw primary PDF pages inspected: title/authorship, budget-conditioned search method, reward, budgets, evaluations, training setup and limitations. Not a cover-to-cover review.",
+        "limits": "Reported QA/search results and 8 x NVIDIA H800 80GB setup are not evidence of solo-project hardware feasibility, scientific validity or arbitrary-budget transfer."
+      }
+    ]
+  },
+  "normalized_references": [
+    {
+      "protocol_reference": "R1",
+      "title": "ToolOrchestra: Elevating Intelligence via Efficient Model and Tool Orchestration",
+      "year": 2025,
+      "authors": null,
+      "authors_note": "Consensus author string retained above without correction. This child agent did not independently resolve its malformed author formatting in this new search; use the parent primary-source record.",
+      "primary_url": "https://arxiv.org/abs/2511.21689",
+      "arxiv_id": "2511.21689",
+      "doi": null,
+      "read_depth_this_search": "Consensus metadata and abstract only.",
+      "relevance": "Prior learned tool/model orchestration and transfer; generic RL orchestration is not a new contribution."
+    },
+    {
+      "protocol_reference": "R2",
+      "title": "Semantic Context for Tool Orchestration",
+      "authors": [
+        "Robert Müller"
+      ],
+      "year": 2025,
+      "primary_url": "https://arxiv.org/abs/2507.10820v1",
+      "arxiv_id": "2507.10820v1",
+      "doi": null,
+      "venue_primary_titlepage": "Computer Use Agents Workshop at the 42nd International Conference on Machine Learning, 2025",
+      "read_depth_this_search": "Consensus abstract/metadata and selected raw primary PDF pages.",
+      "metadata_basis": "Author and year supported by returned Consensus record and inspected primary PDF title page.",
+      "relevance": "Contextual-bandit tool selection with semantic action context is a serious baseline; theorem assumptions constrain interpretation."
+    },
+    {
+      "protocol_reference": "R3",
+      "title": "One Policy, Any Budget: Internalizing Budget-Aware Search via Reinforcement Learning",
+      "authors": [
+        "Xiaowei Sun",
+        "Jin Li",
+        "Yili Hong",
+        "Yikun Fu",
+        "Yanghua Xiao"
+      ],
+      "year": 2026,
+      "primary_url": "https://arxiv.org/abs/2609.00813v1",
+      "arxiv_id": "2609.00813v1",
+      "doi": null,
+      "venue_primary_verified": null,
+      "venue_note": "Consensus reports Findings of EMNLP and pages 39643-39665; the conference publication record was not independently verified in this focused review, so cite the arXiv version.",
+      "read_depth_this_search": "Consensus abstract/metadata and selected raw primary PDF pages.",
+      "metadata_basis": "Authors match the returned Consensus metadata and inspected primary PDF title page; year comes from returned metadata and arXiv identifier.",
+      "relevance": "Budget-aware RL search and bounded extrapolation already have prior art; applicability and cost cannot be transferred to this scientific task without measurement."
+    }
+  ],
+  "overall_limits": [
+    "No comprehensive systematic-review coverage claim.",
+    "Search-index metadata is not treated as independent confirmation of publication venue or all performance claims.",
+    "No primary scientific assay records or hidden experiment outcomes were retrieved.",
+    "No paid/full-text upgrade or deep-research job was requested.",
+    "Missing query strings, timestamps and unverified metadata remain explicit rather than reconstructed."
+  ]
+}

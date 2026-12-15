@@ -1,0 +1,36 @@
+{
+  "contract_version": "0.4.0-design",
+  "id": "conductor:render_dossier",
+  "illustrative": true,
+  "name": "Render permitted evidence with omissions",
+  "owner_service": "conductor",
+  "status": "PROPOSED",
+  "operation_kind": "local_transform",
+  "transport": "python",
+  "input_contract": "approved_artifact_id",
+  "output_contract": "artifact_ref",
+  "intended_purposes": [
+    "local_research"
+  ],
+  "side_effects": "none",
+  "idempotency": "read_only",
+  "provider_requests_max_per_call": 0,
+  "authority_required": "Future bounded implementation scope; this fixture is not an installed tool",
+  "enabled": false,
+  "preconditions": [
+    "Approved existing artifact and fixed recipient purpose"
+  ],
+  "evidence_types": [
+    "permitted_structured_field",
+    "explicit_omission"
+  ],
+  "provider_version": null,
+  "implementation_ref": null,
+  "cost_hint": {
+    "status": "unknown",
+    "note": "Design descriptor only; no runtime cost measured."
+  },
+  "timeout_seconds": null,
+  "cancel_support": "not_applicable",
+  "validated_task_contracts": []
+}

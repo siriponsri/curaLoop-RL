@@ -1,5 +1,7 @@
 <h1 align="center">Pharmaceutical evidence you can trace.</h1>
 
+The current research direction is a docking assistant for cancer-cell research. The [cancer-cell docking research design](docs/03_research/CANCER_CELL_DOCKING_DIRECTION.md) describes the proposed study and the evidence needed for pharmacist review.
+
 <p align="center">
   A local molecular workflow and retrospective pharmaceutical evidence workbench.<br>
   Import compounds. Compute with RDKit. Inspect real model decisions and collect the evidence.

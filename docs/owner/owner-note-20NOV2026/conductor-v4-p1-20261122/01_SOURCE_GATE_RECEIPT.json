@@ -1,0 +1,165 @@
+{
+  "status": "P1_HOLD_AT_SOURCE_API_ADMISSION",
+  "phase": "P1",
+  "start_bangkok": "2026-11-22T16:41:09+07:00",
+  "deadline_bangkok": "2026-12-06T16:41:09+07:00",
+  "recorded_bangkok": "2026-11-22T16:47:31+07:00",
+  "base_commit": "a8378f4d5398c6be9fc71957b8c25a8135bdf60c",
+  "authorization_sha256": "d8bbfd6d1bd864a4fbb47f4cca87d1593c73304e51b286bda20af136128caf52",
+  "provider": {
+    "expected_database": "ChEMBL_37",
+    "observed_database": "ChEMBL_37",
+    "database_release_date": "2026-05-01",
+    "database_release_match": true,
+    "status_get_sha256": "29dc1fb09487a8d2962253a4d0d92c4ded0aa0d831effab42445d0c3483d4740",
+    "live_api_software_version": null,
+    "software_identity_status": "UNVERIFIED",
+    "schema_metadata": {
+      "activity": {
+        "sha256": "53da9d91302383dcc14cec6e079573023a032682b45a0db467481044b1851332",
+        "bytes": 22705,
+        "software_version_declared": false
+      },
+      "target": {
+        "sha256": "ff9c30d6dd31aad288424b62bfe9a633890c82b326168f2d8a7ff6a2450146a4",
+        "bytes": 9449,
+        "software_version_declared": false
+      },
+      "assay": {
+        "sha256": "f4be849ff2e8144ace72d2c29a92a6d90f928f5c32006e8c6234b46eb2603945",
+        "bytes": 21643,
+        "software_version_declared": false
+      }
+    }
+  },
+  "settled_requests": [
+    {
+      "attempt_id": "P1-status-1",
+      "body_bytes_retained": 212,
+      "body_sha256": "29dc1fb09487a8d2962253a4d0d92c4ded0aa0d831effab42445d0c3483d4740",
+      "http_status": 200,
+      "result": "VERSION_SCHEMA_UNVERIFIED",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:42:24.138626+00:00"
+    },
+    {
+      "attempt_id": "P1-status-header-check",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:43:45.814055+00:00",
+      "http_status": 405,
+      "headers": {},
+      "body_bytes_retained": 0,
+      "sha256": null,
+      "error": "HTTPError"
+    },
+    {
+      "attempt_id": "P1-provider-docs",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:43:48.008651+00:00",
+      "http_status": 200,
+      "headers": {
+        "Server": "gunicorn/20.0.4",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "body_bytes_retained": 2520,
+      "sha256": "17427b9bb56f08d217a76e1a8cd3ea07b89f5ec1ae096194222bc625c63e718b",
+      "error": null
+    },
+    {
+      "attempt_id": "P1-documented-status-get",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:44:48.654207+00:00",
+      "http_status": 200,
+      "headers": {
+        "Server": "gunicorn/20.0.4",
+        "Content-Type": "application/json"
+      },
+      "body_bytes_retained": 212,
+      "body_sha256": "29dc1fb09487a8d2962253a4d0d92c4ded0aa0d831effab42445d0c3483d4740",
+      "error": null,
+      "worker_cpu_seconds": 0.046875
+    },
+    {
+      "attempt_id": "P1-provider-schema-activity",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:45:29.890963+00:00",
+      "http_status": 200,
+      "headers": {
+        "Server": "gunicorn/20.0.4",
+        "Content-Type": "application/json"
+      },
+      "body_bytes_retained": 22705,
+      "body_sha256": "53da9d91302383dcc14cec6e079573023a032682b45a0db467481044b1851332",
+      "error": null,
+      "worker_cpu_seconds": 0.046875
+    },
+    {
+      "attempt_id": "P1-provider-schema-target",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:45:30.926109+00:00",
+      "http_status": 200,
+      "headers": {
+        "Server": "gunicorn/20.0.4",
+        "Content-Type": "application/json"
+      },
+      "body_bytes_retained": 9449,
+      "body_sha256": "ff9c30d6dd31aad288424b62bfe9a633890c82b326168f2d8a7ff6a2450146a4",
+      "error": null,
+      "worker_cpu_seconds": 0.03125
+    },
+    {
+      "attempt_id": "P1-provider-schema-assay",
+      "state": "SETTLED",
+      "utc": "2026-11-22T09:45:33.004721+00:00",
+      "http_status": 200,
+      "headers": {
+        "Server": "gunicorn/20.0.4",
+        "Content-Type": "application/json"
+      },
+      "body_bytes_retained": 21643,
+      "body_sha256": "f4be849ff2e8144ace72d2c29a92a6d90f928f5c32006e8c6234b46eb2603945",
+      "error": null,
+      "worker_cpu_seconds": 0.03125
+    }
+  ],
+  "caps": {
+    "days": 14,
+    "cpu_core_hours_total": 72,
+    "cpu_core_hours_p1": 40,
+    "cpu_core_hours_p2": 32,
+    "gpu_device_hours_total": 8,
+    "source_request_attempts": 12000,
+    "source_bytes": 4294967296
+  },
+  "usage": {
+    "request_attempts": 7,
+    "retained_source_metadata_bytes": 56741,
+    "activity_rows": 0,
+    "candidate_targets_selected": 0,
+    "eligible_groups": null,
+    "native_acquisition": "NOT_RUN",
+    "cohort_split": "NOT_RUN",
+    "measured_source_request_worker_cpu_seconds": 0.203125,
+    "whole_host_cpu_seconds": null,
+    "local_admin_core_hours_conservatively_charged": 2,
+    "reservation_basis": "Capacity ceiling of 12 logical CPUs across 10 minutes (including final receipt checks), not measured consumption. The worker subtotal is included for evidence, not added to the booking.",
+    "reservation_window_end_bangkok": "2026-11-22T16:51:09+07:00",
+    "allocated_gpu_device_hours": 0,
+    "p1_model_calls": 0,
+    "p2_model_calls": 0,
+    "new_model_bytes": 0,
+    "ssh_attempts": 0,
+    "paid_spend_usd": 0
+  },
+  "verification": {
+    "selected_preservation_identities": 21,
+    "original_package_sha256_checks": 83,
+    "all_request_attempts_settled": true
+  },
+  "subsequent_work": {
+    "P2": "NOT_RUN_ENTRY_GATE_NOT_PASSED",
+    "P3": "NOT_AUTHORIZED",
+    "resume": "Owner decision on documenting the undisclosed API build and using observable source-contract fingerprints, or verified provider build information. Original clock/caps and existing attempts retained."
+  },
+  "owner_decision_document_sha256": "7f6d023f8278baf32e0614cf94e63b559de8c0bb189583a05d349ad11a79d6cc"
+}

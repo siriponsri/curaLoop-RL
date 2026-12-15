@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/budget_envelope.schema.json",
+  "title": "Budget Envelope",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "ACTIVE",
+        "CLOSED"
+      ]
+    },
+    "execution_authorized": {
+      "type": "boolean"
+    },
+    "authority_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "interaction_cap": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cpu_core_hours_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "gpu_device_hours_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ram_GiB_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "additional_disk_GiB_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "transfer_GiB_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "paid_spend_cap": {
+      "type": "number",
+      "minimum": 0
+    },
+    "new_model_download_bytes_cap": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "expires_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "status",
+    "execution_authorized",
+    "authority_reference",
+    "interaction_cap",
+    "cpu_core_hours_cap",
+    "gpu_device_hours_cap",
+    "ram_GiB_cap",
+    "additional_disk_GiB_cap",
+    "transfer_GiB_cap",
+    "paid_spend_cap",
+    "new_model_download_bytes_cap",
+    "expires_at"
+  ],
+  "additionalProperties": false
+}

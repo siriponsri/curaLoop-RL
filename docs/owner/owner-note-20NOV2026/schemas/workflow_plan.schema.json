@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/workflow_plan.schema.json",
+  "title": "Workflow Plan",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "budget_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "READY",
+        "RUNNING",
+        "CLOSED"
+      ]
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+          },
+          "capability_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+            },
+            "minItems": 0
+          },
+          "input_artifact_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+            },
+            "minItems": 0
+          },
+          "output_ref": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+          }
+        },
+        "required": [
+          "step_id",
+          "capability_id",
+          "depends_on",
+          "input_artifact_ids",
+          "output_ref"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "task_id",
+    "budget_id",
+    "status",
+    "steps"
+  ],
+  "additionalProperties": false
+}

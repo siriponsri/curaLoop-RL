@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conductor/0.4.0-design/run_receipt.schema.json",
+  "title": "Run Receipt",
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "0.4.0-design"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "illustrative": {
+      "type": "boolean"
+    },
+    "task_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "plan_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "budget_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+    },
+    "execution_requested": {
+      "type": "boolean"
+    },
+    "state": {
+      "enum": [
+        "NOT_RUN",
+        "RUNNING",
+        "SUCCEEDED",
+        "FAILED",
+        "CANCEL_REQUESTED",
+        "CANCELLED",
+        "UNKNOWN_AFTER_DISPATCH"
+      ]
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "attempt_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+          },
+          "capability_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+          },
+          "state": {
+            "enum": [
+              "succeeded",
+              "failed",
+              "blocked",
+              "unknown_after_dispatch"
+            ]
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin_service": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin_job_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "attempt_id",
+          "capability_id",
+          "state",
+          "idempotency_key",
+          "origin_service",
+          "origin_job_id"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "cost": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "not_attempted",
+            "measured",
+            "unknown"
+          ]
+        },
+        "charged_interactions": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "cpu_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "allocated_gpu_seconds": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "paid_cost": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [
+        "status",
+        "charged_interactions",
+        "cpu_seconds",
+        "allocated_gpu_seconds",
+        "paid_cost"
+      ],
+      "additionalProperties": false
+    },
+    "artifact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9_.-]*:[A-Za-z0-9_./-]+$"
+      },
+      "minItems": 0
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0
+    },
+    "scope_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "contract_version",
+    "id",
+    "illustrative",
+    "task_id",
+    "plan_id",
+    "budget_id",
+    "execution_requested",
+    "state",
+    "attempts",
+    "cost",
+    "artifact_ids",
+    "claims",
+    "scope_note"
+  ],
+  "additionalProperties": false
+}

@@ -1,5 +1,11 @@
 # Goal: a defensible method and a useful R&D plugin
 
+## Current research goal, 27 November 2026
+
+Determine whether an assistant using docking feedback improves independently verified pose quality under a matched budget in a defined cancer-cell context. See the [cancer-cell docking research design](docs/03_research/CANCER_CELL_DOCKING_DIRECTION.md).
+
+## Earlier project checkpoints
+
 **Latest checkpoint, 13 November 2026: local-workflow scope complete.**
 The owner resumed, adopted the new proposal and released fresh 96 CPU-hours /
 24 allocated GPU-hours. Native external admission stopped at three qualified

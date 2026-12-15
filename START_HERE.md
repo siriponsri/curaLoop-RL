@@ -1,5 +1,9 @@
 # Start here
 
+For the current research direction, open the [cancer-cell docking research design](docs/03_research/CANCER_CELL_DOCKING_DIRECTION.md). For the released local product, open the [Solo Product quickstart](docs/08_agent_rd/SOLO_PRODUCT_QUICKSTART_EN_TH.md).
+
+## Earlier project checkpoints
+
 **Latest checkpoint, 13 November 2026: local molecular workflow.**
 This released scope is complete and its resource account is closed. Start with
 the [final owner report](docs/08_agent_rd/LOCAL_WORKFLOW_FINAL_OWNER_REPORT_20261113.md),

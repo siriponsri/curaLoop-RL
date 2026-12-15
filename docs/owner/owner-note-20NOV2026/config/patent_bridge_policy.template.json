@@ -1,0 +1,33 @@
+{
+  "contract_version": "0.4.0-design",
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "enabled": false,
+  "mode": "approved_file_projection",
+  "permitted_artifact_ids": [],
+  "permitted_producer_commits": [],
+  "fixed_recipient": null,
+  "fixed_purpose": "local_research",
+  "allowed_exposure_roles": [
+    "public_approved",
+    "internal_approved"
+  ],
+  "field_allowlist": [],
+  "allowed_artifact_root": null,
+  "limits": {
+    "max_files": null,
+    "max_bytes_per_file": null,
+    "max_total_bytes": null,
+    "max_evidence_items": null,
+    "max_import_seconds": null
+  },
+  "limit_status": "MUST_BE_SET_FROM_PERMITTED_EXAMPLES_BEFORE_RUNTIME_ENABLEMENT",
+  "deny_if_any_limit_unset": true,
+  "follow_arbitrary_uris": false,
+  "allow_symlinks": false,
+  "allow_live_search": false,
+  "allow_job_submission": false,
+  "allow_resume": false,
+  "allow_protected_data": false,
+  "original_digest_check": "not_rechecked_without_permitted_original",
+  "source_integrity_is_science_validation": false
+}
